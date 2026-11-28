@@ -21,7 +21,7 @@ export const TeamPage: React.FC = () => {
   const getPhotoSrc = (person: TeamMember) => {
     if (person.photo) {
       if (person.photo.startsWith('http')) return person.photo;
-      const base = import.meta.env.VITE_API_BASE_URL || 'http://localhost:9000';
+      const base = import.meta.env.VITE_API_BASE_URL || '';
       return `${base}${person.photo.startsWith('/') ? '' : '/'}${person.photo}`;
     }
     return `/team/${person.slug}.jpg`;

@@ -283,43 +283,6 @@ export const AnimatedHeroVisual: React.FC = () => {
 
       </div>
 
-      {/* ========================================================
-          BOTTOM ROW: 3 Horizontal Stat Metric Cards
-          ======================================================== */}
-      <div className="relative z-10 pt-3 border-t border-slate-200/80 dark:border-purple-500/20 grid grid-cols-3 gap-2.5 text-center">
-        
-        {/* Stat 1 (Left): Large Gold 40% Optimization */}
-        <div className="p-2.5 rounded-xl bg-slate-50/90 dark:bg-[#140C30] border border-slate-200/80 dark:border-purple-500/20 hover-card-glow cursor-pointer transition-colors">
-          <div className="text-base sm:text-lg font-black text-[#D97706] dark:text-[#F59E0B] font-mono leading-tight">
-            ۴۰٪ بهینه‌سازی
-          </div>
-          <div className="text-[10px] text-slate-600 dark:text-slate-300 font-body mt-0.5">
-            کاهش اصطکاک فرآیندی
-          </div>
-        </div>
-
-        {/* Stat 2 (Center): Large Cyan < 25ms */}
-        <div className="p-2.5 rounded-xl bg-slate-50/90 dark:bg-[#140C30] border border-slate-200/80 dark:border-purple-500/20 hover-card-glow cursor-pointer transition-colors">
-          <div className="text-base sm:text-lg font-black text-sky-600 dark:text-[#22D3EE] font-mono leading-tight" dir="ltr">
-            &lt; ۲۵ ms
-          </div>
-          <div className="text-[10px] text-slate-600 dark:text-slate-300 font-body mt-0.5">
-            سرعت پردازش داده
-          </div>
-        </div>
-
-        {/* Stat 3 (Right): Large Slate/White 151 Systems */}
-        <div className="p-2.5 rounded-xl bg-slate-50/90 dark:bg-[#140C30] border border-slate-200/80 dark:border-purple-500/20 hover-card-glow cursor-pointer transition-colors">
-          <div className="text-base sm:text-lg font-black text-slate-900 dark:text-white font-mono leading-tight">
-            ۱۵۱ سامانه
-          </div>
-          <div className="text-[10px] text-slate-600 dark:text-slate-300 font-body mt-0.5">
-            راهکارهای عملیاتی
-          </div>
-        </div>
-
-      </div>
-
     </div>
   );
 };

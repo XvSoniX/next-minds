@@ -20,7 +20,7 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
   return (
     <div className={`space-y-3.5 mb-10 text-start ${isCenter ? 'text-center mx-auto max-w-3xl' : 'max-w-2xl'}`}>
       {badge && (
-        <div className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sky-600 dark:text-sky-400 text-xs font-bold font-mono uppercase tracking-wider ${isCenter ? 'justify-center' : ''}`}>
+        <div className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-slate-100 dark:bg-slate-800 text-sky-600 dark:text-sky-400 text-xs font-bold font-body ${isCenter ? 'justify-center' : ''}`}>
           {badgeIcon}
           <span>{badge}</span>
         </div>

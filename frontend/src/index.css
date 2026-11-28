@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Geist:wght@300;400;500;600;700;800&display=swap');
 @import "vazirmatn/Vazirmatn-font-face.css";
+@import "sahel-font/dist/font-face.css";
 @import "tailwindcss";
 
 /* -------------------------------------------------------------
@@ -48,7 +49,7 @@
   --text-secondary: #475569;
   --text-muted: #64748B;
 
-  --font-persian: 'Peyda', 'Vazirmatn', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-persian: 'Sahel', 'Peyda', 'Vazirmatn', -apple-system, BlinkMacSystemFont, sans-serif;
   --font-en: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
 }
 

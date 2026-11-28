@@ -37,7 +37,7 @@ export const HomePage: React.FC = () => {
   const getPhotoSrc = (person: TeamMember) => {
     if (person.photo) {
       if (person.photo.startsWith('http')) return person.photo;
-      const base = import.meta.env.VITE_API_BASE_URL || 'http://localhost:9000';
+      const base = import.meta.env.VITE_API_BASE_URL || '';
       return `${base}${person.photo.startsWith('/') ? '' : '/'}${person.photo}`;
     }
     return `/team/${person.slug}.jpg`;
@@ -274,7 +274,7 @@ export const HomePage: React.FC = () => {
           
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
             <div className="space-y-3">
-              <div className="inline-flex items-center gap-2 text-xs font-bold text-sky-600 dark:text-cyan-400 tracking-wider uppercase font-mono">
+              <div className="inline-flex items-center gap-2 text-xs font-bold text-sky-600 dark:text-cyan-400 font-body">
                 <Layers className="w-4 h-4" />
                 <span>{isFa ? 'اکوسیستم راهکارها و پروژه‌ها' : 'Verified Deployments'}</span>
               </div>
@@ -461,7 +461,7 @@ export const HomePage: React.FC = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center text-start">
             
             <div className="lg:col-span-8 space-y-4">
-              <div className="inline-flex items-center gap-2 text-xs font-bold text-sky-600 dark:text-cyan-400 font-mono tracking-wider uppercase">
+              <div className="inline-flex items-center gap-2 text-xs font-bold text-sky-600 dark:text-cyan-400 font-body">
                 <Building2 className="w-4 h-4" />
                 <span>{isFa ? 'هویت حقوقی و ساختار شرکتی' : 'Corporate Governance'}</span>
               </div>
