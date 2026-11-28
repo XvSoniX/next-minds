@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#090D16" />
+  <circle cx="600" cy="200" r="300" fill="#2563EB" fill-opacity="0.12" filter="blur(80px)" />
+  <circle cx="800" cy="350" r="250" fill="#38BDF8" fill-opacity="0.1" filter="blur(90px)" />
+
+  <!-- Grid overlay -->
+  <path d="M0 0h1200v630H0z" fill="url(#grid)" />
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0v40" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1" />
+    </pattern>
+    <linearGradient id="ogGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+
+  <!-- Logo Mark -->
+  <g transform="translate(140, 160)">
+    <rect width="100" height="100" rx="28" fill="#0F172A" stroke="rgba(255,255,255,0.15)" stroke-width="2" />
+    <path d="M28 72V28L50 56V28" stroke="url(#ogGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M50 72V44L72 72V28" stroke="url(#ogGrad)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="28" cy="28" r="4.5" fill="#38BDF8" />
+    <circle cx="50" cy="56" r="4.5" fill="#60A5FA" />
+    <circle cx="72" cy="28" r="4.5" fill="#38BDF8" />
+  </g>
+
+  <!-- Typography -->
+  <text x="270" y="210" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">Next<tspan fill="#38BDF8">Minds</tspan></text>
+  <text x="270" y="250" fill="#94A3B8" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="500">Enterprise Software Architecture, Data Engineering &amp; Power BI</text>
+
+  <!-- Persian Sub-branding -->
+  <text x="140" y="380" fill="#F8FAFC" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="700">شرکت تکاپوگران سپهر مانا (شماره ثبت ۶۷۶۱۸۳)</text>
+  <text x="140" y="425" fill="#64748B" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="400">معماری نرم‌افزار، توسعه پلتفرم‌های ابری و هوش تجاری سازمانی</text>
+
+  <!-- URL Tag -->
+  <rect x="140" y="490" width="220" height="44" rx="12" fill="#1E293B" stroke="rgba(255,255,255,0.1)" />
+  <text x="170" y="519" fill="#38BDF8" font-family="monospace" font-size="18" font-weight="700">nextminds.ir</text>
+</svg>

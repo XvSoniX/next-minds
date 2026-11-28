@@ -1,0 +1,39 @@
+{
+  "brand": {
+    "name": "NextMinds",
+    "enName": "NextMinds",
+    "corporateName": "Takapoo Garan Sepehr Mana Co.",
+    "registrationNumber": "676183",
+    "tagline": "Software Architecture, Data Engineering & AI Solutions"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "solutions": "Solutions",
+    "approach": "Our Approach",
+    "dashboards": "Dashboards",
+    "projects": "Projects",
+    "hackathon": "Hackathon",
+    "about": "About",
+    "team": "Our Team",
+    "surveys": "Surveys",
+    "contact": "Contact",
+    "collaboration": "Start Partnership"
+  },
+  "hero": {
+    "badge": "Enterprise Intelligence & Modern Engineering",
+    "title": "Turning Complexity into Scalable Digital Advantage",
+    "description": "From problem discovery to system architecture, software delivery, data pipelines, and analytics dashboards; we craft interconnected systems that drive measurable organizational growth.",
+    "ctaPrimary": "Explore Solutions",
+    "ctaSecondary": "About Us & Projects"
+  },
+  "about": {
+    "title": "About NextMinds & Takapoo Garan Sepehr Mana",
+    "description": "NextMinds is the technology and venture brand of Takapoo Garan Sepehr Mana Co. (Registration No. 676183). We combine enterprise management insights with deep software engineering and business intelligence to engineer mission-critical systems."
+  },
+  "contact": {
+    "phone": "+98 991 277 7691",
+    "email": "tgsepma@gmail.com",
+    "rights": "All rights reserved by Takapoo Garan Sepehr Mana (NextMinds)."
+  }
+}

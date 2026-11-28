@@ -1,0 +1,338 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Geist:wght@300;400;500;600;700;800&display=swap');
+@import "vazirmatn/Vazirmatn-font-face.css";
+@import "tailwindcss";
+
+/* -------------------------------------------------------------
+   Tailwind v4 Selector-based Dark Mode
+------------------------------------------------------------- */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* -------------------------------------------------------------
+   Typography: Peyda / Dana / Vazirmatn + Space Grotesk
+------------------------------------------------------------- */
+@font-face {
+  font-family: 'Peyda';
+  src: url('/fonts/peyda.woff2') format('woff2'),
+       url('/fonts/peyda.woff') format('woff');
+  font-weight: 300 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dana';
+  src: url('/fonts/dana.woff2') format('woff2'),
+       url('/fonts/dana.woff') format('woff');
+  font-weight: 300 900;
+  font-display: swap;
+}
+
+:root {
+  /* =========================================================
+     LIGHT MODE (White-Dominant + Logo Accents: Blue, Cyan, Green, Gold)
+     ========================================================= */
+  --bg-base: #FFFFFF;
+  --bg-surface: #F8FAFC;
+  --bg-elevated: #FFFFFF;
+  --bg-card: rgba(255, 255, 255, 0.9);
+  --bg-footer: #F1F5F9;
+
+  --border-glass: rgba(226, 232, 240, 0.9);
+  --border-subtle: rgba(0, 0, 0, 0.08);
+
+  --accent-purple: #8B5CF6;
+  --accent-cyan: #0284C7;
+  --accent-emerald: #10B981;
+  --accent-gold: #F59E0B;
+
+  --text-primary: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #64748B;
+
+  --font-persian: 'Peyda', 'Vazirmatn', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-en: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+}
+
+html.dark {
+  /* =========================================================
+     DARK MODE (Midnight Navy-Black + Faded Green, Cyan, Blue)
+     ========================================================= */
+  --bg-base: #060B14;
+  --bg-surface: #0B1324;
+  --bg-elevated: #0E1A32;
+  --bg-card: rgba(11, 19, 36, 0.85);
+  --bg-footer: #040810;
+
+  --border-glass: rgba(6, 182, 212, 0.25);
+  --border-subtle: rgba(255, 255, 255, 0.1);
+
+  --accent-purple: #A855F7;
+  --accent-cyan: #22D3EE;
+  --accent-emerald: #34D399;
+  --accent-gold: #F59E0B;
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #94A3B8;
+}
+
+html {
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  scroll-behavior: smooth;
+  font-family: var(--font-persian);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+  background-color: transparent;
+  color: var(--text-primary);
+  min-height: 100vh;
+  position: relative;
+}
+
+/* =============================================================
+   1. Seamless Unified Background (No Sharp Horizontal Cuts!)
+============================================================= */
+.cosmic-nebula-container {
+  position: fixed;
+  inset: 0;
+  z-index: -10;
+  pointer-events: none;
+  overflow: hidden;
+  transition: background-color 0.3s ease;
+}
+
+/* Background base color */
+.cosmic-nebula-container {
+  background-color: #F8FAFC;
+}
+html.dark .cosmic-nebula-container {
+  background-color: #060B14;
+}
+
+/* Halos Layer: Smooth, Seamless across entire page height */
+.cosmic-nebula-halos {
+  position: absolute;
+  inset: 0;
+  will-change: opacity;
+  animation: cosmicBreathe 10s ease-in-out infinite alternate;
+}
+
+/* Light Mode: Soft watercolor fusions of Green, Cyan, Blue, and Gold */
+.cosmic-nebula-halos {
+  background-image: 
+    radial-gradient(circle at 18% 28%, rgba(16, 185, 129, 0.08) 0%, transparent 55%),
+    radial-gradient(circle at 78% 24%, rgba(6, 182, 212, 0.09) 0%, transparent 52%),
+    radial-gradient(circle at 48% 12%, rgba(2, 132, 199, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 25% 70%, rgba(245, 158, 11, 0.06) 0%, transparent 55%),
+    radial-gradient(circle at 75% 75%, rgba(6, 182, 212, 0.07) 0%, transparent 60%);
+}
+
+/* Dark Mode: Vibrant Faded Green, Cyan, Blue, Navy, and Deep Space */
+html.dark .cosmic-nebula-halos {
+  background-image: 
+    /* Emerald Green Halo (سبز زمردی) */
+    radial-gradient(circle at 18% 30%, rgba(16, 185, 129, 0.18) 0%, rgba(16, 185, 129, 0.04) 40%, transparent 65%),
+    /* Luminous Turquoise/Cyan Halo (فیروزه‌ای) */
+    radial-gradient(circle at 78% 26%, rgba(6, 182, 212, 0.22) 0%, rgba(34, 211, 238, 0.05) 35%, transparent 60%),
+    /* Electric Royal Blue Halo (آبی) */
+    radial-gradient(circle at 48% 12%, rgba(29, 78, 216, 0.22) 0%, rgba(2, 132, 199, 0.06) 32%, transparent 58%),
+    /* Lower Ambient Halos (بخش‌های پایینی صفحه تا فوتر) */
+    radial-gradient(circle at 22% 68%, rgba(16, 185, 129, 0.12) 0%, transparent 60%),
+    radial-gradient(circle at 78% 72%, rgba(6, 182, 212, 0.14) 0%, transparent 65%),
+    radial-gradient(circle at 50% 90%, rgba(14, 116, 144, 0.16) 0%, rgba(11, 19, 36, 0.6) 50%, transparent 75%);
+}
+
+@keyframes cosmicBreathe {
+  0% {
+    opacity: 0.75;
+    transform: scale(0.99);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1.01);
+  }
+}
+
+/* Starfield Pattern Layer */
+.cosmic-nebula-stars {
+  position: absolute;
+  inset: 0;
+}
+
+/* Light mode stars: subtle light gray particles */
+.cosmic-nebula-stars {
+  background-image: 
+    radial-gradient(1px 1px at 30px 45px, rgba(15, 23, 42, 0.15) 50%, transparent 0),
+    radial-gradient(1.5px 1.5px at 170px 85px, rgba(2, 132, 199, 0.2) 50%, transparent 0),
+    radial-gradient(1px 1px at 320px 65px, rgba(16, 185, 129, 0.25) 50%, transparent 0),
+    radial-gradient(1.5px 1.5px at 530px 115px, rgba(6, 182, 212, 0.25) 50%, transparent 0);
+  background-size: 680px 340px;
+  opacity: 0.45;
+}
+
+/* Dark mode stars: glowing points */
+html.dark .cosmic-nebula-stars {
+  background-image: 
+    radial-gradient(1px 1px at 30px 45px, rgba(255, 255, 255, 0.65) 50%, transparent 0),
+    radial-gradient(1px 1px at 95px 135px, rgba(255, 255, 255, 0.4) 50%, transparent 0),
+    radial-gradient(1.5px 1.5px at 170px 85px, rgba(16, 185, 129, 0.7) 50%, transparent 0),
+    radial-gradient(1px 1px at 230px 210px, rgba(255, 255, 255, 0.5) 50%, transparent 0),
+    radial-gradient(2px 2px at 320px 65px, rgba(245, 158, 11, 0.6) 50%, transparent 0),
+    radial-gradient(1px 1px at 420px 175px, rgba(255, 255, 255, 0.55) 50%, transparent 0),
+    radial-gradient(1.5px 1.5px at 530px 115px, rgba(34, 211, 238, 0.7) 50%, transparent 0),
+    radial-gradient(1px 1px at 640px 250px, rgba(255, 255, 255, 0.4) 50%, transparent 0);
+  background-size: 680px 340px;
+  opacity: 0.6;
+}
+
+/* Subtle Tech Grid Layer */
+.cosmic-nebula-grid {
+  position: absolute;
+  inset: 0;
+  background-size: 48px 48px;
+}
+
+.cosmic-nebula-grid {
+  background-image: 
+    linear-gradient(to right, rgba(15, 23, 42, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(15, 23, 42, 0.03) 1px, transparent 1px);
+}
+
+html.dark .cosmic-nebula-grid {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+}
+
+html[dir="rtl"] {
+  font-family: var(--font-persian);
+}
+
+html[dir="ltr"] {
+  font-family: var(--font-en);
+}
+
+/* Typography Utility Classes */
+.font-brand {
+  font-family: 'Space Grotesk', var(--font-en), var(--font-persian) !important;
+}
+
+.font-body {
+  font-family: var(--font-persian) !important;
+}
+
+/* Lightweight Text Gradient */
+.text-gradient-neural {
+  background: linear-gradient(135deg, #0284C7 0%, #06B6D4 50%, #059669 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+
+html.dark .text-gradient-neural {
+  background: linear-gradient(135deg, #38BDF8 0%, #22D3EE 50%, #34D399 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Lightweight Glass/Panel Styles */
+.glass-panel {
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(226, 232, 240, 0.95);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  color: #0F172A;
+  transition: all 0.25s ease-out;
+}
+
+html.dark .glass-panel {
+  background-color: rgba(11, 19, 36, 0.85);
+  border: 1px solid rgba(6, 182, 212, 0.25);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+  color: #F8FAFC;
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(2, 132, 199, 0.5);
+  box-shadow: 0 8px 30px rgba(2, 132, 199, 0.12);
+}
+
+html.dark .glass-panel-hover:hover {
+  border-color: rgba(34, 211, 238, 0.5);
+  box-shadow: 0 8px 30px rgba(2, 132, 199, 0.25);
+}
+
+/* =============================================================
+   2. GPU-Accelerated CSS Animations & Staggered Transitions
+============================================================= */
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-badge {
+  animation: heroFadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: 50ms;
+}
+
+.animate-hero-title {
+  animation: heroFadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: 150ms;
+}
+
+.animate-hero-desc {
+  animation: heroFadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: 250ms;
+}
+
+.animate-hero-actions {
+  animation: heroFadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: 350ms;
+}
+
+.animate-hero-features {
+  animation: heroFadeUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: 450ms;
+}
+
+.animate-hero-visual {
+  animation: heroFadeUp 0.75s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: 200ms;
+}
+
+/* Gentle SVG Pulse (3.5s duration) */
+@keyframes gentlePulse {
+  0%, 100% {
+    opacity: 0.45;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+
+.animate-gentle-pulse {
+  animation: gentlePulse 3.5s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Interactive Card & Button Hover Glows */
+.hover-card-glow {
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hover-card-glow:hover {
+  background-color: #FFFFFF !important;
+  border-color: rgba(2, 132, 199, 0.5) !important;
+  box-shadow: 0 4px 20px rgba(2, 132, 199, 0.12);
+}
+
+html.dark .hover-card-glow:hover {
+  background-color: #0E1A32 !important;
+  border-color: rgba(6, 182, 212, 0.5) !important;
+  box-shadow: 0 4px 20px rgba(6, 182, 212, 0.22);
+}

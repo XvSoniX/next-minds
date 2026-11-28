@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="orbitGlow" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+    <linearGradient id="purpleHalf" x1="10" y1="10" x2="32" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C026D3" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="blueHalf" x1="32" y1="10" x2="54" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00D2FF" />
+      <stop offset="100%" stop-color="#0284C7" />
+    </linearGradient>
+  </defs>
+
+  <!-- Cosmic Background Disc -->
+  <circle cx="32" cy="32" r="30" fill="#0E1424" stroke="rgba(255,255,255,0.15)" stroke-width="1.5" />
+
+  <!-- Orbit Ring -->
+  <ellipse cx="32" cy="32" rx="28" ry="11" transform="rotate(-25 32 32)" stroke="url(#orbitGlow)" stroke-width="2.5" fill="none" opacity="0.9" />
+
+  <!-- Left Organic Brain Half -->
+  <path d="M 31 16 C 22 16 17 22 17 29 C 17 35 22 41 27 44 L 31 46 Z" fill="url(#purpleHalf)" />
+  
+  <!-- Right Circuit Brain Half -->
+  <path d="M 33 16 C 42 16 47 22 47 29 C 47 35 42 41 37 44 L 33 46 Z" fill="url(#blueHalf)" />
+
+  <!-- Golden Trunk / Roots -->
+  <path d="M 30 46 Q 32 53 28 58 M 32 46 L 32 58 M 34 46 Q 32 53 36 58" stroke="#FBBF24" stroke-width="2" stroke-linecap="round" />
+  
+  <!-- Circuit Nodes -->
+  <circle cx="39" cy="24" r="1.5" fill="#FFFFFF" />
+  <circle cx="43" cy="32" r="1.5" fill="#FFFFFF" />
+  <circle cx="38" cy="38" r="1.5" fill="#FFFFFF" />
+</svg>
