@@ -47,18 +47,30 @@ export const HackathonPage: React.FC = () => {
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-2xl mx-auto pt-4 text-start font-body">
           <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-white/5">
             <Terminal className="w-5 h-5 text-sky-600 dark:text-sky-400 mb-2" />
-            <div className="text-xs font-bold text-slate-900 dark:text-white font-brand">داوری خودکار</div>
-            <div className="text-[11px] text-slate-500">ارزیابی فنی بلادرنگ الگوریتم‌ها</div>
+            <div className="text-xs font-bold text-slate-900 dark:text-white font-brand">
+              {isFa ? 'داوری خودکار' : 'Automated Judging'}
+            </div>
+            <div className="text-[11px] text-slate-500">
+              {isFa ? 'ارزیابی فنی بلادرنگ الگوریتم‌ها' : 'Real-Time Technical Evaluation'}
+            </div>
           </div>
           <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-white/5">
             <Award className="w-5 h-5 text-amber-600 dark:text-amber-400 mb-2" />
-            <div className="text-xs font-bold text-slate-900 dark:text-white font-brand">لیدربورد زنده</div>
-            <div className="text-[11px] text-slate-500">رتبه‌بندی شفاف تیم‌های شرکت‌کننده</div>
+            <div className="text-xs font-bold text-slate-900 dark:text-white font-brand">
+              {isFa ? 'لیدربورد زنده' : 'Live Leaderboard'}
+            </div>
+            <div className="text-[11px] text-slate-500">
+              {isFa ? 'رتبه‌بندی شفاف تیم‌های شرکت‌کننده' : 'Transparent Team Standings'}
+            </div>
           </div>
           <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-100 dark:border-white/5">
             <Users className="w-5 h-5 text-purple-600 dark:text-purple-400 mb-2" />
-            <div className="text-xs font-bold text-slate-900 dark:text-white font-brand">منتورینگ تخصصی</div>
-            <div className="text-[11px] text-slate-500">راهبری توسط ارشدترین مهندسان</div>
+            <div className="text-xs font-bold text-slate-900 dark:text-white font-brand">
+              {isFa ? 'منتورینگ تخصصی' : 'Expert Mentorship'}
+            </div>
+            <div className="text-[11px] text-slate-500">
+              {isFa ? 'راهبری توسط ارشدترین مهندسان' : 'Led by Senior Tech Architects'}
+            </div>
           </div>
         </div>
       </div>

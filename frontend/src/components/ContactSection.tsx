@@ -1,9 +1,17 @@
 import React, { useState } from 'react';
+import { useParams } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 import { Send, Phone, Mail, CheckCircle2, MapPin } from 'lucide-react';
 import { contactApi } from '../api';
 import { SectionHeading } from './SectionHeading';
 
-export const ContactSection: React.FC<{ isFa?: boolean }> = ({ isFa = true }) => {
+export const ContactSection: React.FC<{ isFa?: boolean }> = ({ isFa: propIsFa }) => {
+  const { lang } = useParams();
+  const { i18n } = useTranslation();
+  const isFa = propIsFa !== undefined
+    ? propIsFa
+    : (lang ? lang === 'fa' : !i18n.language.startsWith('en'));
+
   const [formData, setFormData] = useState({
     name: '',
     organization: '',

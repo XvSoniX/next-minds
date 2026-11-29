@@ -503,7 +503,7 @@ export const HomePage: React.FC = () => {
       {/* ========================================================
           CONTACT SECTION
           ======================================================== */}
-      <ContactSection />
+      <ContactSection isFa={isFa} />
 
     </div>
   );

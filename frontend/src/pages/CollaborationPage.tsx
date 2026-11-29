@@ -157,7 +157,7 @@ export const CollaborationPage: React.FC = () => {
             <div className="flex items-center justify-between pt-2">
               <div className="flex items-center gap-2 text-xs text-slate-500 font-body">
                 <ShieldCheck className="w-4 h-4 text-emerald-500" />
-                <span>اطلاعات شما نزد شرکت تکاپوگران سپهر مانا محرمانه است.</span>
+                <span>{isFa ? 'اطلاعات شما نزد شرکت تکاپوگران سپهر مانا محرمانه است.' : 'Your data is strictly confidential with Takapoo Garan Sepehr Mana Co.'}</span>
               </div>
 
               <button
