@@ -1,4 +1,5 @@
 import React from 'react';
+import { useTranslation } from 'react-i18next';
 
 interface BrandMarkProps {
   className?: string;
@@ -7,6 +8,9 @@ interface BrandMarkProps {
 }
 
 export const BrandMark: React.FC<BrandMarkProps> = ({ className = '', size = 44, showText = false }) => {
+  const { i18n } = useTranslation();
+  const isFa = !i18n.language.startsWith('en');
+
   return (
     <div className={`inline-flex items-center gap-3 shrink-0 ${className}`}>
       {/* Circle Logo with Light/Dark contrast glow */}
@@ -26,7 +30,7 @@ export const BrandMark: React.FC<BrandMarkProps> = ({ className = '', size = 44,
         {/* Transparent Circular Logo */}
         <img
           src="/logo-transparent.png"
-          alt="لوگوی شرکت تکاپوگران سپهر مانا"
+          alt={isFa ? "لوگوی شرکت تکاپوگران سپهر مانا" : "Takapoo Garan Sepehr Mana Logo"}
           className="relative z-10 w-full h-full object-contain filter drop-shadow-[0_0_10px_rgba(56,189,248,0.5)] transition-transform duration-300 hover:scale-105"
         />
       </div>
@@ -40,7 +44,7 @@ export const BrandMark: React.FC<BrandMarkProps> = ({ className = '', size = 44,
             Next<span className="text-sky-600 dark:text-[#38BDF8]">Minds</span>
           </span>
           <span className="text-[11px] font-medium text-slate-500 dark:text-[#CBD5E1] leading-tight font-body transition-colors">
-            تکاپوگران سپهر مانا
+            {isFa ? 'تکاپوگران سپهر مانا' : 'Takapoo Garan Sepehr Mana'}
           </span>
         </div>
       )}

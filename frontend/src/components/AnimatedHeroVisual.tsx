@@ -1,4 +1,5 @@
 import React from 'react';
+import { useParams } from 'react-router-dom';
 import { 
   Database, 
   ShieldCheck, 
@@ -9,6 +10,9 @@ import {
 } from 'lucide-react';
 
 export const AnimatedHeroVisual: React.FC = () => {
+  const { lang = 'fa' } = useParams();
+  const isFa = lang === 'fa';
+
   return (
     <div className="relative w-full max-w-2xl mx-auto rounded-2xl bg-white dark:bg-[#100926] border border-slate-200/90 dark:border-purple-500/30 p-5 sm:p-6 shadow-xl shadow-slate-200/50 dark:shadow-[0_12px_40px_rgba(0,0,0,0.6)] overflow-hidden transition-all duration-300 text-slate-800 dark:text-slate-100">
       
@@ -56,10 +60,10 @@ export const AnimatedHeroVisual: React.FC = () => {
             -------------------------------------------------------- */}
         <div className="md:col-span-4 flex flex-col gap-3 justify-between">
           
-          {/* Box 1 (Top): هوش مصنوعی و داده (3-Layer Neural Network SVG) */}
+          {/* Box 1 (Top): AI & Data (3-Layer Neural Network SVG) */}
           <div className="p-3 rounded-xl bg-slate-50/90 dark:bg-[#140C30] border border-slate-200/80 dark:border-purple-500/25 relative overflow-hidden flex flex-col justify-between hover-card-glow cursor-pointer transition-colors">
             <div className="flex items-center justify-between text-[11px] font-bold text-slate-800 dark:text-slate-200 font-brand mb-1">
-              <span>هوش مصنوعی و داده</span>
+              <span>{isFa ? 'هوش مصنوعی و داده' : 'AI & Deep Inference'}</span>
               <span className="text-[9px] font-mono text-sky-600 dark:text-cyan-300">AI / ML</span>
             </div>
 
@@ -110,10 +114,10 @@ export const AnimatedHeroVisual: React.FC = () => {
             </div>
           </div>
 
-          {/* Box 2 (Bottom): توپولوژی شبکه و داده (Distributed Topology Graph) */}
+          {/* Box 2 (Bottom): Topology Graph */}
           <div className="p-3 rounded-xl bg-slate-50/90 dark:bg-[#140C30] border border-slate-200/80 dark:border-purple-500/25 relative overflow-hidden flex flex-col justify-between hover-card-glow cursor-pointer transition-colors">
             <div className="flex items-center justify-between text-[11px] font-bold text-slate-800 dark:text-slate-200 font-brand mb-1">
-              <span>توپولوژی شبکه و داده</span>
+              <span>{isFa ? 'توپولوژی شبکه و داده' : 'Network & Data Topology'}</span>
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 dark:bg-cyan-400" />
             </div>
 
@@ -175,7 +179,7 @@ export const AnimatedHeroVisual: React.FC = () => {
               <div className="w-full h-full rounded-[14px] bg-white dark:bg-[#0A0518] flex items-center justify-center p-2 relative overflow-hidden shadow-inner">
                 <img 
                   src="/logo-transparent.png" 
-                  alt="هسته مانا" 
+                  alt={isFa ? "هسته مانا" : "Mana Core"} 
                   className="w-11 h-11 object-contain filter drop-shadow-[0_0_8px_rgba(56,189,248,0.5)]" 
                 />
               </div>
@@ -185,7 +189,7 @@ export const AnimatedHeroVisual: React.FC = () => {
           {/* 2. Headline */}
           <div className="my-1.5">
             <h4 className="font-brand font-extrabold text-base text-slate-900 dark:text-white tracking-tight transition-colors">
-              هسته یکپارچگی مانا
+              {isFa ? 'هسته یکپارچگی مانا' : 'Mana Integration Core'}
             </h4>
           </div>
           
@@ -200,10 +204,10 @@ export const AnimatedHeroVisual: React.FC = () => {
             </div>
           </div>
 
-          {/* 4. Bottom Gold Text: تراز پایایی ۹۹.۹٪ */}
+          {/* 4. Bottom Gold Text: Reliability */}
           <div className="mt-2 pt-2.5 border-t border-slate-200 dark:border-purple-500/25 w-full flex items-center justify-center gap-1.5 text-xs font-bold text-[#D97706] dark:text-[#F59E0B] font-brand">
             <Sparkles className="w-3.5 h-3.5 text-[#F59E0B]" />
-            <span>تراز پایایی ۹۹.۹٪</span>
+            <span>{isFa ? 'تراز پایایی ۹۹.۹٪' : '99.9% Reliability Grade'}</span>
           </div>
         </div>
 
@@ -212,12 +216,16 @@ export const AnimatedHeroVisual: React.FC = () => {
             -------------------------------------------------------- */}
         <div className="md:col-span-4 flex flex-col gap-2.5 justify-between">
           
-          {/* Box 1: تحلیل داده / هوش تجاری */}
+          {/* Box 1: Analytics / BI */}
           <div className="p-2.5 px-3 rounded-xl bg-slate-50/90 dark:bg-[#140C30] border border-slate-200/80 dark:border-purple-500/25 flex flex-col justify-between hover-card-glow cursor-pointer transition-colors">
             <div className="flex items-center justify-between mb-1.5">
               <div className="text-start">
-                <div className="text-[11px] font-bold text-slate-800 dark:text-white font-brand">تحلیل داده</div>
-                <div className="text-[9px] text-slate-500 dark:text-slate-400 font-body">داشبوردهای هوش تجاری</div>
+                <div className="text-[11px] font-bold text-slate-800 dark:text-white font-brand">
+                  {isFa ? 'تحلیل داده' : 'Data Analytics'}
+                </div>
+                <div className="text-[9px] text-slate-500 dark:text-slate-400 font-body">
+                  {isFa ? 'داشبوردهای هوش تجاری' : 'BI Dashboards'}
+                </div>
               </div>
               <div className="p-1.5 rounded-lg bg-sky-100 dark:bg-cyan-500/15 text-sky-600 dark:text-[#22D3EE] border border-sky-200 dark:border-cyan-500/30">
                 <Database className="w-3.5 h-3.5" />
@@ -263,13 +271,15 @@ export const AnimatedHeroVisual: React.FC = () => {
             </div>
           </div>
 
-          {/* Box 3: سرعت پردازش / اتصال و امنیت */}
+          {/* Box 3: Secure Integration */}
           <div className="p-2.5 px-3 rounded-xl bg-slate-50/90 dark:bg-[#140C30] border border-slate-200/80 dark:border-purple-500/25 flex items-center justify-between hover-card-glow cursor-pointer transition-colors">
             <div className="text-start space-y-1">
-              <div className="text-[11px] font-bold text-slate-800 dark:text-white font-brand">اتصال پردازشی امن</div>
+              <div className="text-[11px] font-bold text-slate-800 dark:text-white font-brand">
+                {isFa ? 'اتصال پردازشی امن' : 'Secure Integration'}
+              </div>
               <div className="inline-flex items-center gap-1 px-1.5 py-0.5 rounded bg-sky-100 dark:bg-purple-900/60 text-sky-800 dark:text-purple-200 text-[9px] font-mono border border-sky-200 dark:border-purple-500/30">
                 <ShieldCheck className="w-2.5 h-2.5 text-emerald-600 dark:text-emerald-400" />
-                <span>یکپارچه‌سازی امن</span>
+                <span>{isFa ? 'یکپارچه‌سازی امن' : 'Encrypted Gateway'}</span>
               </div>
             </div>
             {/* Gold connector link to center card */}

@@ -47,7 +47,7 @@ export const ContactSection: React.FC<{ isFa?: boolean }> = ({ isFa = true }) =>
 
           <div className="space-y-3.5 pt-2">
             <a
-              href="tel:+989912777691"
+              href="tel:+989912272691"
               className="flex items-center gap-3.5 p-4 rounded-2xl bg-slate-50 dark:bg-[#0B0719]/80 border border-slate-200 dark:border-purple-500/20 hover:border-sky-400 dark:hover:border-cyan-400/50 hover:bg-white dark:hover:bg-[#1A1235] transition-all text-slate-800 dark:text-slate-200 shadow-sm group"
             >
               <div className="p-2.5 rounded-xl bg-sky-100 dark:bg-cyan-500/10 text-sky-600 dark:text-cyan-400 group-hover:scale-105 transition-transform">
@@ -55,7 +55,7 @@ export const ContactSection: React.FC<{ isFa?: boolean }> = ({ isFa = true }) =>
               </div>
               <div>
                 <div className="text-[11px] text-slate-500 dark:text-purple-300/70 font-body">{isFa ? 'تماس مستقیم تلفنی' : 'Direct Phone'}</div>
-                <div className="text-sm font-bold font-mono text-slate-900 dark:text-white" dir="ltr">0991 277 7691</div>
+                <div className="text-sm font-bold font-mono text-slate-900 dark:text-white" dir="ltr">0991 227 2691</div>
               </div>
             </a>
 
@@ -78,7 +78,9 @@ export const ContactSection: React.FC<{ isFa?: boolean }> = ({ isFa = true }) =>
               </div>
               <div>
                 <div className="text-[11px] text-slate-500 dark:text-purple-300/70 font-body">{isFa ? 'مرکز عملیات' : 'Location'}</div>
-                <div className="text-xs font-semibold font-body text-slate-800 dark:text-slate-200">تهران، شرکت تکاپوگران سپهر مانا</div>
+                <div className="text-xs font-semibold font-body text-slate-800 dark:text-slate-200">
+                  {isFa ? 'تهران، شرکت تکاپوگران سپهر مانا' : 'Tehran, Takapoo Garan Sepehr Mana Co.'}
+                </div>
               </div>
             </div>
           </div>

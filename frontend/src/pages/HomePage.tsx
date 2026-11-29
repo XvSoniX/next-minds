@@ -64,7 +64,9 @@ export const HomePage: React.FC = () => {
                 <span className="w-2 h-2 rounded-full bg-[#0284C7] dark:bg-[#22D3EE] animate-pulse" />
                 <span className="font-brand font-bold text-slate-900 dark:text-white tracking-wide">NextMinds</span>
                 <span className="text-sky-500 dark:text-purple-400">|</span>
-                <span className="text-slate-600 dark:text-slate-300 font-body">شرکت تکاپوگران سپهر مانا (ثبت ۶۷۶۱۸۳)</span>
+                <span className="text-slate-600 dark:text-slate-300 font-body">
+                  {isFa ? 'شرکت تکاپوگران سپهر مانا (ثبت ۶۷۶۱۸۳)' : 'Takapoo Garan Sepehr Mana Co. (Reg. 676183)'}
+                </span>
               </div>
 
               {/* Large H1 Headline with Tight Leading and Gradient */}
@@ -116,15 +118,15 @@ export const HomePage: React.FC = () => {
               <div className="animate-hero-features pt-2 flex flex-wrap items-center gap-5 text-xs text-slate-700 dark:text-slate-300 font-body transition-colors">
                 <div className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-sky-600 dark:text-[#22D3EE] shrink-0" />
-                  <span>راهکارهای عملیاتی سازمانی</span>
+                  <span>{isFa ? 'راهکارهای عملیاتی سازمانی' : 'Enterprise Operational Solutions'}</span>
                 </div>
                 <div className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 dark:text-emerald-400 shrink-0" />
-                  <span>اتصال بلادرنگ داده‌ها</span>
+                  <span>{isFa ? 'اتصال بلادرنگ داده‌ها' : 'Real-Time Data Integration'}</span>
                 </div>
                 <div className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-sky-600 dark:text-[#22D3EE] shrink-0" />
-                  <span>معماری پایدار و امن</span>
+                  <span>{isFa ? 'معماری پایدار و امن' : 'Resilient & Secure Architecture'}</span>
                 </div>
               </div>
 
@@ -477,20 +479,20 @@ export const HomePage: React.FC = () => {
 
             <div className="lg:col-span-4 p-6 rounded-2xl bg-slate-50 dark:bg-[rgba(15,10,35,0.7)] border border-slate-200 dark:border-purple-500/25 space-y-3 font-body text-xs">
               <div className="flex justify-between py-1.5 border-b border-slate-200 dark:border-purple-500/20">
-                <span className="text-slate-500 dark:text-slate-400">شماره ثبت:</span>
-                <span className="font-bold text-slate-900 dark:text-white font-mono">۶۷۶۱۸۳</span>
+                <span className="text-slate-500 dark:text-slate-400">{isFa ? 'شماره ثبت:' : 'Registration No:'}</span>
+                <span className="font-bold text-slate-900 dark:text-white font-mono">{isFa ? '۶۷۶۱۸۳' : '676183'}</span>
               </div>
               <div className="flex justify-between py-1.5 border-b border-slate-200 dark:border-purple-500/20">
-                <span className="text-slate-500 dark:text-slate-400">دامنه اختصاصی:</span>
+                <span className="text-slate-500 dark:text-slate-400">{isFa ? 'دامنه اختصاصی:' : 'Dedicated Domain:'}</span>
                 <span className="font-bold text-sky-600 dark:text-cyan-400 font-mono">nextminds.ir</span>
               </div>
               <div className="flex justify-between py-1.5 border-b border-slate-200 dark:border-purple-500/20">
-                <span className="text-slate-500 dark:text-slate-400">ارتباط رسمی:</span>
+                <span className="text-slate-500 dark:text-slate-400">{isFa ? 'ارتباط رسمی:' : 'Official Contact:'}</span>
                 <span className="font-bold text-slate-900 dark:text-white font-mono">tgsepma@gmail.com</span>
               </div>
               <div className="flex justify-between py-1.5">
-                <span className="text-slate-500 dark:text-slate-400">مرکز نوآوری:</span>
-                <span className="font-bold text-slate-900 dark:text-white">تهران، ایران</span>
+                <span className="text-slate-500 dark:text-slate-400">{isFa ? 'مرکز نوآوری:' : 'Innovation Hub:'}</span>
+                <span className="font-bold text-slate-900 dark:text-white">{isFa ? 'تهران، ایران' : 'Tehran, Iran'}</span>
               </div>
             </div>
 

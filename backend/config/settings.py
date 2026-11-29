@@ -11,6 +11,28 @@ DEBUG = os.getenv('DEBUG', 'True') == 'True'
 
 ALLOWED_HOSTS = [host.strip() for host in os.getenv('ALLOWED_HOSTS', '*').split(',') if host.strip()]
 
+# CSRF Trusted Origins (Fixes 403 CSRF verification failed on domain / proxy)
+csrf_trusted = os.getenv('CSRF_TRUSTED_ORIGINS', '')
+if csrf_trusted:
+    CSRF_TRUSTED_ORIGINS = [origin.strip() for origin in csrf_trusted.split(',') if origin.strip()]
+else:
+    CSRF_TRUSTED_ORIGINS = [
+        'https://nextminds.ir',
+        'https://www.nextminds.ir',
+        'http://nextminds.ir',
+        'http://www.nextminds.ir',
+        'https://185.243.48.93',
+        'http://185.243.48.93',
+        'http://localhost',
+        'http://localhost:8000',
+        'http://localhost:9000',
+        'http://127.0.0.1',
+    ]
+
+SECURE_PROXY_SSL_HEADER = ('HTTP_X_FORWARDED_PROTO', 'https')
+USE_X_FORWARDED_HOST = True
+USE_X_FORWARDED_PORT = True
+
 INSTALLED_APPS = [
     'django.contrib.admin',
     'django.contrib.auth',

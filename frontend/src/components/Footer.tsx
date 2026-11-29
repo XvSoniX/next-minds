@@ -27,7 +27,7 @@ export const Footer: React.FC = () => {
                   Next<span className="text-sky-600 dark:text-cyan-400">Minds</span>
                 </span>
                 <span className="text-xs text-slate-500 dark:text-purple-300/80 font-body">
-                  شرکت تکاپوگران سپهر مانا
+                  {lang === 'fa' ? 'شرکت تکاپوگران سپهر مانا' : 'Takapoo Garan Sepehr Mana Co.'}
                 </span>
               </div>
             </div>
@@ -95,23 +95,23 @@ export const Footer: React.FC = () => {
             <ul className="space-y-2 text-xs sm:text-sm font-body text-slate-600 dark:text-slate-300">
               <li className="flex items-center gap-1.5 hover:text-sky-600 dark:hover:text-cyan-400 transition-colors cursor-default">
                 <span className="w-1.5 h-1.5 rounded-full bg-sky-500 dark:bg-cyan-400" />
-                <span>سامانه‌های کلان‌داده و تحلیل هوشمند</span>
+                <span>{lang === 'fa' ? 'سامانه‌های کلان‌داده و تحلیل هوشمند' : 'Big Data & Intelligent Analytics'}</span>
               </li>
               <li className="flex items-center gap-1.5 hover:text-sky-600 dark:hover:text-cyan-400 transition-colors cursor-default">
                 <span className="w-1.5 h-1.5 rounded-full bg-purple-500 dark:bg-purple-400" />
-                <span>داشبوردهای هوش تجاری (BI) سازمانی</span>
+                <span>{lang === 'fa' ? 'داشبوردهای هوش تجاری (BI) سازمانی' : 'Enterprise BI & Power BI Dashboards'}</span>
               </li>
               <li className="flex items-center gap-1.5 hover:text-sky-600 dark:hover:text-cyan-400 transition-colors cursor-default">
                 <span className="w-1.5 h-1.5 rounded-full bg-amber-500 dark:bg-amber-400" />
-                <span>معماری میکروسرویس و پایداری ابری</span>
+                <span>{lang === 'fa' ? 'معماری میکروسرویس و پایداری ابری' : 'Microservices & Cloud Resiliency'}</span>
               </li>
               <li className="flex items-center gap-1.5 hover:text-sky-600 dark:hover:text-cyan-400 transition-colors cursor-default">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 dark:bg-emerald-400" />
-                <span>پلتفرم‌های نظرسنجی و هوش اجتماعی</span>
+                <span>{lang === 'fa' ? 'پلتفرم‌های نظرسنجی و هوش اجتماعی' : 'Survey Platforms & Public Intelligence'}</span>
               </li>
               <li className="flex items-center gap-1.5 hover:text-sky-600 dark:hover:text-cyan-400 transition-colors cursor-default">
                 <span className="w-1.5 h-1.5 rounded-full bg-sky-500 dark:bg-cyan-400" />
-                <span>طراحی و برگزاری رویدادهای نوآوری و هکاتون</span>
+                <span>{lang === 'fa' ? 'طراحی و برگزاری رویدادهای نوآوری و هکاتون' : 'Innovation Events & Hackathon Platform'}</span>
               </li>
             </ul>
           </div>
@@ -142,7 +142,7 @@ export const Footer: React.FC = () => {
 
               <div className="flex items-start gap-2.5 text-slate-700 dark:text-slate-300 text-xs p-2 rounded-lg bg-white dark:bg-[#140E2B]/50 border border-slate-200 dark:border-purple-500/20 shadow-sm">
                 <MapPin className="w-4 h-4 text-amber-500 dark:text-amber-400 shrink-0 mt-0.5" />
-                <span>تهران، شرکت تکاپوگران سپهر مانا</span>
+                <span>{lang === 'fa' ? 'تهران، شرکت تکاپوگران سپهر مانا' : 'Tehran, Takapoo Garan Sepehr Mana Co.'}</span>
               </div>
             </div>
           </div>

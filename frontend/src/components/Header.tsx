@@ -36,13 +36,13 @@ export const Header: React.FC = () => {
               Next<span className="text-sky-600 dark:text-[#38BDF8]">Minds</span>
             </span>
             <span className="text-[11px] font-medium text-slate-500 dark:text-[#CBD5E1] leading-tight font-body -mt-0.5 transition-colors">
-              تکاپوگران سپهر مانا
+              {lang === 'fa' ? 'تکاپوگران سپهر مانا' : 'Takapoo Garan Sepehr Mana'}
             </span>
           </div>
         </Link>
 
         {/* Center: Navigation Links with Cyan/Sky Hover */}
-        <nav className="hidden lg:flex items-center gap-7" aria-label="ناوبری اصلی">
+        <nav className="hidden lg:flex items-center gap-7" aria-label={lang === 'fa' ? "ناوبری اصلی" : "Main Navigation"}>
           {navLinks.map((link) => (
             <Link
               key={link.key}
@@ -72,7 +72,7 @@ export const Header: React.FC = () => {
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             className="lg:hidden p-2 rounded-xl text-slate-700 dark:text-slate-300 hover:text-slate-900 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-purple-900/40 border border-slate-200 dark:border-purple-500/20 focus-visible:ring-2 focus-visible:ring-sky-400 cursor-pointer"
-            aria-label="منوی سایت"
+            aria-label={lang === 'fa' ? "منوی سایت" : "Site Menu"}
             aria-expanded={mobileMenuOpen}
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}

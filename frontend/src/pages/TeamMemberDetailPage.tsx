@@ -99,7 +99,7 @@ export const TeamMemberDetailPage: React.FC = () => {
         {/* Corporate Trust Box */}
         <div className="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-white/10 flex items-center gap-3 text-xs text-slate-600 dark:text-slate-400 font-body">
           <ShieldCheck className="w-4 h-4 text-emerald-500 shrink-0" />
-          <span>شرکت تکاپوگران سپهر مانا — شماره ثبت رسمی ۶۷۶۱۸۳</span>
+          <span>{lang === 'fa' ? 'شرکت تکاپوگران سپهر مانا — شماره ثبت رسمی ۶۷۶۱۸۳' : 'Takapoo Garan Sepehr Mana Co. — Reg. 676183'}</span>
         </div>
       </div>
     </div>
