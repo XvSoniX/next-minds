@@ -43,10 +43,10 @@ class CandidateAdmin(admin.ModelAdmin):
     def get_queryset(self, request):
         return super().get_queryset(request).select_related("result", "interview_result").prefetch_related("role_choices")
 
-    @admin.display(description="?????")
+    @admin.display(description="گزارش")
     def report_link(self, obj):
         url = reverse("admin:talent_candidate_report", args=[obj.pk])
-        return format_html('<a href="{}">?????? ?????</a>', url)
+        return format_html('<a href="{}">مشاهده گزارش</a>', url)
 
     def get_urls(self):
         custom = [path("candidate/<uuid:candidate_id>/report/", self.admin_site.admin_view(self.report_view), name="talent_candidate_report")]
@@ -85,12 +85,12 @@ class CandidateAdmin(admin.ModelAdmin):
                     candidate.status = Candidate.Status.INTERVIEWED
                     candidate.save(update_fields=["status", "updated_at"])
                 update_interview_ranks()
-                self.message_user(request, "????? ?????? ????? ??.", messages.SUCCESS)
+                self.message_user(request, "نتیجه مصاحبه ثبت شد.", messages.SUCCESS)
                 return redirect(request.path)
             except (ValueError, TypeError):
-                self.message_user(request, "??????? ? ???? ?? ?? ???? ???? ???? ????.", messages.ERROR)
+                self.message_user(request, "ورودی‌ها نامعتبر است؛ لطفاً مقادیر را بررسی کنید.", messages.ERROR)
         result = getattr(candidate, "result", None)
-        return TemplateResponse(request, "admin/talent/candidate/report.html", {**self.admin_site.each_context(request), "opts": self.model._meta, "title": f"????? {candidate}", "candidate": candidate, "report": result, "interview": getattr(candidate, "interview_result", None), "gaps": result.gaps if result else [], "role_matches": result.role_matches if result else {}, "recommendation_choices": InterviewResult.Recommendation.choices, "report_blocks": result.report if result else {}})
+        return TemplateResponse(request, "admin/talent/candidate/report.html", {**self.admin_site.each_context(request), "opts": self.model._meta, "title": f"گزارش {candidate}", "candidate": candidate, "report": result, "interview": getattr(candidate, "interview_result", None), "gaps": result.gaps if result else [], "role_matches": result.role_matches if result else {}, "recommendation_choices": InterviewResult.Recommendation.choices, "report_blocks": result.report if result else {}})
 
 
 @admin.register(InterviewResult)

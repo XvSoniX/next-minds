@@ -6,28 +6,28 @@
       "instrument": "bigfive",
       "dimension": "big5_openness",
       "stage": 1,
-      "text_fa": "?? ???? ??? ?? ???????? ???? ??? ??????.",
+      "text_fa": "از ایده‌های تازه و متفاوت لذت می‌برم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -40,28 +40,28 @@
       "instrument": "bigfive",
       "dimension": "big5_openness",
       "stage": 1,
-      "text_fa": "???? ????????? ?????? ???????? ????? ????.",
+      "text_fa": "به موضوع‌های متنوع و ناآشنا کنجکاو هستم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -74,28 +74,28 @@
       "instrument": "bigfive",
       "dimension": "big5_openness",
       "stage": 1,
-      "text_fa": "??????? ?????? ????? ??? ????? ???? ???.",
+      "text_fa": "دوست دارم مسائل را از زوایای تازه بررسی کنم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -108,28 +108,28 @@
       "instrument": "bigfive",
       "dimension": "big5_openness",
       "stage": 1,
-      "text_fa": "?? ?????????? ??? ???? ??????? ??????.",
+      "text_fa": "از هنر، موسیقی یا ادبیات الهام می‌گیرم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -142,28 +142,28 @@
       "instrument": "bigfive",
       "dimension": "big5_openness",
       "stage": 1,
-      "text_fa": "?? ????? ?????? ???? ????? ?????? ??????.",
+      "text_fa": "به‌سرعت با روش‌ها و ابزارهای جدید خو می‌گیرم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -176,28 +176,28 @@
       "instrument": "bigfive",
       "dimension": "big5_openness",
       "stage": 1,
-      "text_fa": "???????? ?? ????? ?????? ??? ??????? ?? ????? ???.",
+      "text_fa": "ترجیح می‌دهم به جای روش‌های تکراری، راه‌حل تازه بیازمایم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -210,28 +210,28 @@
       "instrument": "bigfive",
       "dimension": "big5_conscientiousness",
       "stage": 1,
-      "text_fa": "??????? ?? ?? ?????? ??? ??????.",
+      "text_fa": "کارهایم را با نظم و برنامه‌ریزی پیش می‌برم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -244,28 +244,28 @@
       "instrument": "bigfive",
       "dimension": "big5_conscientiousness",
       "stage": 1,
-      "text_fa": "???????? ?? ?? ???????? ?????? ??????.",
+      "text_fa": "به وعده‌هایی که می‌دهم پایبند می‌مانم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -278,28 +278,28 @@
       "instrument": "bigfive",
       "dimension": "big5_conscientiousness",
       "stage": 1,
-      "text_fa": "??? ?? ?????? ?????? ??? ?? ??????? ??????.",
+      "text_fa": "تا کار را کامل نکنم، رهایش نمی‌کنم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -312,28 +312,28 @@
       "instrument": "bigfive",
       "dimension": "big5_conscientiousness",
       "stage": 1,
-      "text_fa": "?????? ????????? ?? ??????? ?????? ??????.",
+      "text_fa": "جزئیات کار را با دقت بررسی می‌کنم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -346,28 +346,28 @@
       "instrument": "bigfive",
       "dimension": "big5_conscientiousness",
       "stage": 1,
-      "text_fa": "???? ?????? ??????????? ?????? ?? ???? ??????.",
+      "text_fa": "برای رسیدن به هدف، برنامه بلندمدت دارم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -380,28 +380,28 @@
       "instrument": "bigfive",
       "dimension": "big5_conscientiousness",
       "stage": 1,
-      "text_fa": "???? ?????? ????? ???? ????????? ?? ?????? ???? ??????.",
+      "text_fa": "کارها را به‌موقع و بدون عقب‌افتادگی تحویل می‌دهم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -414,28 +414,28 @@
       "instrument": "bigfive",
       "dimension": "big5_extraversion",
       "stage": 1,
-      "text_fa": "?? ???????? ????? ?????? ??????.",
+      "text_fa": "در جمع‌های تازه زود با دیگران گرم می‌گیرم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -448,28 +448,28 @@
       "instrument": "bigfive",
       "dimension": "big5_extraversion",
       "stage": 1,
-      "text_fa": "???? ??????? ???? ??????? ?? ???? ??????.",
+      "text_fa": "دوست دارم در گروه، نقش فعال و پرانرژی داشته باشم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -482,28 +482,28 @@
       "instrument": "bigfive",
       "dimension": "big5_extraversion",
       "stage": 1,
-      "text_fa": "?? ?????? ?? ????? ???? ??????? ??????.",
+      "text_fa": "صحبت کردن در جمع برایم آسان است.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -516,28 +516,28 @@
       "instrument": "bigfive",
       "dimension": "big5_extraversion",
       "stage": 1,
-      "text_fa": "?? ????? ???? ???? ???????.",
+      "text_fa": "معمولاً آغازکننده گفت‌وگو هستم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -550,28 +550,28 @@
       "instrument": "bigfive",
       "dimension": "big5_extraversion",
       "stage": 1,
-      "text_fa": "???????? ?????? ??? ?? ???? ??????.",
+      "text_fa": "در محیط‌های شلوغ و پرتعامل احساس خوبی دارم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -584,28 +584,28 @@
       "instrument": "bigfive",
       "dimension": "big5_extraversion",
       "stage": 1,
-      "text_fa": "?? ?? ???????? ???????? ?? ????? ??????.",
+      "text_fa": "احساسات و هیجانم را به‌راحتی بروز می‌دهم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -618,28 +618,28 @@
       "instrument": "bigfive",
       "dimension": "big5_agreeableness",
       "stage": 1,
-      "text_fa": "????? ??????? ?????? ??? ????? ?? ???????.",
+      "text_fa": "به احساسات دیگران توجه می‌کنم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -652,28 +652,28 @@
       "instrument": "bigfive",
       "dimension": "big5_agreeableness",
       "stage": 1,
-      "text_fa": "?? ????? ???? ????? ?? ?? ??? ???????.",
+      "text_fa": "حاضرم برای کمک به هم‌تیمی‌ها وقت بگذارم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -686,28 +686,28 @@
       "instrument": "bigfive",
       "dimension": "big5_agreeableness",
       "stage": 1,
-      "text_fa": "??????? ?? ?? ?????? ???? ??????.",
+      "text_fa": "با افرادی که با آن‌ها اختلاف دارم هم با احترام رفتار می‌کنم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -720,28 +720,28 @@
       "instrument": "bigfive",
       "dimension": "big5_agreeableness",
       "stage": 1,
-      "text_fa": "???? ????? ?? ??? ????? ?????? ???? ??????.",
+      "text_fa": "اعتماد به دیگران را نقطه شروع همکاری می‌دانم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -754,28 +754,28 @@
       "instrument": "bigfive",
       "dimension": "big5_agreeableness",
       "stage": 1,
-      "text_fa": "??? ????? ??? ?????? ???? ?? ?? ????? ??????.",
+      "text_fa": "پیش از قضاوت، حرف طرف مقابل را کامل می‌شنوم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -788,28 +788,28 @@
       "instrument": "bigfive",
       "dimension": "big5_agreeableness",
       "stage": 1,
-      "text_fa": "?? ??????? ??? ?????? ?? ?? ????? ????????.",
+      "text_fa": "از همکاری در کارهای گروهی لذت می‌برم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -822,28 +822,28 @@
       "instrument": "bigfive",
       "dimension": "big5_emotional_stability",
       "stage": 1,
-      "text_fa": "?? ???? ???? ?????? ?? ?? ??? ??????.",
+      "text_fa": "اغلب بدون دلیل روشن دلشوره دارم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": true,
@@ -856,28 +856,28 @@
       "instrument": "bigfive",
       "dimension": "big5_emotional_stability",
       "stage": 1,
-      "text_fa": "?? ?? ?? ????? ???????? ?????? ??? ??? ????? ???.",
+      "text_fa": "در موقعیت‌های پرتنش آرامشم را حفظ می‌کنم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -890,28 +890,28 @@
       "instrument": "bigfive",
       "dimension": "big5_emotional_stability",
       "stage": 1,
-      "text_fa": "?? ????? ??????? ????? ??????.",
+      "text_fa": "زود عصبانی می‌شوم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": true,
@@ -924,28 +924,28 @@
       "instrument": "bigfive",
       "dimension": "big5_emotional_stability",
       "stage": 1,
-      "text_fa": "???? ?????? ????? ??? ?? ?? ??????? ???? ????? ??????.",
+      "text_fa": "پس از موفقیت‌های کوچک، به مسیرم امیدوارتر می‌شوم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -958,28 +958,28 @@
       "instrument": "bigfive",
       "dimension": "big5_emotional_stability",
       "stage": 1,
-      "text_fa": "??????? ????? ???? ???? ?? ????? ??????.",
+      "text_fa": "به‌سختی می‌توانم نگرانی‌هایم را کنار بگذارم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": true,
@@ -992,28 +992,28 @@
       "instrument": "bigfive",
       "dimension": "big5_emotional_stability",
       "stage": 1,
-      "text_fa": "???? ??? ??? ???????? ?????? ??? ???? ??? ???? ??????.",
+      "text_fa": "بعد از ناکامی، به‌سرعت به حالت عادی برمی‌گردم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,

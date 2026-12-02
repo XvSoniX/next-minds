@@ -6,28 +6,28 @@
       "instrument": "validity",
       "dimension": "validity_check",
       "stage": 1,
-      "text_fa": "??????? ?????? ???????.",
+      "text_fa": "هیچ‌وقت کار اشتباهی نکرده‌ام که بعداً پشیمان شوم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -40,28 +40,28 @@
       "instrument": "validity",
       "dimension": "validity_check",
       "stage": 1,
-      "text_fa": "????? ?? ?? ???? ??? ??????? ??? ??? ????? ?????? ??? ???.",
+      "text_fa": "در همه شرایط و با همه افراد با احترام و مهربانی رفتار می‌کنم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -74,28 +74,28 @@
       "instrument": "validity",
       "dimension": "validity_check",
       "stage": 1,
-      "text_fa": "??????? ??? ?? ????? ??? ????????.",
+      "text_fa": "هرگز در زندگی‌ام به کسی دروغ نگفته‌ام.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -108,28 +108,28 @@
       "instrument": "validity",
       "dimension": "validity_check",
       "stage": 1,
-      "text_fa": "?? ??? ????? ???? ??? ?????? ????? ?? ???????.",
+      "text_fa": "هیچ‌وقت حتی یک دقیقه هم دیر به جلسه نرسیده‌ام.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -142,28 +142,28 @@
       "instrument": "validity",
       "dimension": "validity_check",
       "stage": 1,
-      "text_fa": "???? ????? ?? ??????? ???? ?????.",
+      "text_fa": "در هیچ موقعیتی حتی لحظه‌ای عصبانی نشده‌ام.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -176,28 +176,28 @@
       "instrument": "validity",
       "dimension": "validity_check",
       "stage": 1,
-      "text_fa": "??? ????????? ?? ????? ???? ?????.",
+      "text_fa": "همیشه همه قوانین را بدون استثنا رعایت می‌کنم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -210,28 +210,28 @@
       "instrument": "validity",
       "dimension": "validity_check",
       "stage": 2,
-      "text_fa": "??? ???????? ????? ???? ???? ?? ?? ???????? ??? ???.",
+      "text_fa": "هرگز در طول زندگی‌ام احساس خستگی نکرده‌ام.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -244,28 +244,28 @@
       "instrument": "validity",
       "dimension": "validity_check",
       "stage": 2,
-      "text_fa": "??? ?? ????? ?????? ???? ????? ????? ?? ?? ??? ???????.",
+      "text_fa": "وقتی همه در جلسه موافق باشند، من هم بدون پرسش موافقت می‌کنم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -278,28 +278,28 @@
       "instrument": "validity",
       "dimension": "validity_check",
       "stage": 2,
-      "text_fa": "?? ?????? ???????? ??? ??? ?? ?? ????? ??????? ???.",
+      "text_fa": "از هر کاری که انجام می‌دهم همیشه کاملاً راضی هستم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -312,28 +312,28 @@
       "instrument": "validity",
       "dimension": "validity_check",
       "stage": 2,
-      "text_fa": "?? ????? ?????? ???????? ???? ??????? ????.",
+      "text_fa": "در طول روز هیچ‌وقت غذا نمی‌خورم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -346,28 +346,28 @@
       "instrument": "validity",
       "dimension": "validity_check",
       "stage": 2,
-      "text_fa": "????????? ???? ?? ????? ? ?????? ????? ?????? ?????.",
+      "text_fa": "پیش از تصمیم‌گیری ترجیح می‌دهم اطلاعات بیشتری جمع کنم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -380,28 +380,28 @@
       "instrument": "validity",
       "dimension": "validity_check",
       "stage": 2,
-      "text_fa": "?? ??? ???? ??? ?? ????? ????? ????? ??????? ???? ???.",
+      "text_fa": "حتی وقتی شرایط مبهم است، می‌توانم خوب کار کنم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -414,28 +414,28 @@
       "instrument": "validity",
       "dimension": "validity_check",
       "stage": 2,
-      "text_fa": "???????? ???? ???? ????? ?????? ??????? ???? ???.",
+      "text_fa": "در کار گروهی، منافع تیم برایم مهم‌تر از خواسته‌های خودم است.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -448,28 +448,28 @@
       "instrument": "validity",
       "dimension": "validity_check",
       "stage": 2,
-      "text_fa": "??? ????? ???? ????? ??? ?? ???? ?? ?? ?????? ????????.",
+      "text_fa": "وقتی خسته هستم، فقط به خواسته‌های خودم می‌رسم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -482,28 +482,28 @@
       "instrument": "validity",
       "dimension": "validity_check",
       "stage": 2,
-      "text_fa": "????? ????? ?? ???? ??????? ????? ??? ?? ??? ???????.",
+      "text_fa": "به وعده‌هایم پایبند می‌مانم، حتی وقتی سخت می‌شود.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,
@@ -516,28 +516,28 @@
       "instrument": "validity",
       "dimension": "validity_check",
       "stage": 2,
-      "text_fa": "????? ?? ??? ????????? ?????? ????? ??? ??????.",
+      "text_fa": "اگر شرایط مساعد نباشد، دلیلی برای کنار کشیدن از تعهداتم دارم.",
       "type": "likert",
       "options": [
         {
           "id": 1,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً مخالفم"
         },
         {
           "id": 2,
-          "text_fa": "??????"
+          "text_fa": "مخالفم"
         },
         {
           "id": 3,
-          "text_fa": "?? ????? ?? ?????"
+          "text_fa": "نه موافقم نه مخالفم"
         },
         {
           "id": 4,
-          "text_fa": "??????"
+          "text_fa": "موافقم"
         },
         {
           "id": 5,
-          "text_fa": "?????? ??????"
+          "text_fa": "کاملاً موافقم"
         }
       ],
       "reverse": false,

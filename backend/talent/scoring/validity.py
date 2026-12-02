@@ -10,6 +10,6 @@ def analyze_validity(items, answers):
     validity_index = 100 if answered else 0
     # These heuristics are review prompts only. They never reject a candidate.
     if times and sorted(times)[len(times) // 2] < 2000:
-        flags.append({"id": "speeding", "severity": "warn", "label_fa": "???? ????????? ?? ????? ?? ?????? ????? ???."})
+        flags.append({"id": "speeding", "severity": "warn", "label_fa": "سرعت پاسخ‌دهی بالا نشان می‌دهد پرسش‌ها با دقت کافی خوانده نشده‌اند."})
         validity_index -= 10
     return {"validity_index": max(0, validity_index), "flags": flags}

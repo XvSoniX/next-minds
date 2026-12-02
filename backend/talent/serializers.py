@@ -28,7 +28,7 @@ def _candidate(token):
     try:
         return Candidate.objects.get(resume_token=UUID(str(token)))
     except (ValueError, TypeError, Candidate.DoesNotExist):
-        raise NotFound("??????? ???? ???.")
+        raise NotFound("متقاضی یافت نشد.")
 
 
 @lru_cache(maxsize=1)
@@ -68,22 +68,22 @@ class ApplySerializer(serializers.Serializer):
     def validate(self, attrs):
         request = self.context.get("request")
         if request and len(request.body) > MAX_PAYLOAD:
-            raise ValidationError("??????? ??? ?? ?????? ???? ???.")
-            raise ValidationError("??????? ??? ?? ?????? ???? ???.")
+            raise ValidationError("حجم درخواست بیش از حد مجاز است.")
+            raise ValidationError("حجم درخواست بیش از حد مجاز است.")
         if attrs.get("website"):
-            raise ValidationError("??????? ????? ????.")
+            raise ValidationError("درخواست نامعتبر است.")
         if not attrs.pop("info_notice_accepted", False):
-            raise ValidationError({"info_notice_accepted": "????? ??? ??????????? ?? ????? ????."})
+            raise ValidationError({"info_notice_accepted": "پذیرش اطلاعیه حریم خصوصی الزامی است."})
         phone = re.sub(r"[\s()\-]", "", attrs["phone"])
         if not re.fullmatch(r"\+?[0-9]{7,16}", phone):
-            raise ValidationError({"phone": "????? ???? ?? ????? ????."})
+            raise ValidationError({"phone": "شماره تماس معتبر نیست."})
         choices = list(dict.fromkeys(attrs.get("role_choices", [])))
         valid_roles = {role["id"] for role in get_bank()["roles"]["roles"]}
         if len(choices) > 3 or any(role_id not in valid_roles for role_id in choices):
-            raise ValidationError({"role_choices": "??? ?????????? ????? ????."})
+            raise ValidationError({"role_choices": "انتخاب نقش‌ها نامعتبر است."})
         attrs["role_choices"] = choices
         if not isinstance(attrs.get("links", {}), dict) or len(attrs.get("links", {})) > 5:
-            raise ValidationError({"links": "??????? ????? ??????."})
+            raise ValidationError({"links": "ساختار پیوندها نامعتبر است."})
         return attrs
 
     def create(self, validated_data):
@@ -110,9 +110,9 @@ class ApplySerializer(serializers.Serializer):
 def public_items_for_stage(stage, token):
     candidate = _candidate(token)
     if candidate.status != Candidate.Status.DRAFT or stage not in range(1, 7):
-        raise ValidationError("??? ????? ?? ????? ????.")
+        raise ValidationError("این مرحله در دسترس نیست.")
     if stage == 6 and not candidate.role_choices.exists():
-        raise ValidationError("???? ????? ?????? ?? ???? ?????? ?????? ????.")
+        raise ValidationError("برای این مرحله باید نقش‌های خود را انتخاب کنید.")
     chosen = _chosen_role_families(candidate)
     items = [dict(item) for item in _all_items() if item.get("stage", 1) == stage and (not item.get("role_family") or item.get("role_family") == "common" or item.get("role_family") in chosen)]
     safe_items = []
@@ -139,30 +139,30 @@ class AnswersSerializer(serializers.Serializer):
     def validate(self, attrs):
         request = self.context.get("request")
         if request and len(request.body) > MAX_PAYLOAD:
-            raise ValidationError("??????? ??? ?? ?????? ???? ???.")
-            raise ValidationError("??????? ??? ?? ?????? ???? ???.")
+            raise ValidationError("حجم درخواست بیش از حد مجاز است.")
+            raise ValidationError("حجم درخواست بیش از حد مجاز است.")
         stage = self.context["stage"]
         if stage not in range(1, 7):
-            raise ValidationError("????? ????? ????.")
+            raise ValidationError("مرحله نامعتبر است.")
         candidate = _candidate(attrs["token"])
         if candidate.status != Candidate.Status.DRAFT:
-            raise ValidationError("??? ??????? ????? ??? ????? ??? ???.")
+            raise ValidationError("این ارزیابی دیگر قابل ویرایش نیست.")
         chosen = set(candidate.role_choices.values_list("role_id", flat=True))
         bank = {item["id"]: item for item in _all_items() if item.get("stage", 1) == stage}
         for answer in attrs["answers"]:
             item = bank.get(answer["item_id"])
             if not item or (item.get("role_family") and item.get("role_family") != "common" and item.get("role_family") not in chosen):
-                raise ValidationError({"answers": "????? ???? ????? ????."})
+                raise ValidationError({"answers": "شناسه سؤال نامعتبر است."})
             value = answer["value"]
             if item.get("type") in ("likert", "self_rating") and (not isinstance(value, int) or isinstance(value, bool) or value not in (range(1, 6) if item.get("type") == "likert" else range(0, 5))):
-                raise ValidationError({"answers": "???? ????? ????."})
+                raise ValidationError({"answers": "مقدار پاسخ نامعتبر است."})
             if item.get("type") in ("sjt", "mcq", "forced_choice"):
                 option_ids = {str(option.get("id")) for option in item.get("options", [])}
                 chosen_options = value if isinstance(value, list) else [value]
                 if not all(str(option) in option_ids for option in chosen_options):
-                    raise ValidationError({"answers": "???? ???? ?? ????????? ????? ???."})
+                    raise ValidationError({"answers": "گزینه انتخاب‌شده معتبر نیست."})
             if item.get("type") == "text" and (not isinstance(value, str) or len(value) > 4000):
-                raise ValidationError({"answers": "???? ???? ????? ????."})
+                raise ValidationError({"answers": "متن پاسخ بیش از حد طولانی است."})
         attrs["candidate"] = candidate
         return attrs
 
@@ -187,11 +187,11 @@ class RoleChoiceSerializer(serializers.Serializer):
     def validate(self, attrs):
         candidate = _candidate(attrs["token"])
         if candidate.status != Candidate.Status.DRAFT:
-            raise ValidationError("??????? ????? ??? ??? ???.")
+            raise ValidationError("متقاضی در وضعیت قابل ویرایش نیست.")
         choices = list(dict.fromkeys(attrs["role_choices"]))
         valid_roles = {role["id"]: role for role in get_bank()["roles"]["roles"]}
         if len(choices) != len(attrs["role_choices"]) or any(role_id not in valid_roles for role_id in choices):
-            raise ValidationError({"role_choices": "??????? ??????? ????? ??????."})
+            raise ValidationError({"role_choices": "فهرست نقش‌های انتخاب‌شده معتبر نیست."})
         attrs["candidate"] = candidate
         attrs["role_choices"] = choices
         return attrs
@@ -214,15 +214,15 @@ class SubmitSerializer(serializers.Serializer):
     def validate(self, attrs):
         request = self.context.get("request")
         if request and len(request.body) > MAX_PAYLOAD:
-            raise ValidationError("??????? ??? ?? ?????? ???? ???.")
+            raise ValidationError("حجم درخواست بیش از حد مجاز است.")
         return attrs
 
     def create(self, validated_data):
         candidate = _candidate(validated_data["token"])
         if candidate.status != Candidate.Status.DRAFT:
-            raise ValidationError("??? ??????? ????? ??? ??? ???.")
+            raise ValidationError("متقاضی در وضعیت قابل ویرایش نیست.")
         if not candidate.role_choices.exists():
-            raise ValidationError({"detail": "??? ?? ??? ?????? ???? ?????? ?? ???? ????."})
+            raise ValidationError({"detail": "پیش از ثبت، باید نقش‌های خود را انتخاب کنید."})
         items = _all_items()
         answer_rows = list(candidate.answers.all())
         answers = {row.item_id: row.value for row in answer_rows}
@@ -230,7 +230,7 @@ class SubmitSerializer(serializers.Serializer):
         active_items = [item for item in items if not item.get("role_family") or item.get("role_family") == "common" or item.get("role_family") in chosen_families]
         required_ids = [item["id"] for item in active_items if item.get("required", True)]
         if set(required_ids) - set(answers):
-            raise ValidationError({"detail": "???? ??? ????? ??? ???????? ?????? ?? ???? ????."})
+            raise ValidationError({"detail": "پاسخ همه سؤال‌های اجباری را کامل کنید."})
         answer_by_id = {row.item_id: row for row in answer_rows}
         for item in active_items:
             row = answer_by_id.get(item["id"])
@@ -246,5 +246,5 @@ class SubmitSerializer(serializers.Serializer):
         from .ranking import update_system_ranks
         update_system_ranks()
         from django.core.mail import send_mail
-        send_mail("??????? ?????? ???? ? MindCompass", f"{candidate.first_name} {candidate.last_name} ? ??????? ?????? ?? ??? ??? ??.", settings.DEFAULT_FROM_EMAIL, [getattr(settings, "TALENT_RECIPIENT_EMAIL", "info@nextminds.ir")], fail_silently=True)
-        return {"ok": True, "message": "??????? ??? ??? ??. ?? ???? ???? ?? ??? ???? ????????."}
+        send_mail("درخواست همکاری تازه در MindCompass", f"{candidate.first_name} {candidate.last_name} درخواست همکاری خود را ثبت کرد.", settings.DEFAULT_FROM_EMAIL, [getattr(settings, "TALENT_RECIPIENT_EMAIL", "info@nextminds.ir")], fail_silently=True)
+        return {"ok": True, "message": "درخواست شما ثبت شد. با شما تماس خواهیم گرفت."}

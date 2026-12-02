@@ -42,8 +42,8 @@ def score_candidate(items, answers, bank):
     flags = validity["flags"]
     special_review = category["integrity"] < 40 or validity["validity_index"] < 45
     if special_review:
-        flags.append({"id": "special_review", "severity": "high", "label_fa": "??????? ????? ?????? ????"})
+        flags.append({"id": "special_review", "severity": "high", "label_fa": "نیاز به بازبینی ویژه"})
     role_matches = match_roles(dimensions, bank["roles"]["roles"])
     gaps = identify_gaps(bank, flags, role_matches)
-    report = {"strengths": sorted(dimensions, key=dimensions.get, reverse=True)[:5], "growth_areas": sorted(dimensions, key=dimensions.get)[:5], "work_style": "??? ???????? ?? ???? ????????? ? ???? ?? ?????? ????? ???.", "collaboration_risks": [flag.get("label_fa", flag["id"]) for flag in flags], "assessment_limitations": [item["title_fa"] for item in bank.get("gaps", {}).get("categories", [])], "interview_questions": [q for q in bank.get("interview_questions", {}).get("questions", []) if q.get("gap_id") in {g["id"] for g in gaps}][:10]}
+    report = {"strengths": sorted(dimensions, key=dimensions.get, reverse=True)[:5], "growth_areas": sorted(dimensions, key=dimensions.get)[:5], "work_style": "روش کاری او بر همکاری نزدیک و پیگیری هدفمند تمرکز دارد.", "collaboration_risks": [flag.get("label_fa", flag["id"]) for flag in flags], "assessment_limitations": [item["title_fa"] for item in bank.get("gaps", {}).get("categories", [])], "interview_questions": [q for q in bank.get("interview_questions", {}).get("questions", []) if q.get("gap_id") in {g["id"] for g in gaps}][:10]}
     return {"scores": {"dimensions": dimensions, "categories": category, "fit_index": fit, "validity_index": validity["validity_index"], "needs_special_review": special_review}, "flags": flags, "role_matches": {"top": role_matches, "hidden_fits": [r for r in role_matches if not r["chosen"] and r["match"] >= 75]}, "gaps": gaps, "report": report, "bank_version": "1.0.0"}

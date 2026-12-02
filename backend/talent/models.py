@@ -4,51 +4,51 @@ from django.db import models
 
 class Candidate(models.Model):
     class Status(models.TextChoices):
-        DRAFT = "draft", "????????"
-        SUBMITTED = "submitted", "???????"
-        IN_REVIEW = "in_review", "?? ??? ?????"
-        INTERVIEWED = "interviewed", "??????????"
-        SHORTLISTED = "shortlisted", "?????"
-        REJECTED = "rejected", "?????"
-        ARCHIVED = "archived", "???????"
+        DRAFT = "draft", "پیش‌نویس"
+        SUBMITTED = "submitted", "ثبت‌شده"
+        IN_REVIEW = "in_review", "در حال بررسی"
+        INTERVIEWED = "interviewed", "مصاحبه‌شده"
+        SHORTLISTED = "shortlisted", "منتخب"
+        REJECTED = "rejected", "ردشده"
+        ARCHIVED = "archived", "بایگانی‌شده"
 
     class Experience(models.TextChoices):
-        STUDENT = "student", "??????"
-        INTERN = "intern", "???????"
-        JUNIOR = "junior", "????????"
-        MID = "mid", "?????"
-        SENIOR = "senior", "????"
-        MANAGER = "manager", "????"
+        STUDENT = "student", "دانشجو"
+        INTERN = "intern", "کارآموز"
+        JUNIOR = "junior", "تازه‌کار"
+        MID = "mid", "میان‌رده"
+        SENIOR = "senior", "ارشد"
+        MANAGER = "manager", "مدیر"
 
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     resume_token = models.UUIDField(default=uuid.uuid4, unique=True, editable=False, db_index=True)
-    first_name = models.CharField(max_length=100, verbose_name="???")
-    last_name = models.CharField(max_length=120, verbose_name="??? ????????")
-    phone = models.CharField(max_length=32, verbose_name="????? ????")
-    email = models.EmailField(verbose_name="?????")
-    city = models.CharField(max_length=100, blank=True, verbose_name="???")
-    age_range = models.CharField(max_length=30, blank=True, verbose_name="???? ???")
-    education_level = models.CharField(max_length=60, blank=True, verbose_name="???? ??????")
-    field_of_study = models.CharField(max_length=120, blank=True, verbose_name="???? ??????")
-    experience_level = models.CharField(max_length=20, choices=Experience.choices, blank=True, verbose_name="??? ?????")
-    weekly_hours = models.PositiveSmallIntegerField(null=True, blank=True, verbose_name="???? ?????? ?????")
-    links = models.JSONField(default=dict, blank=True, verbose_name="???????")
-    motivation_text = models.TextField(blank=True, verbose_name="?????? ??????")
-    info_notice_accepted_at = models.DateTimeField(null=True, blank=True, verbose_name="???? ?????? ???????????")
-    status = models.CharField(max_length=20, choices=Status.choices, default=Status.DRAFT, db_index=True, verbose_name="?????")
-    owner_note = models.TextField(blank=True, verbose_name="??????? ????")
-    created_at = models.DateTimeField(auto_now_add=True, db_index=True, verbose_name="???? ?????")
-    updated_at = models.DateTimeField(auto_now=True, verbose_name="????? ???????????")
-    submitted_at = models.DateTimeField(null=True, blank=True, db_index=True, verbose_name="???? ??? ?????")
-    user_agent_hash = models.CharField(max_length=64, blank=True, verbose_name="????? ?????? ??????")
-    ip_hash = models.CharField(max_length=64, blank=True, verbose_name="????? ???? ??????")
-    system_rank = models.PositiveIntegerField(null=True, blank=True, db_index=True, verbose_name="???? ??????")
-    interview_rank = models.PositiveSmallIntegerField(null=True, blank=True, db_index=True, verbose_name="???? ??????")
+    first_name = models.CharField(max_length=100, verbose_name="نام")
+    last_name = models.CharField(max_length=120, verbose_name="نام خانوادگی")
+    phone = models.CharField(max_length=32, verbose_name="شماره تماس")
+    email = models.EmailField(verbose_name="ایمیل")
+    city = models.CharField(max_length=100, blank=True, verbose_name="شهر")
+    age_range = models.CharField(max_length=30, blank=True, verbose_name="بازه سنی")
+    education_level = models.CharField(max_length=60, blank=True, verbose_name="سطح تحصیلات")
+    field_of_study = models.CharField(max_length=120, blank=True, verbose_name="رشته تحصیلی")
+    experience_level = models.CharField(max_length=20, choices=Experience.choices, blank=True, verbose_name="سطح تجربه")
+    weekly_hours = models.PositiveSmallIntegerField(null=True, blank=True, verbose_name="ساعت همکاری هفتگی")
+    links = models.JSONField(default=dict, blank=True, verbose_name="پیوندها")
+    motivation_text = models.TextField(blank=True, verbose_name="متن انگیزه")
+    info_notice_accepted_at = models.DateTimeField(null=True, blank=True, verbose_name="زمان پذیرش اطلاعیه حریم خصوصی")
+    status = models.CharField(max_length=20, choices=Status.choices, default=Status.DRAFT, db_index=True, verbose_name="وضعیت")
+    owner_note = models.TextField(blank=True, verbose_name="یادداشت مالک")
+    created_at = models.DateTimeField(auto_now_add=True, db_index=True, verbose_name="زمان ایجاد")
+    updated_at = models.DateTimeField(auto_now=True, verbose_name="آخرین به‌روزرسانی")
+    submitted_at = models.DateTimeField(null=True, blank=True, db_index=True, verbose_name="زمان ثبت نهایی")
+    user_agent_hash = models.CharField(max_length=64, blank=True, verbose_name="اثر انگشت مرورگر")
+    ip_hash = models.CharField(max_length=64, blank=True, verbose_name="اثر انگشت نشانی شبکه")
+    system_rank = models.PositiveIntegerField(null=True, blank=True, db_index=True, verbose_name="رتبه سیستمی")
+    interview_rank = models.PositiveSmallIntegerField(null=True, blank=True, db_index=True, verbose_name="رتبه مصاحبه")
 
     class Meta:
         ordering = ["-created_at"]
-        verbose_name = "?????? MindCompass"
-        verbose_name_plural = "???????? MindCompass"
+        verbose_name = "متقاضی MindCompass"
+        verbose_name_plural = "متقاضیان MindCompass"
         indexes = [models.Index(fields=["status", "submitted_at"]), models.Index(fields=["status", "system_rank"])]
 
     def __str__(self):
@@ -57,16 +57,16 @@ class Candidate(models.Model):
 
 class RoleChoice(models.Model):
     candidate = models.ForeignKey(Candidate, on_delete=models.CASCADE, related_name="role_choices")
-    role_id = models.CharField(max_length=100, verbose_name="????? ???")
-    rank = models.PositiveSmallIntegerField(verbose_name="??????")
-    free_text = models.CharField(max_length=200, blank=True, verbose_name="??? ????")
+    role_id = models.CharField(max_length=100, verbose_name="شناسه نقش")
+    rank = models.PositiveSmallIntegerField(verbose_name="اولویت")
+    free_text = models.CharField(max_length=200, blank=True, verbose_name="متن آزاد")
 
     class Meta:
         ordering = ["rank"]
         constraints = [models.UniqueConstraint(fields=["candidate", "rank"], name="talent_unique_role_rank"), models.UniqueConstraint(fields=["candidate", "role_id"], name="talent_unique_candidate_role")]
         indexes = [models.Index(fields=["candidate", "role_id"])]
-        verbose_name = "?????? ???"
-        verbose_name_plural = "?????? ??????"
+        verbose_name = "انتخاب نقش"
+        verbose_name_plural = "انتخاب‌های نقش"
 
 
 class Answer(models.Model):
@@ -80,8 +80,8 @@ class Answer(models.Model):
     class Meta:
         constraints = [models.UniqueConstraint(fields=["candidate", "item_id"], name="talent_unique_candidate_item")]
         indexes = [models.Index(fields=["candidate", "item_id"])]
-        verbose_name = "???? ?????"
-        verbose_name_plural = "???????? ?????"
+        verbose_name = "پاسخ آزمون"
+        verbose_name_plural = "پاسخ‌های آزمون"
 
 
 class StageProgress(models.Model):
@@ -93,8 +93,8 @@ class StageProgress(models.Model):
 
     class Meta:
         constraints = [models.UniqueConstraint(fields=["candidate", "stage"], name="talent_unique_candidate_stage")]
-        verbose_name = "?????? ?????"
-        verbose_name_plural = "?????? ?????"
+        verbose_name = "پیشرفت مرحله"
+        verbose_name_plural = "پیشرفت مراحل"
 
 
 class Result(models.Model):
@@ -108,33 +108,33 @@ class Result(models.Model):
     computed_at = models.DateTimeField(auto_now_add=True)
 
     class Meta:
-        verbose_name = "????? ???????"
-        verbose_name_plural = "????? ???????"
+        verbose_name = "نتیجه ارزیابی"
+        verbose_name_plural = "نتایج ارزیابی"
 
 
 class InterviewResult(models.Model):
     class Recommendation(models.TextChoices):
-        STRONG_YES = "strong_yes", "????? ?????"
-        YES = "yes", "?????"
-        MAYBE = "maybe", "??????? ?????"
-        NO = "no", "?????"
-        STRONG_NO = "strong_no", "?????? ?????"
+        STRONG_YES = "strong_yes", "کاملاً موافق"
+        YES = "yes", "موافق"
+        MAYBE = "maybe", "محتاطانه موافق"
+        NO = "no", "مخالف"
+        STRONG_NO = "strong_no", "کاملاً مخالف"
 
     candidate = models.OneToOneField(Candidate, on_delete=models.CASCADE, related_name="interview_result")
-    interviewer_name = models.CharField(max_length=150, blank=True, verbose_name="?????????")
-    interview_date = models.DateField(null=True, blank=True, verbose_name="????? ??????")
-    communication_score = models.PositiveSmallIntegerField(null=True, blank=True, verbose_name="?????? (? ?? ???)")
-    technical_depth_score = models.PositiveSmallIntegerField(null=True, blank=True, verbose_name="??? ????? (? ?? ???)")
-    cultural_fit_score = models.PositiveSmallIntegerField(null=True, blank=True, verbose_name="?????? ???? (? ?? ???)")
-    overall_impression = models.TextField(blank=True, verbose_name="?????? ???")
-    strengths_observed = models.TextField(blank=True, verbose_name="???? ??? ??????????")
-    concerns = models.TextField(blank=True, verbose_name="????? ??????? ??????")
-    recommendation = models.CharField(max_length=20, choices=Recommendation.choices, blank=True, verbose_name="???????")
-    final_rank = models.PositiveSmallIntegerField(null=True, blank=True, verbose_name="???? ????? (? ?? ?)")
-    notes = models.TextField(blank=True, verbose_name="??????? ??????")
+    interviewer_name = models.CharField(max_length=150, blank=True, verbose_name="نام مصاحبه‌گر")
+    interview_date = models.DateField(null=True, blank=True, verbose_name="تاریخ مصاحبه")
+    communication_score = models.PositiveSmallIntegerField(null=True, blank=True, verbose_name="مهارت ارتباطی (۰ تا ۱۰۰)")
+    technical_depth_score = models.PositiveSmallIntegerField(null=True, blank=True, verbose_name="عمق فنی (۰ تا ۱۰۰)")
+    cultural_fit_score = models.PositiveSmallIntegerField(null=True, blank=True, verbose_name="تناسب فرهنگی (۰ تا ۱۰۰)")
+    overall_impression = models.TextField(blank=True, verbose_name="برداشت کلی")
+    strengths_observed = models.TextField(blank=True, verbose_name="نقاط قوت مشاهده‌شده")
+    concerns = models.TextField(blank=True, verbose_name="نکات و نگرانی‌ها")
+    recommendation = models.CharField(max_length=20, choices=Recommendation.choices, blank=True, verbose_name="پیشنهاد")
+    final_rank = models.PositiveSmallIntegerField(null=True, blank=True, verbose_name="رتبه نهایی (۱ تا ۵)")
+    notes = models.TextField(blank=True, verbose_name="یادداشت‌های مصاحبه")
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 
     class Meta:
-        verbose_name = "????? ?????? ??????"
-        verbose_name_plural = "????? ?????? ??????"
+        verbose_name = "نتیجه مصاحبه"
+        verbose_name_plural = "نتایج مصاحبه"

@@ -1,10 +1,11 @@
 import json
+import re
 
 from django.test import TestCase
 from django.urls import reverse
 from rest_framework.test import APIClient
 
-from .bank import get_bank
+from .bank import BANK_DIR, get_bank
 from .models import Answer, Candidate, InterviewResult
 from .scoring import score_candidate
 from .scoring.scales import clamp, likert, sjt
@@ -39,7 +40,7 @@ class CandidateApiTests(TestCase):
         return response.json()["resume_token"]
 
     def test_apply_requires_notice_and_required_contact(self):
-        response = self.client.post(reverse("talent:apply"), {"first_name": "?", "last_name": "?", "phone": "1234567", "email": "a@example.com"}, format="json")
+        response = self.client.post(reverse("talent:apply"), {"first_name": "A", "last_name": "B", "phone": "1234567", "email": "a@example.com"}, format="json")
         self.assertEqual(response.status_code, 400)
 
     def test_config_and_stage_never_expose_scoring_secrets(self):
@@ -108,7 +109,7 @@ class CandidateApiTests(TestCase):
 class InterviewRankTests(TestCase):
     def test_interview_rank_tracks_final_rank(self):
         from .ranking import update_interview_ranks
-        candidates = [Candidate.objects.create(first_name=str(i), last_name="?????", phone="12345678", email=f"{i}@example.com") for i in range(2)]
+        candidates = [Candidate.objects.create(first_name=str(i), last_name="نمونه", phone="12345678", email=f"{i}@example.com") for i in range(2)]
         for candidate, rank in zip(candidates, [1, 5]):
             InterviewResult.objects.create(candidate=candidate, final_rank=rank)
         update_interview_ranks()
@@ -158,3 +159,38 @@ class AdminReportTests(TestCase):
         self.assertEqual(saved.status_code, 302)
         self.candidate.refresh_from_db()
         self.assertEqual(self.candidate.interview_rank, 1)
+
+
+class BankCopyTests(TestCase):
+    """Guards against placeholder question-mark copy returning to the product."""
+
+    def _walk(self, node, path):
+        if isinstance(node, dict):
+            for key, value in node.items():
+                if isinstance(value, str) and key.endswith("_fa"):
+                    self.assertNotIn("?", value, f"{path}.{key}: {value}")
+                    self.assertTrue(re.search(r"[\u0600-\u06FF]", value), f"{path}.{key} is not Persian: {value}")
+                else:
+                    self._walk(value, f"{path}.{key}")
+        elif isinstance(node, list):
+            for index, value in enumerate(node):
+                self._walk(value, f"{path}[{index}]")
+
+    def test_persian_copy_is_complete_and_placeholder_free(self):
+        for file in sorted(BANK_DIR.glob("*.json")):
+            self._walk(json.loads(file.read_text(encoding="utf-8")), file.name)
+        self._walk(get_bank()["config"], "config")
+
+    def test_stage_payloads_have_no_placeholder_text(self):
+        client = APIClient()
+        response = client.post(
+            reverse("talent:apply"),
+            {"first_name": "Candidate", "last_name": "Example", "phone": "+989121234567", "email": "copy@example.com", "info_notice_accepted": True},
+            format="json",
+        )
+        token = response.json()["resume_token"]
+        client.post(reverse("talent:roles"), {"token": token, "role_choices": ["software_engineering_01"]}, format="json")
+        for stage in range(1, 7):
+            payload = client.get(reverse("talent:stage", args=[stage]), {"token": token})
+            self.assertEqual(payload.status_code, 200)
+            self.assertNotIn("?", json.dumps(payload.json(), ensure_ascii=False), f"stage {stage} exposes placeholder text")
