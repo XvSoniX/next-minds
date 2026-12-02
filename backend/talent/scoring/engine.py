@@ -159,11 +159,26 @@ def score_candidate(items, answers, bank, chosen_roles=()):
     flags = validity["flags"]
 
     # Low-validity answers must not win the ranking: the fit index is scaled
-    # down as the validity index drops, while the raw value stays visible.
-    penalty = 0.5 + 0.5 * (validity["validity_index"] / 100)
+    # down as the validity index drops and capped hard, while the raw value
+    # stays visible for the interviewer.
+    validity_index = validity["validity_index"]
+    penalty = 0.3 + 0.7 * (validity_index / 100)
     fit = round(fit_raw * penalty, 2)
+    if validity_index < 60:
+        fit = min(fit, 45.0)
+    if validity_index < 40:
+        fit = min(fit, 30.0)
 
-    special_review = category["integrity"] < 40 or validity["validity_index"] < 60
+    risk_score = round(max(0.0, min(100.0, (100 - validity_index) * 0.75 + max(0.0, 55 - category["integrity"]) * 0.5)), 2)
+    if risk_score <= 25:
+        risk_level = "low"
+    elif risk_score <= 50:
+        risk_level = "medium"
+    else:
+        risk_level = "high"
+    acceptable = risk_score <= 40 and category["integrity"] >= 40 and validity_index >= 60
+
+    special_review = category["integrity"] < 40 or validity_index < 60
     if special_review:
         flags.append(
             {
@@ -175,6 +190,11 @@ def score_candidate(items, answers, bank, chosen_roles=()):
         )
 
     role_matches = match_roles(dimensions, bank["roles"]["roles"], chosen=set(chosen_roles))
+    if penalty < 1:
+        role_matches = sorted(
+            [{**row, "match": round(row["match"] * penalty, 2)} for row in role_matches],
+            key=lambda row: (-row["match"], row["role_id"]),
+        )
     # Roles inside one family share the same profile in the bank, so the report
     # shows the best role of each family instead of eight identical rows.
     best_per_family = []
@@ -193,6 +213,10 @@ def score_candidate(items, answers, bank, chosen_roles=()):
             {"label": CATEGORY_LABELS.get(key, key), "value": value}
             for key, value in sorted(category.items(), key=lambda row: row[1], reverse=True)
         ],
+        "dimension_rows": [
+            {"label": _label(name), "value": value}
+            for name, value in sorted(dimensions.items(), key=lambda row: row[1], reverse=True)[:12]
+        ],
         "work_style": _work_style(dimensions),
         "collaboration_risks": [flag.get("label_fa", flag["id"]) for flag in flags],
         "assessment_limitations": [item["title_fa"] for item in bank.get("gaps", {}).get("categories", [])],
@@ -204,7 +228,10 @@ def score_candidate(items, answers, bank, chosen_roles=()):
             "categories": category,
             "fit_index": fit,
             "fit_index_raw": fit_raw,
-            "validity_index": validity["validity_index"],
+            "validity_index": validity_index,
+            "risk_score": risk_score,
+            "risk_level": risk_level,
+            "acceptable": acceptable,
             "needs_special_review": special_review,
         },
         "flags": flags,

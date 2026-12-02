@@ -1,0 +1,43 @@
+.mc-pill {
+  display: inline-block;
+  min-width: 58px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+
+.mc-pill.good {
+  background: rgba(16, 185, 129, 0.16);
+  color: #047857;
+  box-shadow: inset 0 0 0 1px rgba(16, 185, 129, 0.45);
+}
+
+.mc-pill.warn {
+  background: rgba(245, 158, 11, 0.18);
+  color: #b45309;
+  box-shadow: inset 0 0 0 1px rgba(245, 158, 11, 0.5);
+}
+
+.mc-pill.bad {
+  background: rgba(239, 68, 68, 0.16);
+  color: #b91c1c;
+  box-shadow: inset 0 0 0 1px rgba(239, 68, 68, 0.45);
+}
+
+html[data-theme="dark"] .mc-pill.good,
+.theme-dark .mc-pill.good {
+  color: #6ee7b7;
+}
+
+html[data-theme="dark"] .mc-pill.warn,
+.theme-dark .mc-pill.warn {
+  color: #fcd34d;
+}
+
+html[data-theme="dark"] .mc-pill.bad,
+.theme-dark .mc-pill.bad {
+  color: #fca5a5;
+}

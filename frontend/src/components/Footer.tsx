@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { Link, useParams } from 'react-router-dom';
 import { Phone, Mail, ShieldCheck, MapPin, Globe, Sparkles, ArrowUpRight } from 'lucide-react';
 import { BrandMark } from './BrandMark';
+import { MindCompassMark } from './MindCompassMark';
 
 export const Footer: React.FC = () => {
   const { t } = useTranslation();
@@ -31,6 +32,21 @@ export const Footer: React.FC = () => {
                 </span>
               </div>
             </div>
+
+            <Link
+              to={`/${lang}/join`}
+              className="inline-flex items-center gap-3 rounded-2xl border border-purple-200/80 dark:border-purple-500/25 bg-white/80 dark:bg-[#140E2B]/70 px-3 py-2 hover:border-purple-400 dark:hover:border-violet-400 transition-colors"
+            >
+              <MindCompassMark size={34} />
+              <span className="flex flex-col text-start leading-tight">
+                <span className="text-sm font-bold text-slate-900 dark:text-white">
+                  Mind<span className="text-purple-600 dark:text-violet-300">Compass</span>
+                </span>
+                <span className="text-[11px] text-slate-500 dark:text-slate-400 font-body">
+                  {lang === 'fa' ? 'ارزیابی استعداد و علاقه‌مندی' : 'Talent & interest assessment'}
+                </span>
+              </span>
+            </Link>
             
             <p className="text-slate-600 dark:text-slate-300 leading-relaxed font-body text-xs sm:text-sm max-w-sm">
               {t('about.description')}

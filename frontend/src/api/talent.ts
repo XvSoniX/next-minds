@@ -1,3 +1,4 @@
+import axios from 'axios';
 import { apiClient } from './client';
 
 export type TalentRole = { id: string; family: string; title_fa: string; title_en: string; short_desc_fa: string; entry_level_friendly: boolean };
@@ -12,4 +13,17 @@ export const talentApi = {
   stage: async (stage: number, token: string) => (await apiClient.get<{ stage: number; items: PublicItem[] }>(`/api/v1/talent/stage/${stage}/`, { params: { token } })).data,
   answers: async (stage: number, token: string, answers: Array<{ item_id: string; value: unknown; time_ms: number }>, duration_s: number) => (await apiClient.post(`/api/v1/talent/stage/${stage}/answers/`, { token, answers, duration_s })).data,
   submit: async (token: string, final_feedback = "") => (await apiClient.post<{ ok: boolean; message: string }>('/api/v1/talent/submit/', { token, final_feedback })).data,
+  uploadResume: async (token: string, file: File) => {
+    const body = new FormData();
+    body.append("token", token);
+    body.append("file", file);
+    // Use a bare axios call so the browser sets the multipart boundary itself;
+    // the shared client defaults to application/json.
+    const response = await axios.post<{ ok: boolean; filename: string }>(
+      `${apiClient.defaults.baseURL ?? ""}/api/v1/talent/resume-upload/`,
+      body,
+      { timeout: 60_000 },
+    );
+    return response.data;
+  },
 };

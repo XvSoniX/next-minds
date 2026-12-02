@@ -9,6 +9,7 @@ from .bank import BANK_DIR, get_bank
 from .models import Answer, Candidate, InterviewResult
 from .scoring import score_candidate
 from .scoring.scales import clamp, likert, sjt
+from .serializers import _all_items
 
 
 class ScoringTests(TestCase):
@@ -42,6 +43,36 @@ class CandidateApiTests(TestCase):
     def test_apply_requires_notice_and_required_contact(self):
         response = self.client.post(reverse("talent:apply"), {"first_name": "A", "last_name": "B", "phone": "1234567", "email": "a@example.com"}, format="json")
         self.assertEqual(response.status_code, 400)
+
+    def test_resume_upload_accepts_pdf_and_rejects_other_files(self):
+        from django.core.files.uploadedfile import SimpleUploadedFile
+
+        token = self.apply()
+        good = SimpleUploadedFile("resume.pdf", b"%PDF-1.4 test", content_type="application/pdf")
+        response = self.client.post(reverse("talent:resume-upload"), {"token": token, "file": good}, format="multipart")
+        self.assertEqual(response.status_code, 201)
+        candidate = Candidate.objects.get(email="test@example.com")
+        self.assertTrue(candidate.resume.name.endswith(".pdf"))
+
+        bad = SimpleUploadedFile("photo.png", b"not a resume", content_type="image/png")
+        response = self.client.post(reverse("talent:resume-upload"), {"token": token, "file": bad}, format="multipart")
+        self.assertEqual(response.status_code, 400)
+
+    def test_choice_options_are_shuffled_per_candidate(self):
+        token = self.apply()
+        self.client.post(reverse("talent:roles"), {"token": token, "role_choices": ["software_engineering_01"]}, format="json")
+        response = self.client.get(reverse("talent:stage", args=[3]), {"token": token})
+        self.assertEqual(response.status_code, 200)
+        bank = {item["id"]: item for item in get_bank()["roles"]["items"]}
+        sjt_items = [item for item in response.json()["items"] if item["type"] == "sjt"]
+        self.assertTrue(sjt_items)
+        best_first = 0
+        for item in sjt_items:
+            source = next(row for row in _all_items() if row["id"] == item["id"])
+            best = max(source["keys"], key=source["keys"].get)
+            if item["options"][0]["id"] == best:
+                best_first += 1
+        self.assertLess(best_first, len(sjt_items))
 
     def test_config_and_stage_never_expose_scoring_secrets(self):
         config = self.client.get(reverse("talent:config"))

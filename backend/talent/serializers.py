@@ -1,6 +1,7 @@
 import hashlib
 import hmac
 import json
+import random
 import re
 from functools import lru_cache
 from pathlib import Path
@@ -117,7 +118,14 @@ def public_items_for_stage(stage, token):
     items = [dict(item) for item in _all_items() if item.get("stage", 1) == stage and (not item.get("role_family") or item.get("role_family") == "common" or item.get("role_family") in chosen)]
     safe_items = []
     for item in items:
-        safe_items.append({key: value for key, value in item.items() if key not in {"keys", "key", "weight", "required", "role_family"}})
+        payload = {key: value for key, value in item.items() if key not in {"keys", "key", "weight", "required", "role_family"}}
+        # Situation judgement and multiple-choice options are shuffled per
+        # candidate so "always pick the first option" cannot score well.
+        if item.get("type") in {"sjt", "mcq"} and payload.get("options"):
+            options = list(payload["options"])
+            random.Random(f"{candidate.resume_token}:{item['id']}").shuffle(options)
+            payload["options"] = options
+        safe_items.append(payload)
     progress, _ = StageProgress.objects.get_or_create(candidate=candidate, stage=stage, defaults={"started_at": timezone.now()})
     if progress.started_at is None:
         progress.started_at = timezone.now()
@@ -251,3 +259,35 @@ class SubmitSerializer(serializers.Serializer):
         from django.core.mail import send_mail
         send_mail("درخواست همکاری تازه در MindCompass", f"{candidate.first_name} {candidate.last_name} درخواست همکاری خود را ثبت کرد.", settings.DEFAULT_FROM_EMAIL, [getattr(settings, "TALENT_RECIPIENT_EMAIL", "info@nextminds.ir")], fail_silently=True)
         return {"ok": True, "message": "درخواست شما ثبت شد. با شما تماس خواهیم گرفت."}
+
+
+RESUME_EXTENSIONS = {".pdf", ".doc", ".docx"}
+RESUME_MAX_BYTES = 5 * 1024 * 1024
+
+
+class ResumeUploadSerializer(serializers.Serializer):
+    token = serializers.UUIDField()
+    file = serializers.FileField()
+
+    def validate_file(self, value):
+        extension = Path(value.name or "").suffix.lower()
+        if extension not in RESUME_EXTENSIONS:
+            raise ValidationError("فقط فایل PDF، DOC یا DOCX برای رزومه مجاز است.")
+        if value.size > RESUME_MAX_BYTES:
+            raise ValidationError("حجم فایل رزومه نباید بیشتر از ۵ مگابایت باشد.")
+        return value
+
+    def validate(self, attrs):
+        candidate = _candidate(attrs["token"])
+        if candidate.status != Candidate.Status.DRAFT:
+            raise ValidationError("در این وضعیت امکان بارگذاری رزومه وجود ندارد.")
+        attrs["candidate"] = candidate
+        return attrs
+
+    def create(self, validated_data):
+        candidate = validated_data["candidate"]
+        if candidate.resume:
+            candidate.resume.delete(save=False)
+        candidate.resume = validated_data["file"]
+        candidate.save(update_fields=["resume", "updated_at"])
+        return candidate

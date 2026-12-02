@@ -1,121 +1,308 @@
 {% extends "admin/base_site.html" %}
+{% load static %}
 {% block content %}
 <style>
-  .mc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 12px 0 20px; }
-  .mc-card { background: var(--body-bg, #fff); border: 1px solid var(--hairline-color, #e5e7eb); border-radius: 10px; padding: 12px 14px; }
-  .mc-card span { display: block; font-size: 12px; color: var(--body-quiet-color, #6b7280); }
-  .mc-card strong { font-size: 22px; }
-  .mc-section { margin-bottom: 26px; }
-  .mc-flag { padding: 8px 12px; border-radius: 8px; margin-bottom: 8px; background: #fff7ed; border: 1px solid #fdba74; }
-  .mc-flag.high { background: #fef2f2; border-color: #fca5a5; }
-  .mc-table { width: 100%; border-collapse: collapse; }
-  .mc-table th, .mc-table td { text-align: start; padding: 6px 8px; border-bottom: 1px solid var(--hairline-color, #e5e7eb); }
-  .mc-form label { display: block; margin-bottom: 10px; }
-  .mc-form input, .mc-form textarea, .mc-form select { width: 100%; max-width: 520px; }
+  .mc-wrap { max-width: 1100px; }
+  .mc-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 6px; }
+  .mc-sub { color: var(--body-quiet-color, #6b7280); font-size: 13px; margin: 0 0 18px; }
+  .mc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 12px 0 22px; }
+  .mc-card { border: 1px solid var(--hairline-color, #e5e7eb); border-radius: 12px; padding: 14px 16px; background: var(--body-bg, #fff); }
+  .mc-card span { display: block; font-size: 12px; color: var(--body-quiet-color, #6b7280); margin-bottom: 4px; }
+  .mc-card strong { font-size: 26px; line-height: 1.1; }
+  .mc-card small { display: block; margin-top: 4px; font-size: 11px; color: var(--body-quiet-color, #6b7280); }
+  .mc-card.good { border-color: #34d399; }
+  .mc-card.warn { border-color: #fbbf24; }
+  .mc-card.bad { border-color: #f87171; }
+  .mc-section { margin: 0 0 28px; }
+  .mc-section > h2 { font-size: 17px; margin: 0 0 6px; }
+  .mc-section > .mc-hint { font-size: 12.5px; color: var(--body-quiet-color, #6b7280); margin: 0 0 12px; line-height: 1.7; }
+  .mc-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+  .mc-panel { border: 1px solid var(--hairline-color, #e5e7eb); border-radius: 12px; padding: 14px 16px; background: var(--body-bg, #fff); }
+  .mc-panel h3 { margin: 0 0 10px; font-size: 14px; }
+  .mc-bar-row { display: grid; grid-template-columns: 150px 1fr 52px; align-items: center; gap: 10px; margin-bottom: 8px; font-size: 12.5px; }
+  .mc-bar-row .mc-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .mc-bar { height: 9px; border-radius: 999px; background: rgba(148, 163, 184, 0.28); overflow: hidden; }
+  .mc-bar > span { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #0ea5e9, #7c3aed); }
+  .mc-bar.good > span { background: linear-gradient(90deg, #10b981, #22c55e); }
+  .mc-bar.warn > span { background: linear-gradient(90deg, #f59e0b, #f97316); }
+  .mc-bar.bad > span { background: linear-gradient(90deg, #ef4444, #dc2626); }
+  .mc-bar-row .mc-value { text-align: end; font-variant-numeric: tabular-nums; }
+  .mc-flag { padding: 10px 12px; border-radius: 10px; margin-bottom: 8px; font-size: 13px; line-height: 1.8;
+             background: rgba(245, 158, 11, 0.12); border: 1px solid rgba(245, 158, 11, 0.45); color: inherit; }
+  .mc-flag.high { background: rgba(239, 68, 68, 0.12); border-color: rgba(239, 68, 68, 0.45); }
+  .mc-flag strong { display: inline-block; margin-inline-end: 6px; }
+  .mc-chip { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600;
+             background: rgba(239, 68, 68, 0.16); color: inherit; }
+  .mc-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  .mc-table th, .mc-table td { text-align: start; padding: 7px 8px; border-bottom: 1px solid var(--hairline-color, #e5e7eb); }
+  .mc-table th { font-size: 12px; color: var(--body-quiet-color, #6b7280); font-weight: 600; }
+  .mc-form label { display: block; margin-bottom: 12px; font-size: 13px; }
+  .mc-form input, .mc-form textarea, .mc-form select { width: 100%; max-width: 560px; margin-top: 4px; }
+  .mc-gauge { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+  .mc-gauge svg { width: 132px; height: 132px; }
+  .mc-gauge .mc-verdict { font-size: 15px; font-weight: 700; }
+  .mc-gauge .mc-verdict.ok { color: #059669; }
+  .mc-gauge .mc-verdict.no { color: #dc2626; }
+  .mc-steps { counter-reset: mc; list-style: none; padding: 0; margin: 0; }
+  .mc-steps > li { position: relative; padding: 0 0 16px 0; margin-inline-start: 34px; border-inline-start: 2px dashed var(--hairline-color, #e5e7eb); }
+  .mc-steps > li:last-child { border-inline-start-color: transparent; }
+  .mc-steps > li::before { counter-increment: mc; content: counter(mc); position: absolute; inset-inline-start: -51px; top: -2px;
+    width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 13px;
+    background: rgba(14, 165, 233, 0.15); color: inherit; }
+  .mc-steps h4 { margin: 0 0 4px; font-size: 14px; }
+  .mc-steps p { margin: 0; font-size: 12.5px; line-height: 1.8; color: var(--body-quiet-color, #6b7280); }
+  .mc-note { font-size: 12.5px; line-height: 1.9; }
+  .mc-note ul { margin: 6px 0 0; padding-inline-start: 18px; }
 </style>
 
-<h1>{{ title }}</h1>
-<p>{{ candidate.email }} — {{ candidate.phone }} — {{ candidate.get_status_display }}</p>
+<div class="mc-wrap">
+  <div class="mc-head">
+    <div style="display:flex;align-items:center;gap:12px">
+      <img src="{% static 'talent/mindcompass-logo.svg' %}" alt="MindCompass" style="height:44px;width:44px;border-radius:12px;background:#fff;padding:3px;box-shadow:0 6px 18px -10px rgba(124,58,237,.6)">
+      <h1 style="margin:0">{{ title }}</h1>
+    </div>
+    <a class="button" href="{% url 'admin:talent_candidate_changelist' %}">بازگشت به فهرست متقاضیان</a>
+  </div>
+  <p class="mc-sub">
+    {{ candidate.email }} — {{ candidate.phone }} — {{ candidate.get_status_display }}
+    {% if candidate.submitted_at %} — ثبت‌شده در {{ candidate.submitted_at|date:"Y-m-d H:i" }}{% endif %}
+    {% if candidate.resume %} — <a href="{{ candidate.resume.url }}" target="_blank" rel="noopener">دانلود رزومه</a>{% else %} — رزومه بارگذاری نشده{% endif %}
+  </p>
 
-<div class="mc-grid">
-  <div class="mc-card"><span>رتبه سیستمی</span><strong>{{ candidate.system_rank|default:"—" }}</strong></div>
-  <div class="mc-card"><span>رتبه مصاحبه</span><strong>{{ candidate.interview_rank|default:"—" }}</strong></div>
   {% if report %}
-  <div class="mc-card"><span>شاخص تناسب</span><strong>{{ report.scores.fit_index }}</strong></div>
-  <div class="mc-card"><span>شاخص اعتبار پاسخ‌ها</span><strong>{{ report.scores.validity_index }}</strong></div>
-  <div class="mc-card"><span>بازبینی ویژه</span><strong>{% if report.scores.needs_special_review %}بله{% else %}خیر{% endif %}</strong></div>
-  {% endif %}
-</div>
+  <div class="mc-grid">
+    <div class="mc-card {% if report.scores.acceptable %}good{% elif report.scores.risk_level == 'medium' %}warn{% else %}bad{% endif %}">
+      <span>شاخص تناسب</span><strong>{{ report.scores.fit_index }}</strong>
+      <small>خام (بدون جریمهٔ اعتبار): {{ report.scores.fit_index_raw }}</small>
+    </div>
+    <div class="mc-card {% if report.scores.validity_index >= 75 %}good{% elif report.scores.validity_index >= 55 %}warn{% else %}bad{% endif %}">
+      <span>شاخص اعتبار پاسخ‌ها</span><strong>{{ report.scores.validity_index }}</strong>
+      <small>۰ تا ۱۰۰ · بالاتر بهتر است</small>
+    </div>
+    <div class="mc-card {% if report.scores.risk_level == 'low' %}good{% elif report.scores.risk_level == 'medium' %}warn{% else %}bad{% endif %}">
+      <span>نمرهٔ ریسک</span><strong>{{ report.scores.risk_score }}</strong>
+      <small>۰ تا ۱۰۰ · پایین‌تر بهتر است</small>
+    </div>
+    <div class="mc-card">
+      <span>رتبهٔ سیستمی</span><strong>{{ candidate.system_rank|default:"—" }}</strong>
+      <small>رتبهٔ مصاحبه: {{ candidate.interview_rank|default:"—" }}</small>
+    </div>
+  </div>
 
-{% if candidate.final_feedback %}
-<section class="mc-section">
-  <h2>یادداشت آزاد متقاضی</h2>
-  <p>{{ candidate.final_feedback|linebreaksbr }}</p>
-</section>
-{% endif %}
-
-{% if report %}
-<section class="mc-section">
-  <h2>خلاصه ارزیابی</h2>
-  <p>{{ report_blocks.work_style }}</p>
-  <h3>نقاط قوت</h3>
-  <ul>{% for item in report_blocks.strengths %}<li>{{ item }}</li>{% endfor %}</ul>
-  <h3>زمینه‌های رشد</h3>
-  <ul>{% for item in report_blocks.growth_areas %}<li>{{ item }}</li>{% endfor %}</ul>
-  <h3>امتیاز دسته‌ها</h3>
-  <table class="mc-table">
-    <tr><th>دسته</th><th>امتیاز</th></tr>
-    {% for row in report_blocks.categories %}<tr><td>{{ row.label }}</td><td>{{ row.value }}</td></tr>{% endfor %}
-  </table>
-</section>
-
-<section class="mc-section">
-  <h2>نشانه‌های اعتبار و ریسک</h2>
-  {% for flag in report.flags %}
-    <div class="mc-flag {{ flag.severity }}"><strong>{{ flag.severity_fa }}</strong> — {{ flag.label_fa }}</div>
-  {% empty %}
-    <p>نشانه‌ای برای بازبینی ثبت نشده است.</p>
-  {% endfor %}
-</section>
-
-<section class="mc-section">
-  <h2>نقش‌های پیشنهادی</h2>
-  <table class="mc-table">
-    <tr><th>نقش</th><th>خانواده</th><th>درصد تناسب</th><th>انتخاب متقاضی</th></tr>
-    {% for role in role_matches.top %}
-      <tr><td>{{ role.title_fa }}</td><td>{{ role.family_label }}</td><td>{{ role.match }}</td><td>{% if role.chosen %}بله{% else %}—{% endif %}</td></tr>
-    {% endfor %}
-  </table>
-</section>
-
-<section class="mc-section">
-  <h2>شکاف‌های ارزیابی</h2>
-  <ul>
-    {% for gap in gaps %}
-      <li><strong>{{ gap.title_fa }}</strong>{% if gap.severity %} — {% if gap.severity == "high" %}نیازمند بررسی{% else %}قابل توجه{% endif %}{% endif %}: {{ gap.interview_probe }}</li>
-    {% empty %}
-      <li>شکاف ارزیابی برای این متقاضی ثبت نشده است.</li>
-    {% endfor %}
-  </ul>
-</section>
-
-<section class="mc-section">
-  <h2>پرسش‌های پیشنهادی مصاحبه</h2>
-  <ol>
-    {% for question in report_blocks.interview_questions %}
-      <li>{{ question.text_fa }}<br><em>پیگیری: {{ question.follow_up_fa }}</em></li>
-    {% empty %}
-      <li>پرسش پیشنهادی ثبت نشده است.</li>
-    {% endfor %}
-  </ol>
-</section>
-{% endif %}
-
-<section class="mc-section">
-  <h2>ثبت نتیجه مصاحبه</h2>
-  <form method="post" class="mc-form">
-    {% csrf_token %}
-    <label>نام مصاحبه‌گر <input name="interviewer_name" value="{{ interview.interviewer_name|default:'' }}"></label>
-    <label>تاریخ <input type="date" name="interview_date" value="{{ interview.interview_date|date:'Y-m-d' }}"></label>
-    <label>مهارت ارتباطی (۰ تا ۱۰۰) <input type="number" min="0" max="100" name="communication_score" value="{{ interview.communication_score|default:'' }}"></label>
-    <label>عمق فنی (۰ تا ۱۰۰) <input type="number" min="0" max="100" name="technical_depth_score" value="{{ interview.technical_depth_score|default:'' }}"></label>
-    <label>تناسب فرهنگی (۰ تا ۱۰۰) <input type="number" min="0" max="100" name="cultural_fit_score" value="{{ interview.cultural_fit_score|default:'' }}"></label>
-    <label>پیشنهاد
-      <select name="recommendation">
-        <option value="">—</option>
-        {% for value, label in recommendation_choices %}
-          <option value="{{ value }}" {% if interview.recommendation == value %}selected{% endif %}>{{ label }}</option>
+  <section class="mc-section">
+    <h2>ارزیابی ریسک و اعتبار پاسخ‌ها</h2>
+    <p class="mc-hint">
+      نمرهٔ ریسک از ترکیب اعتبار پاسخ‌ها و رستهٔ درستکاری محاسبه می‌شود. ریسک پایین یعنی پاسخ‌ها با هم سازگار و قابل اتکا هستند؛
+      ریسک بالا یعنی پیش از تصمیم نهایی باید در مصاحبه بازبینی شود. این عدد جای قضاوت انسانی را نمی‌گیرد.
+    </p>
+    <div class="mc-cols">
+      <div class="mc-panel">
+        <div class="mc-gauge">
+          <svg viewBox="0 0 100 100" role="img" aria-label="نمودار نمره ریسک">
+            <circle cx="50" cy="50" r="40" fill="none" stroke="rgba(148,163,184,0.25)" stroke-width="12"/>
+            <circle cx="50" cy="50" r="40" fill="none" pathLength="100" stroke-width="12" stroke-linecap="round"
+                    transform="rotate(-90 50 50)"
+                    stroke="{% if report.scores.risk_level == 'low' %}#10b981{% elif report.scores.risk_level == 'medium' %}#f59e0b{% else %}#ef4444{% endif %}"
+                    stroke-dasharray="{{ report.scores.risk_score }} 100"/>
+            <text x="50" y="47" text-anchor="middle" font-size="20" font-weight="700" fill="currentColor">{{ report.scores.risk_score }}</text>
+            <text x="50" y="62" text-anchor="middle" font-size="9" fill="currentColor" opacity="0.7">ریسک</text>
+          </svg>
+          <div>
+            <div class="mc-verdict {% if report.scores.acceptable %}ok{% else %}no{% endif %}">
+              {% if report.scores.acceptable %}قابل قبول برای ادامهٔ فرآیند{% else %}نیازمند بازبینی انسانی{% endif %}
+            </div>
+            <p class="mc-note" style="margin:8px 0 0">
+              سطح ریسک:
+              {% if report.scores.risk_level == 'low' %}کم{% elif report.scores.risk_level == 'medium' %}متوسط{% else %}بالا{% endif %}
+              {% if report.scores.needs_special_review %} · این پرونده در فهرست بازبینی ویژه قرار دارد{% endif %}
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="mc-panel">
+        <h3>نشانه‌های اعتبار و ریسک</h3>
+        {% for flag in report.flags %}
+          <div class="mc-flag {{ flag.severity }}">
+            <strong class="mc-chip">{{ flag.severity_fa }}</strong>{{ flag.label_fa }}
+          </div>
+        {% empty %}
+          <p class="mc-note">هیچ نشانه‌ای از پاسخ‌دهی کلیشه‌ای، تناقض یا ارائهٔ تصویر مطلوب ثبت نشده است.</p>
         {% endfor %}
-      </select>
-    </label>
-    <label>رتبه نهایی (۱ تا ۵) <input type="number" min="1" max="5" name="final_rank" value="{{ interview.final_rank|default:'' }}"></label>
-    <label>برداشت کلی <textarea name="overall_impression" rows="3">{{ interview.overall_impression|default:'' }}</textarea></label>
-    <label>نقاط قوت مشاهده‌شده <textarea name="strengths_observed" rows="3">{{ interview.strengths_observed|default:'' }}</textarea></label>
-    <label>نکات و نگرانی‌ها <textarea name="concerns" rows="3">{{ interview.concerns|default:'' }}</textarea></label>
-    <label>یادداشت‌ها <textarea name="notes" rows="3">{{ interview.notes|default:'' }}</textarea></label>
-    <button class="default" type="submit">ذخیره نتیجه مصاحبه</button>
-  </form>
-</section>
+      </div>
+    </div>
+  </section>
 
-<p><a href="{% url 'admin:talent_candidate_changelist' %}">بازگشت به فهرست متقاضیان</a></p>
+  <section class="mc-section">
+    <h2>نمودار امتیازها</h2>
+    <p class="mc-hint">
+      این اعداد خام و پیش از جریمهٔ اعتبار هستند؛ شاخص تناسب بالا با احتساب اعتبار پاسخ‌ها محاسبه شده است.
+      اگر اعتبار پایین باشد، امتیاز خام رسته‌ها را مبنای تصمیم نگیرید.
+    </p>
+    <div class="mc-cols">
+      <div class="mc-panel">
+        <h3>امتیاز خام رسته‌ها</h3>
+        {% for row in report_blocks.categories %}
+          <div class="mc-bar-row">
+            <span class="mc-label">{{ row.label }}</span>
+            <span class="mc-bar {% if row.value >= 70 %}good{% elif row.value >= 45 %}warn{% else %}bad{% endif %}"><span style="width: {{ row.value }}%"></span></span>
+            <span class="mc-value">{{ row.value }}</span>
+          </div>
+        {% endfor %}
+      </div>
+      <div class="mc-panel">
+        <h3>نقش‌های پیشنهادی</h3>
+        {% for role in role_matches.top %}
+          <div class="mc-bar-row">
+            <span class="mc-label" title="{{ role.title_fa }} ({{ role.family_label }})">{{ role.title_fa }}{% if role.chosen %} ★{% endif %}</span>
+            <span class="mc-bar"><span style="width: {{ role.match }}%"></span></span>
+            <span class="mc-value">{{ role.match }}</span>
+          </div>
+        {% empty %}
+          <p class="mc-note">نقشی برای پیشنهاد ثبت نشده است.</p>
+        {% endfor %}
+        <p class="mc-note" style="margin-top:10px">★ نقش‌هایی که خود متقاضی انتخاب کرده است.</p>
+      </div>
+    </div>
+    {% if report_blocks.dimension_rows %}
+    <div class="mc-panel" style="margin-top:16px">
+      <h3>قوی‌ترین شاخص‌ها</h3>
+      {% for row in report_blocks.dimension_rows %}
+        <div class="mc-bar-row">
+          <span class="mc-label">{{ row.label }}</span>
+          <span class="mc-bar {% if row.value >= 70 %}good{% elif row.value >= 45 %}warn{% else %}bad{% endif %}"><span style="width: {{ row.value }}%"></span></span>
+          <span class="mc-value">{{ row.value }}</span>
+        </div>
+      {% endfor %}
+    </div>
+    {% endif %}
+  </section>
+
+  <section class="mc-section">
+    <h2>خلاصهٔ ارزیابی</h2>
+    <div class="mc-cols">
+      <div class="mc-panel">
+        <h3>سبک کاری</h3>
+        <p class="mc-note">{{ report_blocks.work_style }}</p>
+        <h3 style="margin-top:14px">نقاط قوت</h3>
+        <ul class="mc-note">{% for item in report_blocks.strengths %}<li>{{ item }}</li>{% endfor %}</ul>
+      </div>
+      <div class="mc-panel">
+        <h3>زمینه‌های رشد</h3>
+        <ul class="mc-note">{% for item in report_blocks.growth_areas %}<li>{{ item }}</li>{% endfor %}</ul>
+        <h3 style="margin-top:14px">شکاف‌های ارزیابی</h3>
+        <ul class="mc-note">
+          {% for gap in gaps %}
+            <li><strong>{{ gap.title_fa }}</strong>{% if gap.severity %} — {% if gap.severity == "high" %}نیازمند بررسی{% else %}قابل توجه{% endif %}{% endif %}: {{ gap.interview_probe }}</li>
+          {% empty %}
+            <li>شکاف ارزیابی برای این متقاضی ثبت نشده است.</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  {% if candidate.final_feedback %}
+  <section class="mc-section">
+    <h2>یادداشت آزاد متقاضی</h2>
+    <div class="mc-panel"><p class="mc-note">{{ candidate.final_feedback|linebreaksbr }}</p></div>
+  </section>
+  {% endif %}
+
+  <section class="mc-section">
+    <h2>مسیر پیشنهادی مصاحبه</h2>
+    <p class="mc-hint">
+      این مسیر برای یک جلسهٔ ۴۵ تا ۶۰ دقیقه‌ای طراحی شده است. هدف، شناخت شیوهٔ فکر کردن، صداقت و انگیزهٔ متقاضی است؛
+      نه آزمون گرفتن از او. در هر مرحله یادداشت بردارید تا در فرم پایین صفحه ثبت کنید.
+    </p>
+    <div class="mc-cols">
+      <div class="mc-panel">
+        <ol class="mc-steps">
+          <li>
+            <h4>شروع و ایجاد فضای امن (۵ دقیقه)</h4>
+            <p>خودتان و تیم را معرفی کنید، هدف جلسه را بگویید و تأکید کنید که پاسخ «نمی‌دانم» هم پذیرفته است. این جمله را صریح بگویید: «ما دنبال آدم بی‌نقص نیستیم؛ دنبال کسی هستیم که صادقانه رشد می‌کند.»</p>
+          </li>
+          <li>
+            <h4>مرور گزارش و پرسش‌های هدفمند (۱۵ دقیقه)</h4>
+            <p>از پرسش‌های پیشنهادی پایین صفحه شروع کنید. برای هر پاسخ، یک «چرا» و یک «مثال واقعی» بخواهید. اگر پاسخ کلی بود، بپرسید: «آخرین باری که این اتفاق افتاد کِی بود و دقیقاً چه کردید؟»</p>
+          </li>
+          <li>
+            <h4>بررسی نشانه‌های ریسک (۱۰ دقیقه)</h4>
+            <p>{% if report.flags %}برای هر نشانهٔ ثبت‌شده یک سؤال رفتاری بپرسید و ببینید آیا الگو در مصاحبه هم تکرار می‌شود.{% else %}نشانهٔ خاصی ثبت نشده؛ در همین زمان یک سناریوی فشار و یک سناریوی اخلاقی مطرح کنید.{% endif %} هرگز بر اساس یک نشانه تصمیم نگیرید؛ الگو را بسنجید.</p>
+          </li>
+          <li>
+            <h4>ارزیابی مهارت فنی متناسب با نقش (۱۵ دقیقه)</h4>
+            <p>یک مسئلهٔ کوچک و واقعی از کار روزمرهٔ تیم بدهید و مسیر فکر کردن را ببینید. ابزار و زبان خاصی را الزامی نکنید؛ توان یادگیری و شفافیت در توضیح مهم‌تر است.</p>
+          </li>
+          <li>
+            <h4>جمع‌بندی و پاسخ به پرسش‌های متقاضی (۱۰ دقیقه)</h4>
+            <p>برداشت خود را کوتاه و محترمانه بگویید، مراحل بعدی و زمان پاسخ را مشخص کنید و فرصت پرسش بدهید. نتیجه را همان روز در فرم پایین ثبت کنید.</p>
+          </li>
+        </ol>
+      </div>
+      <div class="mc-panel">
+        <h3>نکات مهم برای مصاحبه‌گر</h3>
+        <div class="mc-note">
+          <ul>
+            <li>پرسش‌های فرضی («اگر… چه می‌کنی؟») را با پرسش‌های تجربی («آخرین بار که…») ترکیب کنید.</li>
+            <li>به تناقض بین پاسخ‌های آزمون و روایت مصاحبه توجه کنید و همان‌جا با احترام شفاف‌سازی بخواهید.</li>
+            <li>از قضاوت دربارهٔ لهجه، شهر، دانشگاه یا ظاهر پرهیز کنید؛ معیار، رفتار و توانایی است.</li>
+            <li>در پرونده‌های با ریسک بالا، حتماً یک مصاحبه‌گر دوم هم حضور داشته باشد.</li>
+            <li>هر ادعای مهارتی را با یک نمونهٔ قابل بررسی (پروژه، مخزن کد، نمونه‌کار) تطبیق دهید.</li>
+          </ul>
+        </div>
+        <h3 style="margin-top:14px">پرچم‌های قرمز</h3>
+        <div class="mc-note">
+          <ul>
+            <li>پاسخ‌های کاملاً کلیشه‌ای و بدون مثال مشخص.</li>
+            <li>سرزنش همیشگی دیگران در روایت شکست‌ها.</li>
+            <li>عدم پذیرش کوچک‌ترین اشتباه یا بازخورد.</li>
+            <li>بی‌تفاوتی نسبت به محدودیت‌های زمانی و تعهدات اعلام‌شده.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="mc-section">
+    <h2>پرسش‌های پیشنهادی مصاحبه</h2>
+    <p class="mc-hint">این پرسش‌ها بر اساس شکاف‌های همین پرونده انتخاب شده‌اند. برای هر پرسش، پاسخ کوتاه را یادداشت و در فرم پایین خلاصه کنید.</p>
+    <div class="mc-panel">
+      <ol class="mc-note">
+        {% for question in report_blocks.interview_questions %}
+          <li style="margin-bottom:10px">{{ question.text_fa }}<br><em>پیگیری: {{ question.follow_up_fa }}</em></li>
+        {% empty %}
+          <li>پرسش پیشنهادی برای این پرونده ثبت نشده است؛ از پرسش‌های عمومی رفتاری استفاده کنید.</li>
+        {% endfor %}
+      </ol>
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="mc-section">
+    <h2>ثبت نتیجهٔ مصاحبه</h2>
+    <p class="mc-hint">این فرم را پس از جلسه تکمیل کنید. ثبت نتیجه، رتبهٔ مصاحبه و وضعیت متقاضی را به‌روزرسانی می‌کند.</p>
+    <form method="post" class="mc-form">
+      {% csrf_token %}
+      <label>نام مصاحبه‌گر <input name="interviewer_name" value="{{ interview.interviewer_name|default:'' }}"></label>
+      <label>تاریخ <input type="date" name="interview_date" value="{{ interview.interview_date|date:'Y-m-d' }}"></label>
+      <label>مهارت ارتباطی (۰ تا ۱۰۰) <input type="number" min="0" max="100" name="communication_score" value="{{ interview.communication_score|default:'' }}"></label>
+      <label>عمق فنی (۰ تا ۱۰۰) <input type="number" min="0" max="100" name="technical_depth_score" value="{{ interview.technical_depth_score|default:'' }}"></label>
+      <label>تناسب فرهنگی (۰ تا ۱۰۰) <input type="number" min="0" max="100" name="cultural_fit_score" value="{{ interview.cultural_fit_score|default:'' }}"></label>
+      <label>پیشنهاد
+        <select name="recommendation">
+          <option value="">—</option>
+          {% for value, label in recommendation_choices %}
+            <option value="{{ value }}" {% if interview.recommendation == value %}selected{% endif %}>{{ label }}</option>
+          {% endfor %}
+        </select>
+      </label>
+      <label>رتبهٔ نهایی (۱ تا ۵) <input type="number" min="1" max="5" name="final_rank" value="{{ interview.final_rank|default:'' }}"></label>
+      <label>برداشت کلی <textarea name="overall_impression" rows="3">{{ interview.overall_impression|default:'' }}</textarea></label>
+      <label>نقاط قوت مشاهده‌شده <textarea name="strengths_observed" rows="3">{{ interview.strengths_observed|default:'' }}</textarea></label>
+      <label>نگرانی‌ها <textarea name="concerns" rows="3">{{ interview.concerns|default:'' }}</textarea></label>
+      <label>یادداشت‌های مصاحبه <textarea name="notes" rows="4">{{ interview.notes|default:'' }}</textarea></label>
+      <button type="submit" class="button default">ثبت نتیجهٔ مصاحبه</button>
+    </form>
+  </section>
+</div>
 {% endblock %}

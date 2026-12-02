@@ -30,7 +30,19 @@ class InterviewInline(admin.StackedInline):
 
 @admin.register(Candidate)
 class CandidateAdmin(admin.ModelAdmin):
-    list_display = ["first_name", "last_name", "phone", "status", "system_rank", "interview_rank", "submitted_at", "report_link"]
+    list_display = [
+        "first_name",
+        "last_name",
+        "status",
+        "fit_badge",
+        "validity_badge",
+        "risk_badge",
+        "system_rank",
+        "interview_rank",
+        "submitted_at",
+        "resume_link",
+        "report_link",
+    ]
     list_display_links = ["first_name", "last_name"]
     list_filter = ["status", "experience_level", "submitted_at"]
     search_fields = ["first_name", "last_name", "email", "phone"]
@@ -39,6 +51,51 @@ class CandidateAdmin(admin.ModelAdmin):
     date_hierarchy = "submitted_at"
     readonly_fields = ["id", "resume_token", "created_at", "updated_at", "submitted_at", "system_rank", "interview_rank", "ip_hash", "user_agent_hash", "final_feedback"]
     inlines = [RoleChoiceInline, ResultInline, InterviewInline]
+    fieldsets = (
+        (
+            "مشخصات متقاضی",
+            {
+                "fields": (
+                    "first_name",
+                    "last_name",
+                    "email",
+                    "phone",
+                    "city",
+                    "age_range",
+                    "education_level",
+                    "field_of_study",
+                    "experience_level",
+                    "weekly_hours",
+                    "links",
+                    "motivation_text",
+                )
+            },
+        ),
+        ("رزومه", {"fields": ("resume",)}),
+        (
+            "وضعیت و ارزیابی",
+            {
+                "fields": (
+                    "status",
+                    "system_rank",
+                    "interview_rank",
+                    "submitted_at",
+                    "final_feedback",
+                    "owner_note",
+                )
+            },
+        ),
+        (
+            "اطلاعات فنی",
+            {
+                "classes": ("collapse",),
+                "fields": ("id", "resume_token", "created_at", "updated_at", "info_notice_accepted_at", "ip_hash", "user_agent_hash"),
+            },
+        ),
+    )
+
+    class Media:
+        css = {"all": ("talent/admin_candidate.css",)}
 
     def get_queryset(self, request):
         return super().get_queryset(request).select_related("result", "interview_result").prefetch_related("role_choices")
@@ -47,6 +104,41 @@ class CandidateAdmin(admin.ModelAdmin):
     def report_link(self, obj):
         url = reverse("admin:talent_candidate_report", args=[obj.pk])
         return format_html('<a href="{}">مشاهده گزارش</a>', url)
+
+    @admin.display(description="تناسب")
+    def fit_badge(self, obj):
+        result = getattr(obj, "result", None)
+        value = result.scores.get("fit_index") if result else None
+        if value is None:
+            return "—"
+        tone = "good" if value >= 65 else "warn" if value >= 45 else "bad"
+        return format_html('<span class="mc-pill {}">{}</span>', tone, value)
+
+    @admin.display(description="اعتبار")
+    def validity_badge(self, obj):
+        result = getattr(obj, "result", None)
+        value = result.scores.get("validity_index") if result else None
+        if value is None:
+            return "—"
+        tone = "good" if value >= 75 else "warn" if value >= 55 else "bad"
+        return format_html('<span class="mc-pill {}">{}</span>', tone, value)
+
+    @admin.display(description="ریسک")
+    def risk_badge(self, obj):
+        result = getattr(obj, "result", None)
+        if not result:
+            return "—"
+        value = result.scores.get("risk_score")
+        level = result.scores.get("risk_level", "medium")
+        tone = {"low": "good", "medium": "warn", "high": "bad"}.get(level, "warn")
+        label = {"low": "کم", "medium": "متوسط", "high": "بالا"}.get(level, "—")
+        return format_html('<span class="mc-pill {}">{} · {}</span>', tone, value, label)
+
+    @admin.display(description="رزومه")
+    def resume_link(self, obj):
+        if not obj.resume:
+            return "—"
+        return format_html('<a href="{}" target="_blank" rel="noopener">دانلود</a>', obj.resume.url)
 
     def get_urls(self):
         custom = [path("candidate/<uuid:candidate_id>/report/", self.admin_site.admin_view(self.report_view), name="talent_candidate_report")]

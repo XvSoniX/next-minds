@@ -1,4 +1,5 @@
 from rest_framework.permissions import AllowAny
+from rest_framework.parsers import FormParser, MultiPartParser
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
@@ -70,6 +71,18 @@ class RoleChoicesView(APIView):
         serializer.is_valid(raise_exception=True)
         serializer.save()
         return Response({"ok": True})
+
+
+class ResumeUploadView(APIView):
+    permission_classes = [AllowAny]
+    parser_classes = [MultiPartParser, FormParser]
+
+    def post(self, request):
+        from .serializers import ResumeUploadSerializer
+        serializer = ResumeUploadSerializer(data=request.data)
+        serializer.is_valid(raise_exception=True)
+        candidate = serializer.save()
+        return Response({"ok": True, "filename": candidate.resume.name.rsplit("/", 1)[-1]}, status=201)
 
 
 class SubmitView(APIView):
