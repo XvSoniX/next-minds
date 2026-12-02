@@ -3,6 +3,22 @@ from .scales import clamp
 PROFILE_WEIGHT = 0.7
 INTEREST_WEIGHT = 0.3
 
+FAMILY_LABELS = {
+    "software_engineering": "مهندسی نرم‌افزار",
+    "data_ai": "داده و هوش مصنوعی",
+    "product_design": "طراحی محصول",
+    "qa_devops_security": "کیفیت، دواپس و امنیت",
+    "it_infra_support": "زیرساخت و پشتیبانی فناوری",
+    "business_analysis_pm": "تحلیل کسب‌وکار و مدیریت محصول",
+    "marketing_content_growth": "بازاریابی، محتوا و رشد",
+    "sales_partnerships_customer_success": "فروش و موفقیت مشتری",
+    "finance_legal_compliance": "مالی، حقوقی و انطباق",
+    "hr_admin_operations": "منابع انسانی و عملیات اداری",
+    "research_education_training": "پژوهش، آموزش و تربیت",
+    "creative_media": "رسانه و محتوای خلاق",
+    "other_not_sure": "حوزه‌های دیگر",
+}
+
 
 def _interest_fit(scores, riasec_top):
     """Compare the candidate's RIASEC profile with the role's top interests."""
@@ -39,8 +55,10 @@ def match_roles(scores, roles, chosen=()):
             {
                 "role_id": role["id"],
                 "family": role["family"],
+                "family_label": FAMILY_LABELS.get(role["family"], role["family"]),
+                "title_fa": role.get("title_fa", role["id"]),
                 "match": round(clamp(base), 2),
                 "chosen": role["id"] in chosen,
             }
         )
-    return sorted(matches, key=lambda row: (-row["match"], row["role_id"]))[:8]
+    return sorted(matches, key=lambda row: (-row["match"], row["role_id"]))

@@ -45,14 +45,14 @@
   <h3>امتیاز دسته‌ها</h3>
   <table class="mc-table">
     <tr><th>دسته</th><th>امتیاز</th></tr>
-    {% for name, value in report.scores.categories.items %}<tr><td>{{ name }}</td><td>{{ value }}</td></tr>{% endfor %}
+    {% for row in report_blocks.categories %}<tr><td>{{ row.label }}</td><td>{{ row.value }}</td></tr>{% endfor %}
   </table>
 </section>
 
 <section class="mc-section">
   <h2>نشانه‌های اعتبار و ریسک</h2>
   {% for flag in report.flags %}
-    <div class="mc-flag {{ flag.severity }}"><strong>{{ flag.id }}</strong> — {{ flag.label_fa }}</div>
+    <div class="mc-flag {{ flag.severity }}"><strong>{{ flag.severity_fa }}</strong> — {{ flag.label_fa }}</div>
   {% empty %}
     <p>نشانه‌ای برای بازبینی ثبت نشده است.</p>
   {% endfor %}
@@ -63,7 +63,7 @@
   <table class="mc-table">
     <tr><th>نقش</th><th>خانواده</th><th>درصد تناسب</th><th>انتخاب متقاضی</th></tr>
     {% for role in role_matches.top %}
-      <tr><td>{{ role.role_id }}</td><td>{{ role.family }}</td><td>{{ role.match }}</td><td>{% if role.chosen %}بله{% else %}—{% endif %}</td></tr>
+      <tr><td>{{ role.title_fa }}</td><td>{{ role.family_label }}</td><td>{{ role.match }}</td><td>{% if role.chosen %}بله{% else %}—{% endif %}</td></tr>
     {% endfor %}
   </table>
 </section>
@@ -72,7 +72,7 @@
   <h2>شکاف‌های ارزیابی</h2>
   <ul>
     {% for gap in gaps %}
-      <li><strong>{{ gap.title_fa }}</strong> ({{ gap.severity }}): {{ gap.interview_probe }}</li>
+      <li><strong>{{ gap.title_fa }}</strong>{% if gap.severity %} — {% if gap.severity == "high" %}نیازمند بررسی{% else %}قابل توجه{% endif %}{% endif %}: {{ gap.interview_probe }}</li>
     {% empty %}
       <li>شکاف ارزیابی برای این متقاضی ثبت نشده است.</li>
     {% endfor %}

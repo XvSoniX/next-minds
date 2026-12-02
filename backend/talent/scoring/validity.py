@@ -22,7 +22,14 @@ def _as_int(value):
 
 
 def _flag(flags, flag_id, severity, label):
-    flags.append({"id": flag_id, "severity": severity, "label_fa": label})
+    flags.append(
+        {
+            "id": flag_id,
+            "severity": severity,
+            "severity_fa": "نیازمند بررسی" if severity == "high" else "قابل توجه",
+            "label_fa": label,
+        }
+    )
 
 
 def analyze_validity(items, answers):

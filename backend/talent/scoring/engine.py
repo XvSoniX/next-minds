@@ -60,6 +60,35 @@ DIMENSION_LABELS = {
     "riasec_E": "علاقه به رهبری و متقاعدسازی",
     "riasec_C": "علاقه به نظم و داده",
     "transferable_skills": "مهارت‌های عمومی",
+    "honesty": "صداقت",
+    "fairness": "انصاف",
+    "confidentiality": "رازداری",
+    "conflict_of_interest": "مدیریت تعارض منافع",
+    "credit_sharing": "سهیم کردن دیگران در اعتبار کار",
+    "truthfulness": "راست‌گویی",
+    "privacy": "حریم خصوصی",
+    "accountability": "پاسخ‌گویی",
+    "software_engineering": "مهندسی نرم‌افزار",
+    "data_ai": "داده و هوش مصنوعی",
+    "product_design": "طراحی محصول",
+    "qa_devops_security": "کیفیت، دواپس و امنیت",
+    "it_infra_support": "زیرساخت و پشتیبانی فناوری",
+    "business_analysis_pm": "تحلیل کسب‌وکار و مدیریت محصول",
+    "marketing_content_growth": "بازاریابی، محتوا و رشد",
+    "sales_partnerships_customer_success": "فروش و موفقیت مشتری",
+    "finance_legal_compliance": "مالی، حقوقی و انطباق",
+    "hr_admin_operations": "منابع انسانی و عملیات اداری",
+    "research_education_training": "پژوهش، آموزش و تربیت",
+    "creative_media": "رسانه و محتوای خلاق",
+    "other_not_sure": "حوزه‌های دیگر",
+}
+
+CATEGORY_LABELS = {
+    "integrity": "درستکاری و اخلاق",
+    "soft_skills": "مهارت‌های نرم",
+    "partnership": "همکاری بلندمدت",
+    "learning_reasoning": "یادگیری و استدلال",
+    "hard_skills": "مهارت‌های تخصصی",
 }
 
 
@@ -136,14 +165,34 @@ def score_candidate(items, answers, bank, chosen_roles=()):
 
     special_review = category["integrity"] < 40 or validity["validity_index"] < 60
     if special_review:
-        flags.append({"id": "special_review", "severity": "high", "label_fa": "این پرونده نیاز به بازبینی ویژه انسانی دارد."})
+        flags.append(
+            {
+                "id": "special_review",
+                "severity": "high",
+                "severity_fa": "نیازمند بررسی",
+                "label_fa": "این پرونده نیاز به بازبینی ویژه انسانی دارد.",
+            }
+        )
 
     role_matches = match_roles(dimensions, bank["roles"]["roles"], chosen=set(chosen_roles))
+    # Roles inside one family share the same profile in the bank, so the report
+    # shows the best role of each family instead of eight identical rows.
+    best_per_family = []
+    seen_families = set()
+    for row in role_matches:
+        if row["family"] in seen_families:
+            continue
+        seen_families.add(row["family"])
+        best_per_family.append(row)
     gaps = identify_gaps(bank, flags, role_matches)
 
     report = {
         "strengths": [_label(name) for name, _ in sorted(dimensions.items(), key=lambda row: row[1], reverse=True)[:5]],
         "growth_areas": [_label(name) for name, _ in sorted(dimensions.items(), key=lambda row: row[1])[:5]],
+        "categories": [
+            {"label": CATEGORY_LABELS.get(key, key), "value": value}
+            for key, value in sorted(category.items(), key=lambda row: row[1], reverse=True)
+        ],
         "work_style": _work_style(dimensions),
         "collaboration_risks": [flag.get("label_fa", flag["id"]) for flag in flags],
         "assessment_limitations": [item["title_fa"] for item in bank.get("gaps", {}).get("categories", [])],
@@ -159,7 +208,11 @@ def score_candidate(items, answers, bank, chosen_roles=()):
             "needs_special_review": special_review,
         },
         "flags": flags,
-        "role_matches": {"top": role_matches, "hidden_fits": [r for r in role_matches if not r["chosen"] and r["match"] >= 75]},
+        "role_matches": {
+            "top": best_per_family[:8],
+            "all": role_matches[:12],
+            "hidden_fits": [r for r in role_matches if not r["chosen"] and r["match"] >= 75],
+        },
         "gaps": gaps,
         "report": report,
         "bank_version": "1.0.0",
