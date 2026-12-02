@@ -6,7 +6,7 @@ export type PublicItem = { id: string; instrument: string; dimension: string; te
 export type CandidateApplication = { role_choices?: string[]; first_name: string; last_name: string; phone: string; email: string; city?: string; age_range?: string; education_level?: string; field_of_study?: string; experience_level?: string; weekly_hours?: number; links?: Record<string, string>; motivation_text?: string; info_notice_accepted: boolean; website?: string };
 
 export const talentApi = {
-  config: async () => (await apiClient.get<TalentConfig>('/api/v1/talent/config/')).data,
+  config: async () => (await apiClient.get<TalentConfig>('/api/v1/talent/config/?v=2')).data,
   apply: async (payload: CandidateApplication) => (await apiClient.post<{ resume_token: string }>('/api/v1/talent/apply/', payload)).data,
   roles: async (token: string, role_choices: string[]) => (await apiClient.post('/api/v1/talent/roles/', { token, role_choices })).data,
   stage: async (stage: number, token: string) => (await apiClient.get<{ stage: number; items: PublicItem[] }>(`/api/v1/talent/stage/${stage}/`, { params: { token } })).data,
