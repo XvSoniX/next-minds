@@ -80,6 +80,11 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <Link to={`/${lang}/join`} className="hover:text-sky-600 dark:hover:text-cyan-400 text-slate-600 dark:text-slate-300 transition-colors inline-flex items-center gap-1">
+                  <span>{lang === 'fa' ? '?????? ?? ??' : 'Join NextMinds'}</span>
+                </Link>
+              </li>
+              <li>
                 <Link to={`/${lang}/surveys`} className="hover:text-sky-600 dark:hover:text-cyan-400 text-slate-600 dark:text-slate-300 transition-colors inline-flex items-center gap-1">
                   <span>{t('nav.surveys')}</span>
                 </Link>

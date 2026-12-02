@@ -1,0 +1,27 @@
+import { useEffect, useState } from "react";
+import { Link, useNavigate, useParams } from "react-router-dom";
+import { useTranslation } from "react-i18next";
+import { talentApi, type CandidateApplication, type TalentConfig } from "../api/talent";
+
+const blank: CandidateApplication = { first_name: "", last_name: "", phone: "", email: "", info_notice_accepted: false, website: "" };
+
+export function JoinPage() {
+  const { lang = "fa" } = useParams();
+  const navigate = useNavigate();
+  const { i18n } = useTranslation();
+  const [config, setConfig] = useState<TalentConfig | null>(null);
+  const [form, setForm] = useState<CandidateApplication>(() => { try { const saved = localStorage.getItem("mindcompass_profile"); return saved ? { ...blank, ...JSON.parse(saved), info_notice_accepted: false } : blank; } catch { return blank; } });
+  const [error, setError] = useState("");
+  const [loading, setLoading] = useState(false);
+  const en = lang === "en";
+  useEffect(() => { void talentApi.config().then(setConfig).catch(() => setError(en ? "The application service is unavailable. Please try again later." : "?? ??? ???? ?????? ?? ????? ????. ????? ??? ??? ?????? ???? ????.")); }, [en]);
+  const update = (key: keyof CandidateApplication, value: string | boolean) => setForm((current) => ({ ...current, [key]: value }));
+  async function submit(event: React.FormEvent) {
+    event.preventDefault(); setError(""); setLoading(true);
+    try { const { resume_token } = await talentApi.apply(form); localStorage.setItem("mindcompass_token", resume_token); localStorage.setItem("mindcompass_profile", JSON.stringify(form)); navigate(`/${lang}/join/assessment`); }
+    catch { setError(en ? "We could not save your details. Please check the fields and try again." : "??? ??????? ????? ???. ????? ?????? ?? ????? ? ?????? ???? ????."); }
+    finally { setLoading(false); }
+  }
+  const label = (key: keyof CandidateApplication, title: string, type = "text", required = false) => <label className="block space-y-1.5"><span className="text-sm font-medium">{title}</span><input required={required} type={type} value={String(form[key] ?? "")} onChange={(event) => update(key, event.target.value)} className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-slate-900 dark:border-slate-600 dark:bg-slate-900 dark:text-white" /></label>;
+  return <main className="mx-auto max-w-3xl px-4 py-14 text-slate-900 dark:text-white"><section className="glass-panel rounded-3xl p-6 sm:p-10"><p className="text-sm font-semibold text-sky-700 dark:text-cyan-300">MindCompass ? ???????? ???</p><h1 className="mt-3 text-3xl font-bold">{en ? "Join NextMinds" : "?????? ?? NextMinds"}</h1><p className="mt-4 leading-8 text-slate-700 dark:text-slate-300">{config?.intro_fa}</p><form onSubmit={submit} className="mt-8 grid gap-5 sm:grid-cols-2">{label("first_name", en ? "First name" : "???", "text", true)}{label("last_name", en ? "Last name" : "??? ????????", "text", true)}{label("phone", en ? "Phone" : "????? ????", "tel", true)}{label("email", en ? "Email" : "?????", "email", true)}{label("city", en ? "City (optional)" : "??? (???????)")}{label("field_of_study", en ? "Field of experience (optional)" : "???? ????? (???????)")}<label className="block space-y-1.5 sm:col-span-2"><span className="text-sm font-medium">{en ? "Why would you like to collaborate? (optional)" : "??? ???? ?? ?????? ?????? (???????)"}</span><textarea rows={4} value={form.motivation_text ?? ""} onChange={(event) => update("motivation_text", event.target.value)} className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-slate-900 dark:border-slate-600 dark:bg-slate-900 dark:text-white" /></label><div className="sm:col-span-2 rounded-xl border border-sky-200 bg-sky-50 p-4 text-sm leading-7 text-slate-800 dark:border-cyan-800 dark:bg-slate-900 dark:text-slate-200">{config?.info_notice_fa || (en ? "Your details will be used to review your application and contact you." : "??????? ??? ???? ????? ??????? ?????? ? ???? ?? ??? ??????? ??????.")}</div><label className="flex items-start gap-2 text-sm leading-6 sm:col-span-2"><input type="checkbox" required checked={form.info_notice_accepted} onChange={(event) => update("info_notice_accepted", event.target.checked)} className="mt-1" /><span>{en ? "I have read the information notice above." : "??? ??????????? ???? ?? ??????."}</span></label><label aria-hidden="true" className="absolute -left-[10000px] h-px w-px overflow-hidden">Website<input tabIndex={-1} autoComplete="off" value={form.website ?? ""} onChange={(event) => update("website", event.target.value)} /></label>{error && <p role="alert" className="text-sm text-red-700 dark:text-red-300 sm:col-span-2">{error}</p>}<button disabled={loading} className="rounded-xl bg-sky-700 px-5 py-3 font-semibold text-white hover:bg-sky-800 disabled:opacity-60 sm:col-span-2">{loading ? (en ? "Saving?" : "?? ??? ????") : (en ? "Continue to assessment" : "????? ?? ???????")}</button></form><p className="mt-5 text-xs text-slate-600 dark:text-slate-400">{en ? "The assessment is decision support. A human interview makes the final decision." : "??? ??????? ????????? ???. ????? ????? ?? ???????? ?????? ????? ??????."}</p><Link className="mt-5 inline-block text-sm text-sky-700 dark:text-cyan-300" to={`/${lang}/collaboration`}>{i18n.language === "fa" ? "?????? ?? ??? ??????" : "About collaboration"}</Link></section></main>;
+}

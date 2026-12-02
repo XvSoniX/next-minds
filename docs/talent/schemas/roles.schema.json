@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "bank_version",
+    "families",
+    "roles"
+  ],
+  "properties": {
+    "bank_version": {
+      "type": "string"
+    },
+    "families": {
+      "type": "array",
+      "minItems": 12
+    },
+    "roles": {
+      "type": "array",
+      "minItems": 100,
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": [
+          "id"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "family": {
+            "type": "string"
+          },
+          "title_fa": {
+            "type": "string"
+          },
+          "title_en": {
+            "type": "string"
+          },
+          "short_desc_fa": {
+            "type": "string"
+          },
+          "entry_level_friendly": {
+            "type": "boolean"
+          },
+          "riasec_top": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "R",
+                "I",
+                "A",
+                "S",
+                "E",
+                "C"
+              ]
+            },
+            "maxItems": 3
+          },
+          "dimension_profile": {
+            "type": "object"
+          },
+          "family_hard_skill_ref": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

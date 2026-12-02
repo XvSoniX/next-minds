@@ -1,0 +1,429 @@
+{
+  "bank_version": "1.0.0",
+  "items": [
+    {
+      "id": "RS-01",
+      "instrument": "reasoning",
+      "dimension": "verbal_reasoning",
+      "stage": 5,
+      "text_fa": "???? ???????? ?????????? ???? ?? ?? ???? ????? ?????",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "????"
+        },
+        {
+          "id": "o1",
+          "text_fa": "???"
+        },
+        {
+          "id": "o2",
+          "text_fa": "?????"
+        },
+        {
+          "id": "o3",
+          "text_fa": "?????"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 0,
+        "o2": 0,
+        "o3": 0
+      },
+      "time_limit_s": 60,
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "RS-02",
+      "instrument": "reasoning",
+      "dimension": "numerical_reasoning",
+      "stage": 5,
+      "text_fa": "??? ?? ????? ??? ???? ????? ?? ????? ??? ???? ????",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "??"
+        },
+        {
+          "id": "o1",
+          "text_fa": "??"
+        },
+        {
+          "id": "o2",
+          "text_fa": "??"
+        },
+        {
+          "id": "o3",
+          "text_fa": "??"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 0,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "time_limit_s": 60,
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "RS-03",
+      "instrument": "reasoning",
+      "dimension": "pattern_reasoning",
+      "stage": 5,
+      "text_fa": "?????? ?? ???? ????: ?? ?? ?? ??? ?",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "??"
+        },
+        {
+          "id": "o1",
+          "text_fa": "??"
+        },
+        {
+          "id": "o2",
+          "text_fa": "??"
+        },
+        {
+          "id": "o3",
+          "text_fa": "??"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 0,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "time_limit_s": 60,
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "RS-04",
+      "instrument": "reasoning",
+      "dimension": "prioritization",
+      "stage": 5,
+      "text_fa": "?? ??? ??????? ?????: ???? ???? ?? ?????? ???? ???? ? ????????? ??????????. ???? ???? ?? ????? ????????",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "????? ???? ?????"
+        },
+        {
+          "id": "o1",
+          "text_fa": "???? ???? ????"
+        },
+        {
+          "id": "o2",
+          "text_fa": "????????? ??????????"
+        },
+        {
+          "id": "o3",
+          "text_fa": "??????????"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 0,
+        "o2": 0,
+        "o3": 0
+      },
+      "time_limit_s": 60,
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "RS-05",
+      "instrument": "reasoning",
+      "dimension": "verbal_reasoning",
+      "stage": 5,
+      "text_fa": "???? ???? ?????? ???: ???? ?????? ????? ????",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "???"
+        },
+        {
+          "id": "o1",
+          "text_fa": "?????"
+        },
+        {
+          "id": "o2",
+          "text_fa": "????"
+        },
+        {
+          "id": "o3",
+          "text_fa": "???"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 0,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "time_limit_s": 60,
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "RS-06",
+      "instrument": "reasoning",
+      "dimension": "numerical_reasoning",
+      "stage": 5,
+      "text_fa": "?? ??? ?? ?? ???? ???? ??? ???????? ????? ???? ??? ???? ????",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "?"
+        },
+        {
+          "id": "o1",
+          "text_fa": "?"
+        },
+        {
+          "id": "o2",
+          "text_fa": "?"
+        },
+        {
+          "id": "o3",
+          "text_fa": "??"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 0,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "time_limit_s": 60,
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "RS-07",
+      "instrument": "reasoning",
+      "dimension": "pattern_reasoning",
+      "stage": 5,
+      "text_fa": "???? ?? ????? ????: ?????? ????? ?????? ????? ?",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "????"
+        },
+        {
+          "id": "o1",
+          "text_fa": "????"
+        },
+        {
+          "id": "o2",
+          "text_fa": "?????"
+        },
+        {
+          "id": "o3",
+          "text_fa": "??"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 0,
+        "o2": 0,
+        "o3": 0
+      },
+      "time_limit_s": 60,
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "RS-08",
+      "instrument": "reasoning",
+      "dimension": "prioritization",
+      "stage": 5,
+      "text_fa": "???? ???? ?? ???? ?????? ? ?? ????? ??? ??????. ?? ????? ???? ???????",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "??:??"
+        },
+        {
+          "id": "o1",
+          "text_fa": "??:??"
+        },
+        {
+          "id": "o2",
+          "text_fa": "??:??"
+        },
+        {
+          "id": "o3",
+          "text_fa": "??:??"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 0,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "time_limit_s": 60,
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "RS-L-01",
+      "instrument": "reasoning",
+      "dimension": "learning_agility",
+      "stage": 5,
+      "text_fa": "?? ?? ??????? ?????? ????? ????? ????? ???? ???? ???? ????? ??????.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "?????? ??????"
+        },
+        {
+          "id": 2,
+          "text_fa": "??????"
+        },
+        {
+          "id": 3,
+          "text_fa": "?? ????? ?? ?????"
+        },
+        {
+          "id": 4,
+          "text_fa": "??????"
+        },
+        {
+          "id": 5,
+          "text_fa": "?????? ??????"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "RS-L-02",
+      "instrument": "reasoning",
+      "dimension": "learning_agility",
+      "stage": 5,
+      "text_fa": "??? ??? ????????? ????? ????? ?? ?? ??????? ??????.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "?????? ??????"
+        },
+        {
+          "id": 2,
+          "text_fa": "??????"
+        },
+        {
+          "id": 3,
+          "text_fa": "?? ????? ?? ?????"
+        },
+        {
+          "id": 4,
+          "text_fa": "??????"
+        },
+        {
+          "id": 5,
+          "text_fa": "?????? ??????"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "RS-L-03",
+      "instrument": "reasoning",
+      "dimension": "learning_agility",
+      "stage": 5,
+      "text_fa": "???? ????? ???? ??? ? ??????? ????? ????? ??????.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "?????? ??????"
+        },
+        {
+          "id": 2,
+          "text_fa": "??????"
+        },
+        {
+          "id": 3,
+          "text_fa": "?? ????? ?? ?????"
+        },
+        {
+          "id": 4,
+          "text_fa": "??????"
+        },
+        {
+          "id": 5,
+          "text_fa": "?????? ??????"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "RS-L-04",
+      "instrument": "reasoning",
+      "dimension": "learning_agility",
+      "stage": 5,
+      "text_fa": "?? ??????? ???? ?????? ??? ???? ??????? ??????.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "?????? ??????"
+        },
+        {
+          "id": 2,
+          "text_fa": "??????"
+        },
+        {
+          "id": 3,
+          "text_fa": "?? ????? ?? ?????"
+        },
+        {
+          "id": 4,
+          "text_fa": "??????"
+        },
+        {
+          "id": 5,
+          "text_fa": "?????? ??????"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    }
+  ]
+}

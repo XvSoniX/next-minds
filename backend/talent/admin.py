@@ -1,0 +1,109 @@
+from django.contrib import admin, messages
+from django.shortcuts import get_object_or_404, redirect
+from django.template.response import TemplateResponse
+from django.urls import path, reverse
+from django.utils.html import format_html
+
+from .models import Answer, Candidate, InterviewResult, Result, RoleChoice, StageProgress
+from .ranking import update_interview_ranks
+
+
+class RoleChoiceInline(admin.TabularInline):
+    model = RoleChoice
+    extra = 0
+    readonly_fields = ["role_id", "rank", "free_text"]
+    can_delete = False
+
+
+class ResultInline(admin.StackedInline):
+    model = Result
+    extra = 0
+    can_delete = False
+    readonly_fields = ["scores", "flags", "role_matches", "gaps", "report", "bank_version", "computed_at"]
+
+
+class InterviewInline(admin.StackedInline):
+    model = InterviewResult
+    extra = 0
+    fields = ["interviewer_name", "interview_date", "communication_score", "technical_depth_score", "cultural_fit_score", "overall_impression", "strengths_observed", "concerns", "recommendation", "final_rank", "notes"]
+
+
+@admin.register(Candidate)
+class CandidateAdmin(admin.ModelAdmin):
+    list_display = ["first_name", "last_name", "phone", "status", "system_rank", "interview_rank", "submitted_at", "report_link"]
+    list_display_links = ["first_name", "last_name"]
+    list_filter = ["status", "experience_level", "submitted_at"]
+    search_fields = ["first_name", "last_name", "email", "phone"]
+    ordering = ["system_rank", "-submitted_at"]
+    list_per_page = 50
+    date_hierarchy = "submitted_at"
+    readonly_fields = ["id", "resume_token", "created_at", "updated_at", "submitted_at", "system_rank", "interview_rank", "ip_hash", "user_agent_hash"]
+    inlines = [RoleChoiceInline, ResultInline, InterviewInline]
+
+    def get_queryset(self, request):
+        return super().get_queryset(request).select_related("result", "interview_result").prefetch_related("role_choices")
+
+    @admin.display(description="?????")
+    def report_link(self, obj):
+        url = reverse("admin:talent_candidate_report", args=[obj.pk])
+        return format_html('<a href="{}">?????? ?????</a>', url)
+
+    def get_urls(self):
+        custom = [path("candidate/<uuid:candidate_id>/report/", self.admin_site.admin_view(self.report_view), name="talent_candidate_report")]
+        return custom + super().get_urls()
+
+    def report_view(self, request, candidate_id):
+        candidate = get_object_or_404(Candidate.objects.select_related("result", "interview_result").prefetch_related("role_choices"), pk=candidate_id)
+        if request.method == "POST":
+            data = request.POST
+            try:
+                def score(name):
+                    value = data.get(name)
+                    if value in (None, ""):
+                        return None
+                    value = int(value)
+                    if not 0 <= value <= 100:
+                        raise ValueError
+                    return value
+                rank = int(data["final_rank"]) if data.get("final_rank") else None
+                if rank is not None and rank not in range(1, 6):
+                    raise ValueError
+                result, _ = InterviewResult.objects.get_or_create(candidate=candidate)
+                result.interviewer_name = data.get("interviewer_name", "")[:150]
+                result.interview_date = data.get("interview_date") or None
+                result.communication_score = score("communication_score")
+                result.technical_depth_score = score("technical_depth_score")
+                result.cultural_fit_score = score("cultural_fit_score")
+                result.recommendation = data.get("recommendation", "")
+                if result.recommendation and result.recommendation not in dict(InterviewResult.Recommendation.choices):
+                    raise ValueError
+                result.final_rank = rank
+                for field in ("overall_impression", "strengths_observed", "concerns", "notes"):
+                    setattr(result, field, data.get(field, "")[:10000])
+                result.save()
+                if candidate.status not in (Candidate.Status.REJECTED, Candidate.Status.ARCHIVED):
+                    candidate.status = Candidate.Status.INTERVIEWED
+                    candidate.save(update_fields=["status", "updated_at"])
+                update_interview_ranks()
+                self.message_user(request, "????? ?????? ????? ??.", messages.SUCCESS)
+                return redirect(request.path)
+            except (ValueError, TypeError):
+                self.message_user(request, "??????? ? ???? ?? ?? ???? ???? ???? ????.", messages.ERROR)
+        result = getattr(candidate, "result", None)
+        return TemplateResponse(request, "admin/talent/candidate/report.html", {**self.admin_site.each_context(request), "opts": self.model._meta, "title": f"????? {candidate}", "candidate": candidate, "report": result, "interview": getattr(candidate, "interview_result", None), "gaps": result.gaps if result else [], "role_matches": result.role_matches if result else {}, "recommendation_choices": InterviewResult.Recommendation.choices, "report_blocks": result.report if result else {}})
+
+
+@admin.register(InterviewResult)
+class InterviewResultAdmin(admin.ModelAdmin):
+    list_display = ["candidate", "interviewer_name", "interview_date", "recommendation", "final_rank", "updated_at"]
+    list_filter = ["recommendation", "interview_date"]
+    search_fields = ["candidate__first_name", "candidate__last_name", "interviewer_name"]
+    list_per_page = 50
+    autocomplete_fields = ["candidate"]
+
+    def get_queryset(self, request):
+        return super().get_queryset(request).select_related("candidate")
+
+
+admin.site.register(Answer)
+admin.site.register(StageProgress)

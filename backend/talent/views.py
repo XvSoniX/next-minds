@@ -1,0 +1,82 @@
+from rest_framework.permissions import AllowAny
+from rest_framework.response import Response
+from rest_framework.views import APIView
+
+from .bank import get_bank
+from .models import Candidate
+
+
+class ConfigView(APIView):
+    permission_classes = [AllowAny]
+
+    def get(self, request):
+        bank = get_bank()
+        roles = [{key: role[key] for key in ("id", "family", "title_fa", "short_desc_fa", "entry_level_friendly")} for role in bank["roles"]["roles"]]
+        response = Response({"stages": bank["config"]["stages"], "intro_fa": bank["config"]["intro_fa"], "roles": roles, "info_notice_fa": bank["config"]["info_notice_fa"]})
+        response["Cache-Control"] = "public, max-age=300"
+        return response
+
+
+class ApplyView(APIView):
+    permission_classes = [AllowAny]
+
+    def post(self, request):
+        from .serializers import ApplySerializer
+        serializer = ApplySerializer(data=request.data, context={"request": request})
+        serializer.is_valid(raise_exception=True)
+        candidate = serializer.save(request=request)
+        return Response({"resume_token": str(candidate.resume_token)}, status=201)
+
+
+class StageView(APIView):
+    permission_classes = [AllowAny]
+
+    def get(self, request, stage):
+        from .serializers import public_items_for_stage
+        token = request.query_params.get("token")
+        payload = public_items_for_stage(stage, token)
+        response = Response(payload)
+        response["Cache-Control"] = "no-store"
+        return response
+
+
+class AnswersView(APIView):
+    permission_classes = [AllowAny]
+
+    def post(self, request, stage):
+        from .serializers import AnswersSerializer
+        serializer = AnswersSerializer(data=request.data, context={"stage": stage, "request": request})
+        serializer.is_valid(raise_exception=True)
+        serializer.save()
+        return Response({"ok": True})
+
+
+class ResumeView(APIView):
+    permission_classes = [AllowAny]
+
+    def post(self, request):
+        from rest_framework import serializers
+        token = serializers.UUIDField().run_validation(request.data.get("token"))
+        candidate = __import__("talent.serializers", fromlist=["_candidate"])._candidate(token)
+        return Response({"ok": True, "next_stage": min(candidate.stage_progress.filter(completed_at__isnull=True).values_list("stage", flat=True).first() or 1, 6)})
+
+
+class RoleChoicesView(APIView):
+    permission_classes = [AllowAny]
+
+    def post(self, request):
+        from .serializers import RoleChoiceSerializer
+        serializer = RoleChoiceSerializer(data=request.data)
+        serializer.is_valid(raise_exception=True)
+        serializer.save()
+        return Response({"ok": True})
+
+
+class SubmitView(APIView):
+    permission_classes = [AllowAny]
+
+    def post(self, request):
+        from .serializers import SubmitSerializer
+        serializer = SubmitSerializer(data=request.data, context={"request": request})
+        serializer.is_valid(raise_exception=True)
+        return Response(serializer.save())

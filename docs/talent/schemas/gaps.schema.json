@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "bank_version",
+    "categories"
+  ],
+  "properties": {
+    "bank_version": {
+      "type": "string"
+    },
+    "categories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title_fa",
+          "severity",
+          "interview_probe"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title_fa": {
+            "type": "string"
+          },
+          "severity": {
+            "enum": [
+              "low",
+              "medium",
+              "high"
+            ]
+          },
+          "interview_probe": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

@@ -18,6 +18,7 @@ export const Header: React.FC = () => {
     { key: 'team', label: t('nav.team'), href: `/${lang}/team` },
     { key: 'hackathon', label: t('nav.hackathon'), href: `/${lang}/hackathon` },
     { key: 'surveys', label: t('nav.surveys'), href: `/${lang}/surveys` },
+    { key: 'join', label: lang === 'fa' ? '?????? ?? ??' : 'Join NextMinds', href: `/${lang}/join` },
     { key: 'about', label: t('nav.about'), href: `/${lang}#about` },
   ];
 
