@@ -12,6 +12,7 @@ urlpatterns = [
     path("nextminds-admin/", admin.site.urls),
 
     # API v1
+    path("api/v1/site-config/", include("core.urls")),
     path("api/v1/team/", include("team.urls")),
     path("api/v1/projects/", include("projects.urls")),
     path("api/v1/surveys/", include("surveys.urls")),

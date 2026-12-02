@@ -1,8 +1,9 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { Send, Phone, Mail, CheckCircle2, MapPin } from 'lucide-react';
-import { contactApi } from '../api';
+import { contactApi, siteConfigApi } from '../api';
+import type { SiteConfig } from '../api/types';
 import { SectionHeading } from './SectionHeading';
 
 export const ContactSection: React.FC<{ isFa?: boolean }> = ({ isFa: propIsFa }) => {
@@ -11,6 +12,18 @@ export const ContactSection: React.FC<{ isFa?: boolean }> = ({ isFa: propIsFa })
   const isFa = propIsFa !== undefined
     ? propIsFa
     : (lang ? lang === 'fa' : !i18n.language.startsWith('en'));
+
+  const [siteConfig, setSiteConfig] = useState<SiteConfig | null>(null);
+
+  useEffect(() => {
+    siteConfigApi.get().then(setSiteConfig);
+  }, []);
+
+  const phoneHref = siteConfig?.phone || '+989912272691';
+  const phoneDisplay = siteConfig
+    ? (isFa ? siteConfig.phone_display_fa : siteConfig.phone_display_en)
+    : (isFa ? '۰۹۹۱ ۲۲۷ ۲۶۹۱' : '0991 227 2691');
+  const contactEmail = siteConfig?.contact_email || 'tgsepma@gmail.com';
 
   const [formData, setFormData] = useState({
     name: '',
@@ -55,7 +68,7 @@ export const ContactSection: React.FC<{ isFa?: boolean }> = ({ isFa: propIsFa })
 
           <div className="space-y-3.5 pt-2">
             <a
-              href="tel:+989912272691"
+              href={`tel:${phoneHref}`}
               className="flex items-center gap-3.5 p-4 rounded-2xl bg-slate-50 dark:bg-[#0B0719]/80 border border-slate-200 dark:border-purple-500/20 hover:border-sky-400 dark:hover:border-cyan-400/50 hover:bg-white dark:hover:bg-[#1A1235] transition-all text-slate-800 dark:text-slate-200 shadow-sm group"
             >
               <div className="p-2.5 rounded-xl bg-sky-100 dark:bg-cyan-500/10 text-sky-600 dark:text-cyan-400 group-hover:scale-105 transition-transform">
@@ -63,12 +76,12 @@ export const ContactSection: React.FC<{ isFa?: boolean }> = ({ isFa: propIsFa })
               </div>
               <div>
                 <div className="text-[11px] text-slate-500 dark:text-purple-300/70 font-body">{isFa ? 'تماس مستقیم تلفنی' : 'Direct Phone'}</div>
-                <div className="text-sm font-bold font-mono text-slate-900 dark:text-white" dir="ltr">0991 227 2691</div>
+                <div className="text-sm font-bold font-mono text-slate-900 dark:text-white" dir="ltr">{phoneDisplay}</div>
               </div>
             </a>
 
             <a
-              href="mailto:tgsepma@gmail.com"
+              href={`mailto:${contactEmail}`}
               className="flex items-center gap-3.5 p-4 rounded-2xl bg-slate-50 dark:bg-[#0B0719]/80 border border-slate-200 dark:border-purple-500/20 hover:border-sky-400 dark:hover:border-cyan-400/50 hover:bg-white dark:hover:bg-[#1A1235] transition-all text-slate-800 dark:text-slate-200 shadow-sm group"
             >
               <div className="p-2.5 rounded-xl bg-purple-100 dark:bg-purple-500/10 text-purple-600 dark:text-purple-400 group-hover:scale-105 transition-transform">
@@ -76,7 +89,7 @@ export const ContactSection: React.FC<{ isFa?: boolean }> = ({ isFa: propIsFa })
               </div>
               <div>
                 <div className="text-[11px] text-slate-500 dark:text-purple-300/70 font-body">{isFa ? 'مکاتبه رسمی سازمانی' : 'Corporate Email'}</div>
-                <div className="text-sm font-bold font-mono text-slate-900 dark:text-white" dir="ltr">tgsepma@gmail.com</div>
+                <div className="text-sm font-bold font-mono text-slate-900 dark:text-white" dir="ltr">{contactEmail}</div>
               </div>
             </a>
 

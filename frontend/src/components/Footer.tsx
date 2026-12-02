@@ -1,13 +1,26 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link, useParams } from 'react-router-dom';
 import { Phone, Mail, ShieldCheck, MapPin, Globe, Sparkles, ArrowUpRight } from 'lucide-react';
 import { BrandMark } from './BrandMark';
+import { siteConfigApi } from '../api';
+import type { SiteConfig } from '../api/types';
 
 export const Footer: React.FC = () => {
   const { t } = useTranslation();
   const { lang = 'fa' } = useParams();
   const currentYear = new Date().getFullYear();
+  const [siteConfig, setSiteConfig] = useState<SiteConfig | null>(null);
+
+  useEffect(() => {
+    siteConfigApi.get().then(setSiteConfig);
+  }, []);
+
+  const phoneHref = siteConfig?.phone || '+989912272691';
+  const phoneDisplay = siteConfig
+    ? (lang === 'fa' ? siteConfig.phone_display_fa : siteConfig.phone_display_en)
+    : t('contact.phone');
+  const contactEmail = siteConfig?.contact_email || t('contact.email');
 
   return (
     <footer className="w-full bg-slate-100/90 dark:bg-[#040810] border-t border-slate-200/90 dark:border-cyan-500/20 relative overflow-hidden text-slate-600 dark:text-slate-400 text-sm transition-colors duration-300">
@@ -123,21 +136,21 @@ export const Footer: React.FC = () => {
             </h4>
             <div className="space-y-3 text-sm font-body">
               <a
-                href="tel:+989912777691"
+                href={`tel:${phoneHref}`}
                 className="flex items-center gap-2.5 text-slate-700 dark:text-slate-300 hover:text-sky-600 dark:hover:text-cyan-400 transition-colors p-2 rounded-lg bg-white dark:bg-[#140E2B]/50 border border-slate-200 dark:border-purple-500/20 shadow-sm"
                 dir="ltr"
               >
                 <Phone className="w-4 h-4 text-sky-600 dark:text-cyan-400 shrink-0" aria-hidden="true" />
-                <span className="font-mono text-xs">{t('contact.phone')}</span>
+                <span className="font-mono text-xs">{phoneDisplay}</span>
               </a>
 
               <a
-                href="mailto:tgsepma@gmail.com"
+                href={`mailto:${contactEmail}`}
                 className="flex items-center gap-2.5 text-slate-700 dark:text-slate-300 hover:text-sky-600 dark:hover:text-cyan-400 transition-colors p-2 rounded-lg bg-white dark:bg-[#140E2B]/50 border border-slate-200 dark:border-purple-500/20 shadow-sm"
                 dir="ltr"
               >
                 <Mail className="w-4 h-4 text-sky-600 dark:text-cyan-400 shrink-0" aria-hidden="true" />
-                <span className="font-mono text-xs">{t('contact.email')}</span>
+                <span className="font-mono text-xs">{contactEmail}</span>
               </a>
 
               <div className="flex items-start gap-2.5 text-slate-700 dark:text-slate-300 text-xs p-2 rounded-lg bg-white dark:bg-[#140E2B]/50 border border-slate-200 dark:border-purple-500/20 shadow-sm">

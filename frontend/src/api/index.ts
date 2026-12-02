@@ -1,5 +1,5 @@
 import { apiClient } from './client';
-import type { TeamMember, Project, Survey, CollaborationPayload, ContactPayload } from './types';
+import type { TeamMember, Project, Survey, CollaborationPayload, ContactPayload, SiteConfig } from './types';
 
 // Fallback seed data in case backend is offline during frontend preview
 const FALLBACK_TEAM: TeamMember[] = [
@@ -231,5 +231,37 @@ export const contactApi = {
   submitCollaboration: async (payload: CollaborationPayload): Promise<{ detail: string }> => {
     const res = await apiClient.post<{ detail: string }>('/api/v1/collaboration/', payload);
     return res.data;
+  },
+};
+
+const FALLBACK_SITE_CONFIG: SiteConfig = {
+  name_fa: 'نکست‌مایندز',
+  name_en: 'NextMinds',
+  corporate_name_fa: 'تکاپوگران سپهر مانا',
+  corporate_name_en: 'Takapoo Garan Sepehr Mana',
+  registration_number: '676183',
+  tagline_fa: '',
+  tagline_en: '',
+  phone: '+989912272691',
+  phone_display_fa: '۰۹۹۱ ۲۲۷ ۲۶۹۱',
+  phone_display_en: '0991 227 2691',
+  contact_email: 'tgsepma@gmail.com',
+  linkedin_url: '',
+  instagram_url: '',
+  telegram_url: 'https://t.me/tgsepma',
+  site_url: 'https://nextminds.ir',
+};
+
+let siteConfigPromise: Promise<SiteConfig> | null = null;
+
+export const siteConfigApi = {
+  get: async (): Promise<SiteConfig> => {
+    if (!siteConfigPromise) {
+      siteConfigPromise = apiClient
+        .get<SiteConfig>('/api/v1/site-config/')
+        .then((res) => res.data)
+        .catch(() => FALLBACK_SITE_CONFIG);
+    }
+    return siteConfigPromise;
   },
 };

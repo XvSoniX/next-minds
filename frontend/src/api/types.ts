@@ -57,3 +57,22 @@ export interface ContactPayload {
   phone: string;
   message: string;
 }
+
+export interface SiteConfig {
+  name_fa: string;
+  name_en: string;
+  corporate_name_fa: string;
+  corporate_name_en: string;
+  registration_number: string;
+  tagline_fa: string;
+  tagline_en: string;
+  phone: string;
+  phone_display_fa: string;
+  phone_display_en: string;
+  contact_email: string;
+  linkedin_url: string;
+  instagram_url: string;
+  telegram_url: string;
+  site_url: string;
+  updated_at?: string;
+}
