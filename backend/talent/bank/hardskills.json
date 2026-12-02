@@ -1,0 +1,6201 @@
+{
+  "bank_version": "1.0.0",
+  "items": [
+    {
+      "id": "HS-BUSINE-01",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مصاحبه و کشف نیاز چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-BUSINE-02",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر نوشتن شرح نیاز و داستان کاربر چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-BUSINE-03",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر اولویت‌بندی بک‌لاگ چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-BUSINE-04",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر تحلیل فرایند کسب‌وکار چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-BUSINE-05",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر تعریف معیار موفقیت چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-BUSINE-06",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مدیریت ذی‌نفعان چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-BUSINE-07",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر تهیه نمودار و مستندات فرایند چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-BUSINE-08",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر پیگیری و تحویل تدریجی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-BUSINE-01",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "برای فهم نیاز واقعی کاربر، مؤثرترین کار چیست؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "مصاحبه با کاربر و مشاهده رفتار واقعی او"
+        },
+        {
+          "id": "o1",
+          "text_fa": "پرسیدن نظر مدیر پروژه"
+        },
+        {
+          "id": "o2",
+          "text_fa": "نوشتن فهرست فرض‌ها بدون بررسی"
+        },
+        {
+          "id": "o3",
+          "text_fa": "انتظار برای مستندات کامل"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-BUSINE-02",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "یک داستان کاربر خوب چه ویژگی دارد؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "نقش، نیاز و ارزش کار را روشن بیان می‌کند"
+        },
+        {
+          "id": "o1",
+          "text_fa": "جزئیات فنی پیاده‌سازی را کامل توضیح می‌دهد"
+        },
+        {
+          "id": "o2",
+          "text_fa": "بدون معیار پذیرش نوشته می‌شود"
+        },
+        {
+          "id": "o3",
+          "text_fa": "فقط یک عنوان دارد"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-BUSINE-03",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "برای اولویت‌بندی بک‌لاگ کدام معیار مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "ارزش برای کاربر در برابر هزینه اجرا"
+        },
+        {
+          "id": "o1",
+          "text_fa": "نظر بلندترین صدای جلسه"
+        },
+        {
+          "id": "o2",
+          "text_fa": "ترتیب تاریخی درخواست‌ها"
+        },
+        {
+          "id": "o3",
+          "text_fa": "تعداد خطوط کد"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-BUSINE-04",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "برای مستندسازی یک فرایند کسب‌وکار، کدام گزینه مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "نمودار جریان همراه با توضیح گام‌ها"
+        },
+        {
+          "id": "o1",
+          "text_fa": "فهرست دست‌نویس بدون ترتیب"
+        },
+        {
+          "id": "o2",
+          "text_fa": "ارائه شفاهی بدون سند"
+        },
+        {
+          "id": "o3",
+          "text_fa": "فقط اسلاید تصویری"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-BUSINE-05",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "برای سنجش موفقیت یک قابلیت جدید، کدام اقدام درست است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "تعریف معیار عددی پیش از شروع کار"
+        },
+        {
+          "id": "o1",
+          "text_fa": "نظرخواهی بعد از انتشار"
+        },
+        {
+          "id": "o2",
+          "text_fa": "شمارش بازدید صفحه"
+        },
+        {
+          "id": "o3",
+          "text_fa": "ادامه دادن بدون معیار"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-CREATI-01",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر ایده‌پردازی خلاق چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-CREATI-02",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر طراحی گرافیک چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-CREATI-03",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر تولید و تدوین ویدیو چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-CREATI-04",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر عکاسی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-CREATI-05",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر نوشتن سناریو و متن چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-CREATI-06",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر کار با نرم‌افزارهای ویرایش چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-CREATI-07",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مدیریت پروژه محتوایی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-CREATI-08",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر ساخت هویت بصری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-CREATI-01",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "برای گرفتن نتیجه بهتر از یک پروژه خلاق، کدام قدم مهم است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "روشن کردن هدف، مخاطب و محدوده‌ها"
+        },
+        {
+          "id": "o1",
+          "text_fa": "شروع فوری بدون دریافت بریف"
+        },
+        {
+          "id": "o2",
+          "text_fa": "کپی از نمونه‌های موجود"
+        },
+        {
+          "id": "o3",
+          "text_fa": "افزودن جزئیات بدون هدف"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-CREATI-02",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "یک طراحی گرافیک مؤثر چه ویژگی دارد؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "خوانایی، سلسله‌مراتب و هویت یکسان"
+        },
+        {
+          "id": "o1",
+          "text_fa": "استفاده از رنگ‌های زیاد"
+        },
+        {
+          "id": "o2",
+          "text_fa": "فونت متفاوت در هر بخش"
+        },
+        {
+          "id": "o3",
+          "text_fa": "جزئیات بیش از حد"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-CREATI-03",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "در تدوین ویدیو، کدام اصل مهم است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "روایت روان و ریتم مناسب"
+        },
+        {
+          "id": "o1",
+          "text_fa": "افکت زیاد بدون هدف"
+        },
+        {
+          "id": "o2",
+          "text_fa": "قطع‌های بی‌ارتباط"
+        },
+        {
+          "id": "o3",
+          "text_fa": "صدای نامتناسب"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-CREATI-04",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "برای هماهنگی تیم در تولید محتوای بصری، کدام روش بهتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "بریف روشن و بازخورد مرحله‌ای"
+        },
+        {
+          "id": "o1",
+          "text_fa": "تغییر مسیر فقط در پایان کار"
+        },
+        {
+          "id": "o2",
+          "text_fa": "سکوت تا تحویل نهایی"
+        },
+        {
+          "id": "o3",
+          "text_fa": "تصمیم فردی بدون اطلاع تیم"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-CREATI-05",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "مدیریت فایل‌های پروژه خلاق چه فایده‌ای دارد؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "یافتن سریع نسخه‌ها و جلوگیری از دوباره‌کاری"
+        },
+        {
+          "id": "o1",
+          "text_fa": "افزایش حجم بدون نام‌گذاری"
+        },
+        {
+          "id": "o2",
+          "text_fa": "ذخیره فقط روی سیستم شخصی"
+        },
+        {
+          "id": "o3",
+          "text_fa": "حذف نسخه‌های قدیمی بدون آرشیو"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-DATA_A-01",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر تحلیل داده با پایتون چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-DATA_A-02",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر کار با SQL و پایگاه داده چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-DATA_A-03",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر پاک‌سازی و آماده‌سازی داده چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-DATA_A-04",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مدل‌سازی آماری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-DATA_A-05",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر یادگیری ماشین و ارزیابی مدل چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-DATA_A-06",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مصورسازی داده و گزارش چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-DATA_A-07",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر کار با ابزارهای هوش تجاری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-DATA_A-08",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر توضیح نتایج تحلیل به مخاطب غیرفنی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-DATA_A-01",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "پیش از آموزش یک مدل، مهم‌ترین گام چیست؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "بررسی کیفیت و پاک‌سازی داده‌ها"
+        },
+        {
+          "id": "o1",
+          "text_fa": "افزودن ویژگی بدون بررسی"
+        },
+        {
+          "id": "o2",
+          "text_fa": "انتخاب پیچیده‌ترین مدل موجود"
+        },
+        {
+          "id": "o3",
+          "text_fa": "گزارش نتیجه بدون آزمون"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-DATA_A-02",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "انتخاب معیار ارزیابی مدل بر چه اساسی است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "تناسب معیار با هدف کسب‌وکار و توازن داده"
+        },
+        {
+          "id": "o1",
+          "text_fa": "انتخاب معیاری که عدد بزرگ‌تری می‌دهد"
+        },
+        {
+          "id": "o2",
+          "text_fa": "استفاده از یک معیار برای همه مسائل"
+        },
+        {
+          "id": "o3",
+          "text_fa": "نادیده گرفتن داده‌های نامتوازن"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-DATA_A-03",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "برای یافتن پرتکرارترین مشتری‌ها در SQL چه چیزی لازم است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "گروه‌بندی به همراه شمارش و مرتب‌سازی"
+        },
+        {
+          "id": "o1",
+          "text_fa": "انتخاب همه ستون‌ها بدون شرط"
+        },
+        {
+          "id": "o2",
+          "text_fa": "حذف رکوردهای تکراری بدون بررسی"
+        },
+        {
+          "id": "o3",
+          "text_fa": "اتصال همه جدول‌ها بدون کلید"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-DATA_A-04",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "برای ارائه نتیجه تحلیل به مخاطب غیرفنی، کدام روش مؤثرتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "یک نمودار روشن همراه با نتیجه عملی"
+        },
+        {
+          "id": "o1",
+          "text_fa": "جدول طولانی از اعداد خام"
+        },
+        {
+          "id": "o2",
+          "text_fa": "توضیح فرمول‌های آماری"
+        },
+        {
+          "id": "o3",
+          "text_fa": "ارسال فایل خام بدون توضیح"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-DATA_A-05",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "پیش از انتشار یک مدل، چه کاری لازم است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "آزمون روی داده جدا و بررسی خطاها"
+        },
+        {
+          "id": "o1",
+          "text_fa": "رهاسازی سریع برای گرفتن بازخورد"
+        },
+        {
+          "id": "o2",
+          "text_fa": "آزمون روی همان داده آموزش"
+        },
+        {
+          "id": "o3",
+          "text_fa": "نتیجه‌گیری از یک نمونه کوچک"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-FINANC-01",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر تهیه و تحلیل صورت‌های مالی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-FINANC-02",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر بودجه‌بندی و پیش‌بینی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-FINANC-03",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مبانی حسابداری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-FINANC-04",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر بررسی قوانین قراردادها چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-FINANC-05",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مدیریت اسناد و تعهدات چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-FINANC-06",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر انطباق با مقررات چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-FINANC-07",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر ارزیابی ریسک مالی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-FINANC-08",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر کار با نرم‌افزارهای مالی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-FINANC-01",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "برای بررسی سلامت مالی یک دوره، کدام گزارش کلیدی است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "صورت سود و زیان همراه با ترازنامه"
+        },
+        {
+          "id": "o1",
+          "text_fa": "فهرست فاکتورها بدون جمع"
+        },
+        {
+          "id": "o2",
+          "text_fa": "فایل شخصی خارج از سامانه"
+        },
+        {
+          "id": "o3",
+          "text_fa": "گزارش فروش ماهانه"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-FINANC-02",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "هنگام بررسی یک قرارداد، مهم‌ترین نکته چیست؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "وضوح تعهدات و شرایط فسخ"
+        },
+        {
+          "id": "o1",
+          "text_fa": "تعداد صفحات قرارداد"
+        },
+        {
+          "id": "o2",
+          "text_fa": "طراحی صفحه"
+        },
+        {
+          "id": "o3",
+          "text_fa": "نام طرفین"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-FINANC-03",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "انطباق با مقررات چه معنایی دارد؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "رعایت قوانین جاری و مستندسازی آن"
+        },
+        {
+          "id": "o1",
+          "text_fa": "نوشتن سیاست بدون اجرا"
+        },
+        {
+          "id": "o2",
+          "text_fa": "تعویق بررسی قوانین"
+        },
+        {
+          "id": "o3",
+          "text_fa": "تصمیم‌گیری موردی"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-FINANC-04",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "بودجه‌بندی سالانه بر چه اساسی انجام می‌شود؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اهداف و پیش‌بینی واقع‌بینانه درآمد و هزینه"
+        },
+        {
+          "id": "o1",
+          "text_fa": "تکرار بودجه سال قبل بدون تغییر"
+        },
+        {
+          "id": "o2",
+          "text_fa": "عدد پیشنهادی مدیر"
+        },
+        {
+          "id": "o3",
+          "text_fa": "بدون ثبت فرض‌ها"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-FINANC-05",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "مدیریت ریسک مالی شامل چه چیزی است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "شناسایی، سنجش و کاهش ریسک‌ها"
+        },
+        {
+          "id": "o1",
+          "text_fa": "نادیده گرفتن ریسک‌های کوچک"
+        },
+        {
+          "id": "o2",
+          "text_fa": "توجه فقط به ریسک‌های بزرگ"
+        },
+        {
+          "id": "o3",
+          "text_fa": "بیمه کردن همه موارد"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-HR_ADM-01",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر جذب و غربالگری داوطلبان چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-HR_ADM-02",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مصاحبه ساختاریافته چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-HR_ADM-03",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مدیریت عملکرد و بازخورد چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-HR_ADM-04",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر آموزش و توسعه کارکنان چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-HR_ADM-05",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر آشنایی با قوانین کار چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-HR_ADM-06",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مدیریت اسناد و امور اداری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-HR_ADM-07",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر برنامه‌ریزی جلسات و عملیات چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-HR_ADM-08",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر ارتباطات داخلی و حفظ فرهنگ چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-HR_ADM-01",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "برای انتخاب دقیق‌تر داوطلب، کدام روش مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "مصاحبه ساختاریافته با معیارهای روشن"
+        },
+        {
+          "id": "o1",
+          "text_fa": "تکیه بر حس شخصی"
+        },
+        {
+          "id": "o2",
+          "text_fa": "پرسیدن سؤال یکسان برای همه نقش‌ها"
+        },
+        {
+          "id": "o3",
+          "text_fa": "تصمیم گروهی بدون معیار"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-HR_ADM-02",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "بازخورد سازنده چه ویژگی دارد؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "مشخص، درباره رفتار و همراه با پیشنهاد بهبود"
+        },
+        {
+          "id": "o1",
+          "text_fa": "کلی و مبهم"
+        },
+        {
+          "id": "o2",
+          "text_fa": "همراه با مقایسه با دیگران"
+        },
+        {
+          "id": "o3",
+          "text_fa": "بدون فرصت پاسخ"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-HR_ADM-03",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "برای هماهنگی عملیات روزمره چه چیزی کمک می‌کند؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "برنامه روشن و تقسیم وظایف"
+        },
+        {
+          "id": "o1",
+          "text_fa": "واگذاری بدون تعیین مسئول"
+        },
+        {
+          "id": "o2",
+          "text_fa": "جلسه‌های بی‌هدف"
+        },
+        {
+          "id": "o3",
+          "text_fa": "اتکا به حافظه"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-HR_ADM-04",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "نگهداری اطلاعات کارکنان چه الزامی دارد؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "رعایت محرمانگی و دسترسی محدود"
+        },
+        {
+          "id": "o1",
+          "text_fa": "اشتراک‌گذاری عمومی فایل‌ها"
+        },
+        {
+          "id": "o2",
+          "text_fa": "نگهداری بدون نسخه پشتیبان"
+        },
+        {
+          "id": "o3",
+          "text_fa": "ارسال به همه همکاران"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-HR_ADM-05",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "برای آشنایی کارمند تازه با سازمان چه چیزی مهم است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "برنامه ورود روشن و مشخص بودن مسئول راهنما"
+        },
+        {
+          "id": "o1",
+          "text_fa": "رها کردن او به حال خود"
+        },
+        {
+          "id": "o2",
+          "text_fa": "ارائه همه اطلاعات در یک روز"
+        },
+        {
+          "id": "o3",
+          "text_fa": "تأخیر در تعیین وظایف"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-IT_INF-01",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر راه‌اندازی و نگهداری شبکه چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-IT_INF-02",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر کار با سیستم‌عامل‌های سرور چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-IT_INF-03",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مدیریت کاربران و سطوح دسترسی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-IT_INF-04",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر عیب‌یابی سخت‌افزار چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-IT_INF-05",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر پشتیبانی کاربران چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-IT_INF-06",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر پشتیبان‌گیری و بازیابی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-IT_INF-07",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر کار با سرویس‌های ابری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-IT_INF-08",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مستندسازی دارایی‌های فناوری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-IT_INF-01",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "برای عیب‌یابی یک شبکه کند، ترتیب کار چگونه است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "بررسی لایه‌به‌لایه از سطح فیزیکی تا سرویس"
+        },
+        {
+          "id": "o1",
+          "text_fa": "تغییر تنظیمات همه دستگاه‌ها"
+        },
+        {
+          "id": "o2",
+          "text_fa": "تعویض همه کابل‌ها"
+        },
+        {
+          "id": "o3",
+          "text_fa": "راه‌اندازی مجدد بی‌هدف"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-IT_INF-02",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "پشتیبان‌گیری مؤثر چه ویژگی دارد؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "انجام دوره‌ای و آزمون بازیابی"
+        },
+        {
+          "id": "o1",
+          "text_fa": "ذخیره فقط روی همان سرور"
+        },
+        {
+          "id": "o2",
+          "text_fa": "انجام سالی یک‌بار"
+        },
+        {
+          "id": "o3",
+          "text_fa": "بدون مستندسازی محل نسخه‌ها"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-IT_INF-03",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "مدیریت حساب کاربران چگونه امن‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اصل کمترین دسترسی و بازبینی دوره‌ای"
+        },
+        {
+          "id": "o1",
+          "text_fa": "استفاده از رمز مشترک تیمی"
+        },
+        {
+          "id": "o2",
+          "text_fa": "ایجاد حساب بدون بررسی"
+        },
+        {
+          "id": "o3",
+          "text_fa": "استفاده روزمره از حساب مدیر"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-IT_INF-04",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "برای پشتیبانی کاربران، چه چیزی کیفیت را بالا می‌برد؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "ثبت درخواست و پیگیری تا حل کامل"
+        },
+        {
+          "id": "o1",
+          "text_fa": "حل تلفنی بدون ثبت"
+        },
+        {
+          "id": "o2",
+          "text_fa": "ارجاع بدون اطلاع کاربر"
+        },
+        {
+          "id": "o3",
+          "text_fa": "اولویت‌بندی بر اساس آشنایی شخصی"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-IT_INF-05",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "مستندسازی زیرساخت چه فایده‌ای دارد؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "سرعت حل حادثه و انتقال دانش"
+        },
+        {
+          "id": "o1",
+          "text_fa": "افزایش فایل‌های بی‌نام"
+        },
+        {
+          "id": "o2",
+          "text_fa": "جلوگیری از به‌روزرسانی سیستم"
+        },
+        {
+          "id": "o3",
+          "text_fa": "کاهش نیاز به پایش"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-MARKET-01",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر تولید محتوای متنی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-MARKET-02",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر برنامه‌ریزی تقویم محتوا چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-MARKET-03",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر سئو و بهینه‌سازی محتوا چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-MARKET-04",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر تحلیل کمپین و معیارها چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-MARKET-05",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر نوشتن متن تبلیغاتی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-MARKET-06",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مدیریت شبکه‌های اجتماعی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-MARKET-07",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر کار با ابزارهای تحلیل وب چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-MARKET-08",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر آزمون رشد و بهینه‌سازی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-MARKET-01",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "برای نوشتن محتوای مؤثر، اولین قدم چیست؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "شناخت مخاطب و هدف محتوا"
+        },
+        {
+          "id": "o1",
+          "text_fa": "استفاده از واژه‌های تخصصی"
+        },
+        {
+          "id": "o2",
+          "text_fa": "نوشتن متن بلندتر برای اعتبار"
+        },
+        {
+          "id": "o3",
+          "text_fa": "کپی از محتوای رقیب"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-MARKET-02",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "برای سنجش نتیجه یک کمپین، کدام معیار مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "معیاری متناسب با هدف کمپین و مقایسه با دوره قبل"
+        },
+        {
+          "id": "o1",
+          "text_fa": "تعداد بازدید بدون هدف مشخص"
+        },
+        {
+          "id": "o2",
+          "text_fa": "تعداد پیام‌های ارسالی"
+        },
+        {
+          "id": "o3",
+          "text_fa": "میزان بودجه مصرف‌شده"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-MARKET-03",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "تقویم محتوا چه کمکی می‌کند؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "نظم در انتشار و هماهنگی با اهداف"
+        },
+        {
+          "id": "o1",
+          "text_fa": "افزایش تعداد پست بدون برنامه"
+        },
+        {
+          "id": "o2",
+          "text_fa": "حذف نیاز به بازبینی"
+        },
+        {
+          "id": "o3",
+          "text_fa": "یکسان ماندن همه محتوا"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-MARKET-04",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "بهینه‌سازی پایه سئو شامل چه چیزی است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "عنوان روشن، ساختار مناسب و کلمات کلیدی مرتبط"
+        },
+        {
+          "id": "o1",
+          "text_fa": "تکرار کلمه کلیدی بدون ساختار"
+        },
+        {
+          "id": "o2",
+          "text_fa": "متن پنهان در صفحه"
+        },
+        {
+          "id": "o3",
+          "text_fa": "خرید تبلیغ بدون بهبود محتوا"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-MARKET-05",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "برای رشد پایدار، کدام رویکرد بهتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "آزمون تدریجی، اندازه‌گیری و بهبود"
+        },
+        {
+          "id": "o1",
+          "text_fa": "تغییر همزمان همه کانال‌ها"
+        },
+        {
+          "id": "o2",
+          "text_fa": "تقلید کامل از رقیب"
+        },
+        {
+          "id": "o3",
+          "text_fa": "افزایش هزینه بدون سنجش"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-OTHER_-01",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر کار تیمی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-OTHER_-02",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر سازمان‌دهی کارها چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-OTHER_-03",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر حل مسئله چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-OTHER_-04",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر یادگیری سریع چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-OTHER_-05",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر ارتباط نوشتاری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-OTHER_-06",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر ارتباط شفاهی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-OTHER_-07",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر کار با نرم‌افزارهای اداری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-OTHER_-08",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مدیریت زمان چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-OTHER_-01",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "برای شروع کار روی موضوعی ناآشنا، کدام روش مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "پرسیدن سؤال، جمع‌آوری اطلاعات و شروع کوچک"
+        },
+        {
+          "id": "o1",
+          "text_fa": "انتظار برای دستور کامل"
+        },
+        {
+          "id": "o2",
+          "text_fa": "اجرای کار بدون فهم آن"
+        },
+        {
+          "id": "o3",
+          "text_fa": "رد کردن موضوع"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-OTHER_-02",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "کار تیمی مؤثر چگونه است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "تقسیم روشن کار و اطلاع‌رسانی منظم"
+        },
+        {
+          "id": "o1",
+          "text_fa": "انجام همه کارها توسط یک نفر"
+        },
+        {
+          "id": "o2",
+          "text_fa": "بدون تعیین مسئول"
+        },
+        {
+          "id": "o3",
+          "text_fa": "بحث بی‌پایان بدون تصمیم"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-OTHER_-03",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "اولویت‌بندی کارها بر چه اساسی انجام می‌شود؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "تأثیر و فوریت"
+        },
+        {
+          "id": "o1",
+          "text_fa": "ترتیب رسیدن درخواست"
+        },
+        {
+          "id": "o2",
+          "text_fa": "نزدیکی به میز"
+        },
+        {
+          "id": "o3",
+          "text_fa": "سختی کار"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-OTHER_-04",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "برای یادگیری سریع یک ابزار تازه، چه می‌کنید؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "تمرین هدایت‌شده همراه با کمک گرفتن"
+        },
+        {
+          "id": "o1",
+          "text_fa": "خواندن همه مستندات پیش از تمرین"
+        },
+        {
+          "id": "o2",
+          "text_fa": "پرهیز از ابزار"
+        },
+        {
+          "id": "o3",
+          "text_fa": "تماشای ویدیو بدون تمرین"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-OTHER_-05",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "ارتباط نوشتاری مؤثر چه ویژگی دارد؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "روشن، کوتاه و با هدف مشخص"
+        },
+        {
+          "id": "o1",
+          "text_fa": "مبهم و طولانی"
+        },
+        {
+          "id": "o2",
+          "text_fa": "بدون موضوع و جمع‌بندی"
+        },
+        {
+          "id": "o3",
+          "text_fa": "فقط با فایل پیوست"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-PRODUC-01",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر پژوهش کاربر چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-PRODUC-02",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر طراحی رابط کاربری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-PRODUC-03",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر ساختن نمونه اولیه چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-PRODUC-04",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر آزمون قابلیت استفاده چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-PRODUC-05",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر تحلیل و تعریف نیاز چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-PRODUC-06",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر طراحی تعامل و جریان کاربر چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-PRODUC-07",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مبانی دسترس‌پذیری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-PRODUC-08",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر همکاری با تیم فنی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-PRODUC-01",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "هدف اصلی پژوهش کاربر چیست؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "فهم نیاز و رفتار واقعی کاربر"
+        },
+        {
+          "id": "o1",
+          "text_fa": "تأیید ایده محبوب تیم"
+        },
+        {
+          "id": "o2",
+          "text_fa": "افزایش تعداد بازدید سایت"
+        },
+        {
+          "id": "o3",
+          "text_fa": "جمع‌آوری نظر دوستان"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-PRODUC-02",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "راهنمای سبک در طراحی چه فایده‌ای دارد؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "یکسان‌سازی تجربه و سرعت طراحی"
+        },
+        {
+          "id": "o1",
+          "text_fa": "پیچیده‌تر کردن پروژه"
+        },
+        {
+          "id": "o2",
+          "text_fa": "حذف نیاز به بازخورد"
+        },
+        {
+          "id": "o3",
+          "text_fa": "جلوگیری از هر تغییر آینده"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-PRODUC-03",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "در طراحی یک فرم، کدام اصل مهم‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "روشن بودن برچسب‌ها و کاهش بار شناختی"
+        },
+        {
+          "id": "o1",
+          "text_fa": "استفاده از رنگ‌های متنوع"
+        },
+        {
+          "id": "o2",
+          "text_fa": "جای دادن همه فیلدها در یک صفحه"
+        },
+        {
+          "id": "o3",
+          "text_fa": "پنهان کردن پیام‌های خطا"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-PRODUC-04",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "آزمون قابلیت استفاده چه چیزی را نشان می‌دهد؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "نقاطی که کاربر واقعی به مشکل می‌خورد"
+        },
+        {
+          "id": "o1",
+          "text_fa": "نظر مدیر درباره طراحی"
+        },
+        {
+          "id": "o2",
+          "text_fa": "سرعت کدنویسی تیم"
+        },
+        {
+          "id": "o3",
+          "text_fa": "تعداد رنگ‌های صفحه"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-PRODUC-05",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "برای تحویل طراحی به تیم فنی، کدام گزینه بهتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "فایل طراحی همراه با حالت‌ها و توضیح تعامل"
+        },
+        {
+          "id": "o1",
+          "text_fa": "تصویر بدون توضیح"
+        },
+        {
+          "id": "o2",
+          "text_fa": "اسکچ کاغذی بدون حالت خطا"
+        },
+        {
+          "id": "o3",
+          "text_fa": "توضیح شفاهی در جلسه"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QA_DEV-01",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر نوشتن سناریو و مورد آزمون چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QA_DEV-02",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر تست خودکار و ابزارهای یکپارچه‌سازی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QA_DEV-03",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر کار با لینوکس و اسکریپت‌نویسی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QA_DEV-04",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر پیکربندی خط لوله استقرار چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QA_DEV-05",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر پایش و رصد سرویس چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QA_DEV-06",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مبانی امنیت و ارزیابی آسیب‌پذیری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QA_DEV-07",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مدیریت خطا و حادثه چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QA_DEV-08",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مستندسازی فرایندها چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-QA_DEV-01",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "یک مورد آزمون خوب چگونه نوشته می‌شود؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "با شرط، گام‌ها و نتیجه مورد انتظار روشن"
+        },
+        {
+          "id": "o1",
+          "text_fa": "فقط با یک عنوان کوتاه"
+        },
+        {
+          "id": "o2",
+          "text_fa": "بدون اشاره به نتیجه مورد انتظار"
+        },
+        {
+          "id": "o3",
+          "text_fa": "برای هر تغییر از نو و بدون ساختار"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-QA_DEV-02",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "خط لوله یکپارچه‌سازی و استقرار چه فایده‌ای دارد؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اجرای خودکار تست و انتشار با بازخورد سریع"
+        },
+        {
+          "id": "o1",
+          "text_fa": "حذف نیاز به تست"
+        },
+        {
+          "id": "o2",
+          "text_fa": "اجرای دستی همه گام‌ها"
+        },
+        {
+          "id": "o3",
+          "text_fa": "جلوگیری از انتشار مکرر"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-QA_DEV-03",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "برای پایش یک سرویس در محیط عملیاتی، کدام رویکرد مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "پایش معیارها همراه با هشدار آستانه"
+        },
+        {
+          "id": "o1",
+          "text_fa": "بررسی دستی هفتگی لاگ‌ها"
+        },
+        {
+          "id": "o2",
+          "text_fa": "اتکا به گزارش کاربران"
+        },
+        {
+          "id": "o3",
+          "text_fa": "غیرفعال کردن لاگ‌ها برای سرعت"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-QA_DEV-04",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "محدود کردن دسترسی بر اساس کمترین دسترسی لازم چه هدفی دارد؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "کاهش سطح حمله و ریسک امنیتی"
+        },
+        {
+          "id": "o1",
+          "text_fa": "کندتر کردن کار تیم"
+        },
+        {
+          "id": "o2",
+          "text_fa": "افزایش تعداد حساب‌ها"
+        },
+        {
+          "id": "o3",
+          "text_fa": "حذف نیاز به رمز عبور"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-QA_DEV-05",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "وقتی خطایی در محیط عملیاتی رخ می‌دهد، اولین قدم چیست؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "جمع‌آوری اطلاعات و ارزیابی دامنه اثر"
+        },
+        {
+          "id": "o1",
+          "text_fa": "اجرای چند تغییر همزمان"
+        },
+        {
+          "id": "o2",
+          "text_fa": "متوقف کردن همه سرویس‌ها"
+        },
+        {
+          "id": "o3",
+          "text_fa": "سرزنش کردن تیم"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-RESEAR-01",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر طراحی پژوهش چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-RESEAR-02",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر جمع‌آوری و تحلیل داده چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-RESEAR-03",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر نوشتن گزارش و مقاله چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-RESEAR-04",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر طراحی دوره آموزشی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-RESEAR-05",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر تسهیل کلاس و کارگاه چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-RESEAR-06",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر ارزیابی یادگیری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-RESEAR-07",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر تولید محتوای آموزشی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-RESEAR-08",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر کار با منابع علمی چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-RESEAR-01",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "یک سؤال پژوهش خوب چه ویژگی دارد؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "روشن، قابل بررسی و محدود"
+        },
+        {
+          "id": "o1",
+          "text_fa": "کلی و مبهم"
+        },
+        {
+          "id": "o2",
+          "text_fa": "بدون امکان جمع‌آوری داده"
+        },
+        {
+          "id": "o3",
+          "text_fa": "وابسته به نظر شخصی"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-RESEAR-02",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "برای آموزش مؤثر، چه چیزی مهم‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "تعیین هدف یادگیری و فعالیت عملی"
+        },
+        {
+          "id": "o1",
+          "text_fa": "ارائه حجم بیشتر محتوا"
+        },
+        {
+          "id": "o2",
+          "text_fa": "سخنرانی طولانی"
+        },
+        {
+          "id": "o3",
+          "text_fa": "آزمون بدون بازخورد"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-RESEAR-03",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "برای ارزیابی یادگیری، کدام روش مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "سنجش عملکرد پیش و پس از آموزش"
+        },
+        {
+          "id": "o1",
+          "text_fa": "پرسیدن نظر کلی شرکت‌کنندگان"
+        },
+        {
+          "id": "o2",
+          "text_fa": "شمارش حاضران"
+        },
+        {
+          "id": "o3",
+          "text_fa": "شمارش تعداد اسلایدها"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-RESEAR-04",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "در گزارش پژوهش چه چیزی لازم است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "روش، یافته‌ها و محدودیت‌ها شفاف باشد"
+        },
+        {
+          "id": "o1",
+          "text_fa": "روش کار بیان نشود"
+        },
+        {
+          "id": "o2",
+          "text_fa": "نتایج مخالف فرضیه حذف شود"
+        },
+        {
+          "id": "o3",
+          "text_fa": "از منابع نامعتبر استفاده شود"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-RESEAR-05",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "برای تسهیل یک کارگاه، کدام رفتار مفید است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "مدیریت زمان و درگیر کردن همه شرکت‌کنندگان"
+        },
+        {
+          "id": "o1",
+          "text_fa": "صحبت مداوم مدرس"
+        },
+        {
+          "id": "o2",
+          "text_fa": "نادیده گرفتن سؤال‌ها"
+        },
+        {
+          "id": "o3",
+          "text_fa": "پایان دادن بدون جمع‌بندی"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-SALES_-01",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر گفت‌وگوی فروش و کشف نیاز مشتری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-SALES_-02",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مذاکره و بستن توافق چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-SALES_-03",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مدیریت ارتباط با مشتری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-SALES_-04",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر پیگیری سرنخ‌های فروش چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-SALES_-05",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر نوشتن پیشنهاد و قرارداد چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-SALES_-06",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر حفظ رضایت مشتری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-SALES_-07",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر کار با ابزار مدیریت مشتری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-SALES_-08",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر تحلیل قیف فروش چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-SALES_-01",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "مؤثرترین راه فهم نیاز مشتری چیست؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "پرسیدن سؤال باز و شنیدن فعال"
+        },
+        {
+          "id": "o1",
+          "text_fa": "ارائه فوری فهرست قیمت‌ها"
+        },
+        {
+          "id": "o2",
+          "text_fa": "تکرار مزیت‌های محصول"
+        },
+        {
+          "id": "o3",
+          "text_fa": "مقایسه مستقیم با رقیب"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-SALES_-02",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "مذاکره حرفه‌ای با چه چیزی شروع می‌شود؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "فهم منافع هر دو طرف"
+        },
+        {
+          "id": "o1",
+          "text_fa": "اعلام قیمت نهایی"
+        },
+        {
+          "id": "o2",
+          "text_fa": "کاهش فوری قیمت"
+        },
+        {
+          "id": "o3",
+          "text_fa": "فشار برای بستن سریع"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-SALES_-03",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "برای حفظ مشتری، کدام اقدام مؤثرتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "پیگیری منظم و حل سریع مشکل"
+        },
+        {
+          "id": "o1",
+          "text_fa": "تماس فقط هنگام فروش"
+        },
+        {
+          "id": "o2",
+          "text_fa": "ارسال تبلیغ انبوه"
+        },
+        {
+          "id": "o3",
+          "text_fa": "انتظار برای تماس مشتری"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-SALES_-04",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "مدیریت سرنخ‌های فروش در ابزار مدیریت مشتری چه کمکی می‌کند؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "پیگیری روشن و گزارش پیشرفت فروش"
+        },
+        {
+          "id": "o1",
+          "text_fa": "افزایش تعداد ایمیل‌ها"
+        },
+        {
+          "id": "o2",
+          "text_fa": "حذف مرحله پیگیری"
+        },
+        {
+          "id": "o3",
+          "text_fa": "ثبت اطلاعات تکراری"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-SALES_-05",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "یک قرارداد خوب چه چیزی را روشن می‌کند؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "تعهدات، محدوده کار و شرایط طرفین"
+        },
+        {
+          "id": "o1",
+          "text_fa": "فقط مبلغ کلی"
+        },
+        {
+          "id": "o2",
+          "text_fa": "بدون زمان‌بندی"
+        },
+        {
+          "id": "o3",
+          "text_fa": "بدون شرایط پایان همکاری"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-SOFTWA-01",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر نوشتن کد خوانا و قابل نگهداری چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-SOFTWA-02",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر کار با Git و جریان شاخه‌ها چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-SOFTWA-03",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر طراحی API و مدل داده چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-SOFTWA-04",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر اشکال‌زدایی و رفع خطا چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-SOFTWA-05",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر نوشتن تست خودکار چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-SOFTWA-06",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر کار با Docker و استقرار سرویس چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-SOFTWA-07",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر مبانی امنیت در کد چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-SOFTWA-08",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "میزان تسلط شما بر کار تیمی روی یک کدبیس مشترک چقدر است؟",
+      "type": "self_rating",
+      "options": [
+        {
+          "id": 0,
+          "text_fa": "هیچ آشنایی ندارم"
+        },
+        {
+          "id": 1,
+          "text_fa": "آشنایی مقدماتی"
+        },
+        {
+          "id": 2,
+          "text_fa": "در سطح متوسط هستم"
+        },
+        {
+          "id": 3,
+          "text_fa": "مسلط هستم"
+        },
+        {
+          "id": 4,
+          "text_fa": "کاملاً حرفه‌ای هستم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-SOFTWA-01",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "برای فهمیدن علت یک خطای تکرارشدنی در برنامه، کدام مسیر منطقی‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "پیدا کردن گام‌های تکرار خطا و محدود کردن دامنه مشکل"
+        },
+        {
+          "id": "o1",
+          "text_fa": "تغییر همزمان چند بخش کد"
+        },
+        {
+          "id": "o2",
+          "text_fa": "راه‌اندازی مجدد سرور و امید به رفع خطا"
+        },
+        {
+          "id": "o3",
+          "text_fa": "نادیده گرفتن خطا چون تکرارشدنی است"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-SOFTWA-02",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "کد قابل نگهداری چه ویژگی دارد؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "نام‌گذاری روشن و توابع با مسئولیت مشخص"
+        },
+        {
+          "id": "o1",
+          "text_fa": "نوشتن همه منطق در یک فایل بزرگ"
+        },
+        {
+          "id": "o2",
+          "text_fa": "حذف کامنت‌ها برای کوتاه شدن"
+        },
+        {
+          "id": "o3",
+          "text_fa": "تکرار کد در چند بخش"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-SOFTWA-03",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "پیش از ادغام یک شاخه به شاخه اصلی، چه کاری لازم است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اجرای تست‌ها و بازبینی کد توسط همکار"
+        },
+        {
+          "id": "o1",
+          "text_fa": "ادغام سریع بدون بازبینی"
+        },
+        {
+          "id": "o2",
+          "text_fa": "حذف تست‌هایی که خطا می‌دهند"
+        },
+        {
+          "id": "o3",
+          "text_fa": "تغییر همزمان بخش‌های نامرتبط"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-SOFTWA-04",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "کار با Git در تیمی چندنفره چگونه منظم‌تر می‌شود؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "کامیت‌های کوچک و پیام‌های روشن"
+        },
+        {
+          "id": "o1",
+          "text_fa": "کامیت روزانه همه تغییرات با یک پیام"
+        },
+        {
+          "id": "o2",
+          "text_fa": "نگه‌داشتن تغییرات طولانی بدون کامیت"
+        },
+        {
+          "id": "o3",
+          "text_fa": "بازنویسی تاریخچه شاخه مشترک"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HM-SOFTWA-05",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "برای امن‌تر کردن یک سرویس، کدام اقدام درست‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اعتبارسنجی ورودی‌ها و محدود کردن دسترسی‌ها"
+        },
+        {
+          "id": "o1",
+          "text_fa": "نوشتن اطلاعات حساس در لاگ"
+        },
+        {
+          "id": "o2",
+          "text_fa": "استفاده از رمز مشترک تیمی"
+        },
+        {
+          "id": "o3",
+          "text_fa": "غیرفعال کردن محدودیت نرخ درخواست"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 1,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-TR-Q01",
+      "instrument": "hardskills",
+      "dimension": "transferable_skills",
+      "role_family": "common",
+      "stage": 6,
+      "text_fa": "اگر مهلت تحویل کار کوتاه شود، کدام اقدام درست‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اولویت‌ها را با ذی‌نفع هماهنگ می‌کنم و روی مهم‌ترین بخش تمرکز می‌کنم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون اطلاع، بخشی از کار را ناقص تحویل می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "کار را متوقف می‌کنم تا مهلت تمدید شود."
+        },
+        {
+          "id": "o3",
+          "text_fa": "ساعت‌های بیشتری کار می‌کنم بدون اینکه کسی بداند."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 0,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-TR-Q02",
+      "instrument": "hardskills",
+      "dimension": "transferable_skills",
+      "role_family": "common",
+      "stage": 6,
+      "text_fa": "مؤثرترین راه یادگیری یک مهارت تازه در کار چیست؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "تمرین روی کار واقعی همراه با گرفتن بازخورد"
+        },
+        {
+          "id": "o1",
+          "text_fa": "خواندن کامل همه منابع پیش از شروع"
+        },
+        {
+          "id": "o2",
+          "text_fa": "تماشای ویدیو بدون تمرین"
+        },
+        {
+          "id": "o3",
+          "text_fa": "واگذاری کار به دیگری"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 0,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-TR-Q03",
+      "instrument": "hardskills",
+      "dimension": "transferable_skills",
+      "role_family": "common",
+      "stage": 6,
+      "text_fa": "در تیم، بازخورد سازنده چگونه مطرح می‌شود؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "با تمرکز بر رفتار و همراه با پیشنهاد بهبود"
+        },
+        {
+          "id": "o1",
+          "text_fa": "با مقایسه با سایر همکاران"
+        },
+        {
+          "id": "o2",
+          "text_fa": "به‌صورت کلی و مبهم"
+        },
+        {
+          "id": "o3",
+          "text_fa": "در جمع و با لحن تند"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 0,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-TR-Q04",
+      "instrument": "hardskills",
+      "dimension": "transferable_skills",
+      "role_family": "common",
+      "stage": 6,
+      "text_fa": "وقتی متوجه اشتباه خودتان می‌شوید، چه می‌کنید؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اعلام می‌کنم، تصحیح می‌کنم و درس آن را ثبت می‌کنم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "پنهان می‌کنم تا کسی متوجه نشود."
+        },
+        {
+          "id": "o2",
+          "text_fa": "تقصیر را به شرایط می‌اندازم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "منتظر می‌مانم کسی دیگر آن را ببیند."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 0,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-TR-Q05",
+      "instrument": "hardskills",
+      "dimension": "transferable_skills",
+      "role_family": "common",
+      "stage": 6,
+      "text_fa": "برای هماهنگی با همکاری که دورکار است، کدام روش بهتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "تعیین زمان‌های مشخص برای هماهنگی و مستندسازی تصمیم‌ها"
+        },
+        {
+          "id": "o1",
+          "text_fa": "تماس تصادفی در طول روز"
+        },
+        {
+          "id": "o2",
+          "text_fa": "انتظار برای پاسخ فوری همیشگی"
+        },
+        {
+          "id": "o3",
+          "text_fa": "اتکا به گفت‌وگوی شفاهی بدون ثبت"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 0,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-TR-Q06",
+      "instrument": "hardskills",
+      "dimension": "transferable_skills",
+      "role_family": "common",
+      "stage": 6,
+      "text_fa": "برای پیگیری چند کار همزمان، چه روشی کمک می‌کند؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "فهرست اولویت‌دار با زمان‌بندی روشن"
+        },
+        {
+          "id": "o1",
+          "text_fa": "انجام کارها بر اساس ترتیب تصادفی"
+        },
+        {
+          "id": "o2",
+          "text_fa": "نگه‌داشتن همه کارها در ذهن"
+        },
+        {
+          "id": "o3",
+          "text_fa": "شروع همه کارها همزمان"
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 3,
+        "o1": 0,
+        "o2": 0,
+        "o3": 0
+      },
+      "required": true,
+      "version": "1.0.0"
+    }
+  ]
+}

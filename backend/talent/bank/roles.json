@@ -1,0 +1,6709 @@
+{
+  "bank_version": "1.0.0",
+  "families": [
+    {
+      "id": "software_engineering",
+      "title_fa": "مهندسی نرم‌افزار",
+      "title_en": "Software Engineering"
+    },
+    {
+      "id": "data_ai",
+      "title_fa": "داده و هوش مصنوعی",
+      "title_en": "Data & AI"
+    },
+    {
+      "id": "product_design",
+      "title_fa": "طراحی محصول",
+      "title_en": "Product Design"
+    },
+    {
+      "id": "qa_devops_security",
+      "title_fa": "کیفیت، دواپس و امنیت",
+      "title_en": "QA, DevOps & Security"
+    },
+    {
+      "id": "it_infra_support",
+      "title_fa": "زیرساخت و پشتیبانی فناوری",
+      "title_en": "IT Infrastructure & Support"
+    },
+    {
+      "id": "business_analysis_pm",
+      "title_fa": "تحلیل کسب‌وکار و مدیریت محصول",
+      "title_en": "Business Analysis & Product Management"
+    },
+    {
+      "id": "marketing_content_growth",
+      "title_fa": "بازاریابی و تولید محتوا",
+      "title_en": "Marketing, Content & Growth"
+    },
+    {
+      "id": "sales_partnerships_customer_success",
+      "title_fa": "فروش و موفقیت مشتری",
+      "title_en": "Sales & Customer Success"
+    },
+    {
+      "id": "finance_legal_compliance",
+      "title_fa": "مالی، حقوقی و انطباق",
+      "title_en": "Finance & Legal"
+    },
+    {
+      "id": "hr_admin_operations",
+      "title_fa": "منابع انسانی و عملیات",
+      "title_en": "People & Operations"
+    },
+    {
+      "id": "research_education_training",
+      "title_fa": "پژوهش و آموزش",
+      "title_en": "Research & Learning"
+    },
+    {
+      "id": "creative_media",
+      "title_fa": "رسانه و محتوای خلاق",
+      "title_en": "Creative Media"
+    },
+    {
+      "id": "other_not_sure",
+      "title_fa": "حوزه‌های دیگر",
+      "title_en": "Other / Not Sure"
+    }
+  ],
+  "roles": [
+    {
+      "id": "software_engineering_01",
+      "family": "software_engineering",
+      "title_fa": "توسعه‌دهنده بک‌اند",
+      "title_en": "Software Engineering 1",
+      "short_desc_fa": "نقش توسعه‌دهنده بک‌اند در حوزه مهندسی نرم‌افزار برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "software_engineering"
+    },
+    {
+      "id": "software_engineering_02",
+      "family": "software_engineering",
+      "title_fa": "توسعه‌دهنده فرانت‌اند",
+      "title_en": "Software Engineering 2",
+      "short_desc_fa": "نقش توسعه‌دهنده فرانت‌اند در حوزه مهندسی نرم‌افزار برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "software_engineering"
+    },
+    {
+      "id": "software_engineering_03",
+      "family": "software_engineering",
+      "title_fa": "توسعه‌دهنده فول‌استک",
+      "title_en": "Software Engineering 3",
+      "short_desc_fa": "نقش توسعه‌دهنده فول‌استک در حوزه مهندسی نرم‌افزار تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "software_engineering"
+    },
+    {
+      "id": "software_engineering_04",
+      "family": "software_engineering",
+      "title_fa": "مهندس نرم‌افزار",
+      "title_en": "Software Engineering 4",
+      "short_desc_fa": "نقش مهندس نرم‌افزار در حوزه مهندسی نرم‌افزار تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "software_engineering"
+    },
+    {
+      "id": "software_engineering_05",
+      "family": "software_engineering",
+      "title_fa": "توسعه‌دهنده اپلیکیشن موبایل",
+      "title_en": "Software Engineering 5",
+      "short_desc_fa": "نقش توسعه‌دهنده اپلیکیشن موبایل در حوزه مهندسی نرم‌افزار تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "software_engineering"
+    },
+    {
+      "id": "software_engineering_06",
+      "family": "software_engineering",
+      "title_fa": "توسعه‌دهنده API و سرویس‌ها",
+      "title_en": "Software Engineering 6",
+      "short_desc_fa": "نقش توسعه‌دهنده API و سرویس‌ها در حوزه مهندسی نرم‌افزار برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "software_engineering"
+    },
+    {
+      "id": "software_engineering_07",
+      "family": "software_engineering",
+      "title_fa": "مهندس پلتفرم",
+      "title_en": "Software Engineering 7",
+      "short_desc_fa": "نقش مهندس پلتفرم در حوزه مهندسی نرم‌افزار تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "software_engineering"
+    },
+    {
+      "id": "software_engineering_08",
+      "family": "software_engineering",
+      "title_fa": "مهندس یکپارچه‌سازی سیستم‌ها",
+      "title_en": "Software Engineering 8",
+      "short_desc_fa": "نقش مهندس یکپارچه‌سازی سیستم‌ها در حوزه مهندسی نرم‌افزار برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "software_engineering"
+    },
+    {
+      "id": "software_engineering_09",
+      "family": "software_engineering",
+      "title_fa": "مهندس معماری نرم‌افزار",
+      "title_en": "Software Engineering 9",
+      "short_desc_fa": "نقش مهندس معماری نرم‌افزار در حوزه مهندسی نرم‌افزار تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "software_engineering"
+    },
+    {
+      "id": "data_ai_01",
+      "family": "data_ai",
+      "title_fa": "تحلیلگر داده",
+      "title_en": "Data & AI 1",
+      "short_desc_fa": "نقش تحلیلگر داده در حوزه داده و هوش مصنوعی برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "data_ai"
+    },
+    {
+      "id": "data_ai_02",
+      "family": "data_ai",
+      "title_fa": "دانشمند داده",
+      "title_en": "Data & AI 2",
+      "short_desc_fa": "نقش دانشمند داده در حوزه داده و هوش مصنوعی برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "data_ai"
+    },
+    {
+      "id": "data_ai_03",
+      "family": "data_ai",
+      "title_fa": "مهندس داده",
+      "title_en": "Data & AI 3",
+      "short_desc_fa": "نقش مهندس داده در حوزه داده و هوش مصنوعی تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "data_ai"
+    },
+    {
+      "id": "data_ai_04",
+      "family": "data_ai",
+      "title_fa": "مهندس یادگیری ماشین",
+      "title_en": "Data & AI 4",
+      "short_desc_fa": "نقش مهندس یادگیری ماشین در حوزه داده و هوش مصنوعی تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "data_ai"
+    },
+    {
+      "id": "data_ai_05",
+      "family": "data_ai",
+      "title_fa": "تحلیلگر هوش تجاری",
+      "title_en": "Data & AI 5",
+      "short_desc_fa": "نقش تحلیلگر هوش تجاری در حوزه داده و هوش مصنوعی تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "data_ai"
+    },
+    {
+      "id": "data_ai_06",
+      "family": "data_ai",
+      "title_fa": "مهندس هوش مصنوعی",
+      "title_en": "Data & AI 6",
+      "short_desc_fa": "نقش مهندس هوش مصنوعی در حوزه داده و هوش مصنوعی برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "data_ai"
+    },
+    {
+      "id": "data_ai_07",
+      "family": "data_ai",
+      "title_fa": "کارشناس بینایی ماشین",
+      "title_en": "Data & AI 7",
+      "short_desc_fa": "نقش کارشناس بینایی ماشین در حوزه داده و هوش مصنوعی تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "data_ai"
+    },
+    {
+      "id": "data_ai_08",
+      "family": "data_ai",
+      "title_fa": "مهندس عملیات مدل",
+      "title_en": "Data & AI 8",
+      "short_desc_fa": "نقش مهندس عملیات مدل در حوزه داده و هوش مصنوعی برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "data_ai"
+    },
+    {
+      "id": "data_ai_09",
+      "family": "data_ai",
+      "title_fa": "تحلیلگر محصول داده",
+      "title_en": "Data & AI 9",
+      "short_desc_fa": "نقش تحلیلگر محصول داده در حوزه داده و هوش مصنوعی تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "data_ai"
+    },
+    {
+      "id": "product_design_01",
+      "family": "product_design",
+      "title_fa": "طراح محصول",
+      "title_en": "Product Design 1",
+      "short_desc_fa": "نقش طراح محصول در حوزه طراحی محصول برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "product_design"
+    },
+    {
+      "id": "product_design_02",
+      "family": "product_design",
+      "title_fa": "طراح تجربه کاربری",
+      "title_en": "Product Design 2",
+      "short_desc_fa": "نقش طراح تجربه کاربری در حوزه طراحی محصول برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "product_design"
+    },
+    {
+      "id": "product_design_03",
+      "family": "product_design",
+      "title_fa": "طراح رابط کاربری",
+      "title_en": "Product Design 3",
+      "short_desc_fa": "نقش طراح رابط کاربری در حوزه طراحی محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "product_design"
+    },
+    {
+      "id": "product_design_04",
+      "family": "product_design",
+      "title_fa": "پژوهشگر کاربر",
+      "title_en": "Product Design 4",
+      "short_desc_fa": "نقش پژوهشگر کاربر در حوزه طراحی محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "product_design"
+    },
+    {
+      "id": "product_design_05",
+      "family": "product_design",
+      "title_fa": "طراح تعامل",
+      "title_en": "Product Design 5",
+      "short_desc_fa": "نقش طراح تعامل در حوزه طراحی محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "product_design"
+    },
+    {
+      "id": "product_design_06",
+      "family": "product_design",
+      "title_fa": "طراح نمونه اولیه",
+      "title_en": "Product Design 6",
+      "short_desc_fa": "نقش طراح نمونه اولیه در حوزه طراحی محصول برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "product_design"
+    },
+    {
+      "id": "product_design_07",
+      "family": "product_design",
+      "title_fa": "طراح تجربه موبایل",
+      "title_en": "Product Design 7",
+      "short_desc_fa": "نقش طراح تجربه موبایل در حوزه طراحی محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "product_design"
+    },
+    {
+      "id": "product_design_08",
+      "family": "product_design",
+      "title_fa": "طراح سیستم طراحی",
+      "title_en": "Product Design 8",
+      "short_desc_fa": "نقش طراح سیستم طراحی در حوزه طراحی محصول برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "product_design"
+    },
+    {
+      "id": "product_design_09",
+      "family": "product_design",
+      "title_fa": "طراح محتوا و تجربه",
+      "title_en": "Product Design 9",
+      "short_desc_fa": "نقش طراح محتوا و تجربه در حوزه طراحی محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "product_design"
+    },
+    {
+      "id": "qa_devops_security_01",
+      "family": "qa_devops_security",
+      "title_fa": "مهندس تست نرم‌افزار",
+      "title_en": "QA, DevOps & Security 1",
+      "short_desc_fa": "نقش مهندس تست نرم‌افزار در حوزه کیفیت، دواپس و امنیت برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "qa_devops_security"
+    },
+    {
+      "id": "qa_devops_security_02",
+      "family": "qa_devops_security",
+      "title_fa": "مهندس تست خودکار",
+      "title_en": "QA, DevOps & Security 2",
+      "short_desc_fa": "نقش مهندس تست خودکار در حوزه کیفیت، دواپس و امنیت برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "qa_devops_security"
+    },
+    {
+      "id": "qa_devops_security_03",
+      "family": "qa_devops_security",
+      "title_fa": "مهندس دواپس",
+      "title_en": "QA, DevOps & Security 3",
+      "short_desc_fa": "نقش مهندس دواپس در حوزه کیفیت، دواپس و امنیت تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "qa_devops_security"
+    },
+    {
+      "id": "qa_devops_security_04",
+      "family": "qa_devops_security",
+      "title_fa": "مهندس امنیت",
+      "title_en": "QA, DevOps & Security 4",
+      "short_desc_fa": "نقش مهندس امنیت در حوزه کیفیت، دواپس و امنیت تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "qa_devops_security"
+    },
+    {
+      "id": "qa_devops_security_05",
+      "family": "qa_devops_security",
+      "title_fa": "تحلیلگر امنیت",
+      "title_en": "QA, DevOps & Security 5",
+      "short_desc_fa": "نقش تحلیلگر امنیت در حوزه کیفیت، دواپس و امنیت تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "qa_devops_security"
+    },
+    {
+      "id": "qa_devops_security_06",
+      "family": "qa_devops_security",
+      "title_fa": "مهندس قابلیت اطمینان سرویس",
+      "title_en": "QA, DevOps & Security 6",
+      "short_desc_fa": "نقش مهندس قابلیت اطمینان سرویس در حوزه کیفیت، دواپس و امنیت برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "qa_devops_security"
+    },
+    {
+      "id": "qa_devops_security_07",
+      "family": "qa_devops_security",
+      "title_fa": "کارشناس شبکه و زیرساخت",
+      "title_en": "QA, DevOps & Security 7",
+      "short_desc_fa": "نقش کارشناس شبکه و زیرساخت در حوزه کیفیت، دواپس و امنیت تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "qa_devops_security"
+    },
+    {
+      "id": "qa_devops_security_08",
+      "family": "qa_devops_security",
+      "title_fa": "مهندس انتشار و استقرار",
+      "title_en": "QA, DevOps & Security 8",
+      "short_desc_fa": "نقش مهندس انتشار و استقرار در حوزه کیفیت، دواپس و امنیت برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "qa_devops_security"
+    },
+    {
+      "id": "qa_devops_security_09",
+      "family": "qa_devops_security",
+      "title_fa": "کارشناس تضمین کیفیت",
+      "title_en": "QA, DevOps & Security 9",
+      "short_desc_fa": "نقش کارشناس تضمین کیفیت در حوزه کیفیت، دواپس و امنیت تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "qa_devops_security"
+    },
+    {
+      "id": "it_infra_support_01",
+      "family": "it_infra_support",
+      "title_fa": "کارشناس پشتیبانی فنی",
+      "title_en": "IT Infrastructure & Support 1",
+      "short_desc_fa": "نقش کارشناس پشتیبانی فنی در حوزه زیرساخت و پشتیبانی فناوری برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "it_infra_support"
+    },
+    {
+      "id": "it_infra_support_02",
+      "family": "it_infra_support",
+      "title_fa": "مدیر شبکه",
+      "title_en": "IT Infrastructure & Support 2",
+      "short_desc_fa": "نقش مدیر شبکه در حوزه زیرساخت و پشتیبانی فناوری برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "it_infra_support"
+    },
+    {
+      "id": "it_infra_support_03",
+      "family": "it_infra_support",
+      "title_fa": "مدیر سیستم",
+      "title_en": "IT Infrastructure & Support 3",
+      "short_desc_fa": "نقش مدیر سیستم در حوزه زیرساخت و پشتیبانی فناوری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "it_infra_support"
+    },
+    {
+      "id": "it_infra_support_04",
+      "family": "it_infra_support",
+      "title_fa": "کارشناس زیرساخت ابری",
+      "title_en": "IT Infrastructure & Support 4",
+      "short_desc_fa": "نقش کارشناس زیرساخت ابری در حوزه زیرساخت و پشتیبانی فناوری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "it_infra_support"
+    },
+    {
+      "id": "it_infra_support_05",
+      "family": "it_infra_support",
+      "title_fa": "کارشناس امنیت شبکه",
+      "title_en": "IT Infrastructure & Support 5",
+      "short_desc_fa": "نقش کارشناس امنیت شبکه در حوزه زیرساخت و پشتیبانی فناوری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "it_infra_support"
+    },
+    {
+      "id": "it_infra_support_06",
+      "family": "it_infra_support",
+      "title_fa": "کارشناس پشتیبانی کاربران",
+      "title_en": "IT Infrastructure & Support 6",
+      "short_desc_fa": "نقش کارشناس پشتیبانی کاربران در حوزه زیرساخت و پشتیبانی فناوری برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "it_infra_support"
+    },
+    {
+      "id": "it_infra_support_07",
+      "family": "it_infra_support",
+      "title_fa": "مدیر پایگاه داده",
+      "title_en": "IT Infrastructure & Support 7",
+      "short_desc_fa": "نقش مدیر پایگاه داده در حوزه زیرساخت و پشتیبانی فناوری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "it_infra_support"
+    },
+    {
+      "id": "it_infra_support_08",
+      "family": "it_infra_support",
+      "title_fa": "کارشناس مرکز داده",
+      "title_en": "IT Infrastructure & Support 8",
+      "short_desc_fa": "نقش کارشناس مرکز داده در حوزه زیرساخت و پشتیبانی فناوری برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "it_infra_support"
+    },
+    {
+      "id": "it_infra_support_09",
+      "family": "it_infra_support",
+      "title_fa": "کارشناس اتوماسیون زیرساخت",
+      "title_en": "IT Infrastructure & Support 9",
+      "short_desc_fa": "نقش کارشناس اتوماسیون زیرساخت در حوزه زیرساخت و پشتیبانی فناوری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "it_infra_support"
+    },
+    {
+      "id": "business_analysis_pm_01",
+      "family": "business_analysis_pm",
+      "title_fa": "تحلیلگر کسب‌وکار",
+      "title_en": "Business Analysis & Product Management 1",
+      "short_desc_fa": "نقش تحلیلگر کسب‌وکار در حوزه تحلیل کسب‌وکار و مدیریت محصول برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "business_analysis_pm"
+    },
+    {
+      "id": "business_analysis_pm_02",
+      "family": "business_analysis_pm",
+      "title_fa": "مدیر محصول",
+      "title_en": "Business Analysis & Product Management 2",
+      "short_desc_fa": "نقش مدیر محصول در حوزه تحلیل کسب‌وکار و مدیریت محصول برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "business_analysis_pm"
+    },
+    {
+      "id": "business_analysis_pm_03",
+      "family": "business_analysis_pm",
+      "title_fa": "مالک محصول",
+      "title_en": "Business Analysis & Product Management 3",
+      "short_desc_fa": "نقش مالک محصول در حوزه تحلیل کسب‌وکار و مدیریت محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "business_analysis_pm"
+    },
+    {
+      "id": "business_analysis_pm_04",
+      "family": "business_analysis_pm",
+      "title_fa": "تحلیلگر سیستم",
+      "title_en": "Business Analysis & Product Management 4",
+      "short_desc_fa": "نقش تحلیلگر سیستم در حوزه تحلیل کسب‌وکار و مدیریت محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "business_analysis_pm"
+    },
+    {
+      "id": "business_analysis_pm_05",
+      "family": "business_analysis_pm",
+      "title_fa": "مدیر پروژه",
+      "title_en": "Business Analysis & Product Management 5",
+      "short_desc_fa": "نقش مدیر پروژه در حوزه تحلیل کسب‌وکار و مدیریت محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "business_analysis_pm"
+    },
+    {
+      "id": "business_analysis_pm_06",
+      "family": "business_analysis_pm",
+      "title_fa": "اسکرام مستر",
+      "title_en": "Business Analysis & Product Management 6",
+      "short_desc_fa": "نقش اسکرام مستر در حوزه تحلیل کسب‌وکار و مدیریت محصول برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "business_analysis_pm"
+    },
+    {
+      "id": "business_analysis_pm_07",
+      "family": "business_analysis_pm",
+      "title_fa": "تحلیلگر فرایند",
+      "title_en": "Business Analysis & Product Management 7",
+      "short_desc_fa": "نقش تحلیلگر فرایند در حوزه تحلیل کسب‌وکار و مدیریت محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "business_analysis_pm"
+    },
+    {
+      "id": "business_analysis_pm_08",
+      "family": "business_analysis_pm",
+      "title_fa": "مدیر محصول فنی",
+      "title_en": "Business Analysis & Product Management 8",
+      "short_desc_fa": "نقش مدیر محصول فنی در حوزه تحلیل کسب‌وکار و مدیریت محصول برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "business_analysis_pm"
+    },
+    {
+      "id": "business_analysis_pm_09",
+      "family": "business_analysis_pm",
+      "title_fa": "کارشناس برنامه‌ریزی و پیگیری",
+      "title_en": "Business Analysis & Product Management 9",
+      "short_desc_fa": "نقش کارشناس برنامه‌ریزی و پیگیری در حوزه تحلیل کسب‌وکار و مدیریت محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "business_analysis_pm"
+    },
+    {
+      "id": "marketing_content_growth_01",
+      "family": "marketing_content_growth",
+      "title_fa": "کارشناس بازاریابی دیجیتال",
+      "title_en": "Marketing, Content & Growth 1",
+      "short_desc_fa": "نقش کارشناس بازاریابی دیجیتال در حوزه بازاریابی و تولید محتوا برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "marketing_content_growth"
+    },
+    {
+      "id": "marketing_content_growth_02",
+      "family": "marketing_content_growth",
+      "title_fa": "مدیر رشد",
+      "title_en": "Marketing, Content & Growth 2",
+      "short_desc_fa": "نقش مدیر رشد در حوزه بازاریابی و تولید محتوا برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "marketing_content_growth"
+    },
+    {
+      "id": "marketing_content_growth_03",
+      "family": "marketing_content_growth",
+      "title_fa": "کارشناس سئو",
+      "title_en": "Marketing, Content & Growth 3",
+      "short_desc_fa": "نقش کارشناس سئو در حوزه بازاریابی و تولید محتوا تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "marketing_content_growth"
+    },
+    {
+      "id": "marketing_content_growth_04",
+      "family": "marketing_content_growth",
+      "title_fa": "تولیدکننده محتوا",
+      "title_en": "Marketing, Content & Growth 4",
+      "short_desc_fa": "نقش تولیدکننده محتوا در حوزه بازاریابی و تولید محتوا تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "marketing_content_growth"
+    },
+    {
+      "id": "marketing_content_growth_05",
+      "family": "marketing_content_growth",
+      "title_fa": "مدیر شبکه‌های اجتماعی",
+      "title_en": "Marketing, Content & Growth 5",
+      "short_desc_fa": "نقش مدیر شبکه‌های اجتماعی در حوزه بازاریابی و تولید محتوا تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "marketing_content_growth"
+    },
+    {
+      "id": "marketing_content_growth_06",
+      "family": "marketing_content_growth",
+      "title_fa": "کارشناس تبلیغات آنلاین",
+      "title_en": "Marketing, Content & Growth 6",
+      "short_desc_fa": "نقش کارشناس تبلیغات آنلاین در حوزه بازاریابی و تولید محتوا برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "marketing_content_growth"
+    },
+    {
+      "id": "marketing_content_growth_07",
+      "family": "marketing_content_growth",
+      "title_fa": "تحلیلگر بازاریابی",
+      "title_en": "Marketing, Content & Growth 7",
+      "short_desc_fa": "نقش تحلیلگر بازاریابی در حوزه بازاریابی و تولید محتوا تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "marketing_content_growth"
+    },
+    {
+      "id": "marketing_content_growth_08",
+      "family": "marketing_content_growth",
+      "title_fa": "کارشناس ایمیل مارکتینگ",
+      "title_en": "Marketing, Content & Growth 8",
+      "short_desc_fa": "نقش کارشناس ایمیل مارکتینگ در حوزه بازاریابی و تولید محتوا برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "marketing_content_growth"
+    },
+    {
+      "id": "marketing_content_growth_09",
+      "family": "marketing_content_growth",
+      "title_fa": "مدیر برند",
+      "title_en": "Marketing, Content & Growth 9",
+      "short_desc_fa": "نقش مدیر برند در حوزه بازاریابی و تولید محتوا تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "marketing_content_growth"
+    },
+    {
+      "id": "sales_partnerships_customer_success_01",
+      "family": "sales_partnerships_customer_success",
+      "title_fa": "کارشناس فروش",
+      "title_en": "Sales & Customer Success 1",
+      "short_desc_fa": "نقش کارشناس فروش در حوزه فروش و موفقیت مشتری برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "sales_partnerships_customer_success"
+    },
+    {
+      "id": "sales_partnerships_customer_success_02",
+      "family": "sales_partnerships_customer_success",
+      "title_fa": "مدیر فروش",
+      "title_en": "Sales & Customer Success 2",
+      "short_desc_fa": "نقش مدیر فروش در حوزه فروش و موفقیت مشتری برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "sales_partnerships_customer_success"
+    },
+    {
+      "id": "sales_partnerships_customer_success_03",
+      "family": "sales_partnerships_customer_success",
+      "title_fa": "کارشناس موفقیت مشتری",
+      "title_en": "Sales & Customer Success 3",
+      "short_desc_fa": "نقش کارشناس موفقیت مشتری در حوزه فروش و موفقیت مشتری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "sales_partnerships_customer_success"
+    },
+    {
+      "id": "sales_partnerships_customer_success_04",
+      "family": "sales_partnerships_customer_success",
+      "title_fa": "کارشناس توسعه کسب‌وکار",
+      "title_en": "Sales & Customer Success 4",
+      "short_desc_fa": "نقش کارشناس توسعه کسب‌وکار در حوزه فروش و موفقیت مشتری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "sales_partnerships_customer_success"
+    },
+    {
+      "id": "sales_partnerships_customer_success_05",
+      "family": "sales_partnerships_customer_success",
+      "title_fa": "کارشناس ارتباط با مشتری",
+      "title_en": "Sales & Customer Success 5",
+      "short_desc_fa": "نقش کارشناس ارتباط با مشتری در حوزه فروش و موفقیت مشتری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "sales_partnerships_customer_success"
+    },
+    {
+      "id": "sales_partnerships_customer_success_06",
+      "family": "sales_partnerships_customer_success",
+      "title_fa": "کارشناس قرارداد و مذاکره",
+      "title_en": "Sales & Customer Success 6",
+      "short_desc_fa": "نقش کارشناس قرارداد و مذاکره در حوزه فروش و موفقیت مشتری برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "sales_partnerships_customer_success"
+    },
+    {
+      "id": "sales_partnerships_customer_success_07",
+      "family": "sales_partnerships_customer_success",
+      "title_fa": "مدیر روابط و همکاری‌ها",
+      "title_en": "Sales & Customer Success 7",
+      "short_desc_fa": "نقش مدیر روابط و همکاری‌ها در حوزه فروش و موفقیت مشتری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "sales_partnerships_customer_success"
+    },
+    {
+      "id": "sales_partnerships_customer_success_08",
+      "family": "sales_partnerships_customer_success",
+      "title_fa": "کارشناس پشتیبانی فروش",
+      "title_en": "Sales & Customer Success 8",
+      "short_desc_fa": "نقش کارشناس پشتیبانی فروش در حوزه فروش و موفقیت مشتری برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "sales_partnerships_customer_success"
+    },
+    {
+      "id": "sales_partnerships_customer_success_09",
+      "family": "sales_partnerships_customer_success",
+      "title_fa": "کارشناس فروش داخلی",
+      "title_en": "Sales & Customer Success 9",
+      "short_desc_fa": "نقش کارشناس فروش داخلی در حوزه فروش و موفقیت مشتری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "sales_partnerships_customer_success"
+    },
+    {
+      "id": "finance_legal_compliance_01",
+      "family": "finance_legal_compliance",
+      "title_fa": "کارشناس مالی",
+      "title_en": "Finance & Legal 1",
+      "short_desc_fa": "نقش کارشناس مالی در حوزه مالی، حقوقی و انطباق برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "finance_legal_compliance"
+    },
+    {
+      "id": "finance_legal_compliance_02",
+      "family": "finance_legal_compliance",
+      "title_fa": "حسابدار",
+      "title_en": "Finance & Legal 2",
+      "short_desc_fa": "نقش حسابدار در حوزه مالی، حقوقی و انطباق برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "finance_legal_compliance"
+    },
+    {
+      "id": "finance_legal_compliance_03",
+      "family": "finance_legal_compliance",
+      "title_fa": "تحلیلگر مالی",
+      "title_en": "Finance & Legal 3",
+      "short_desc_fa": "نقش تحلیلگر مالی در حوزه مالی، حقوقی و انطباق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "finance_legal_compliance"
+    },
+    {
+      "id": "finance_legal_compliance_04",
+      "family": "finance_legal_compliance",
+      "title_fa": "کارشناس حقوقی",
+      "title_en": "Finance & Legal 4",
+      "short_desc_fa": "نقش کارشناس حقوقی در حوزه مالی، حقوقی و انطباق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "finance_legal_compliance"
+    },
+    {
+      "id": "finance_legal_compliance_05",
+      "family": "finance_legal_compliance",
+      "title_fa": "کارشناس انطباق",
+      "title_en": "Finance & Legal 5",
+      "short_desc_fa": "نقش کارشناس انطباق در حوزه مالی، حقوقی و انطباق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "finance_legal_compliance"
+    },
+    {
+      "id": "finance_legal_compliance_06",
+      "family": "finance_legal_compliance",
+      "title_fa": "کارشناس قراردادها",
+      "title_en": "Finance & Legal 6",
+      "short_desc_fa": "نقش کارشناس قراردادها در حوزه مالی، حقوقی و انطباق برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "finance_legal_compliance"
+    },
+    {
+      "id": "finance_legal_compliance_07",
+      "family": "finance_legal_compliance",
+      "title_fa": "مدیر مالی",
+      "title_en": "Finance & Legal 7",
+      "short_desc_fa": "نقش مدیر مالی در حوزه مالی، حقوقی و انطباق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "finance_legal_compliance"
+    },
+    {
+      "id": "finance_legal_compliance_08",
+      "family": "finance_legal_compliance",
+      "title_fa": "کارشناس کنترل داخلی",
+      "title_en": "Finance & Legal 8",
+      "short_desc_fa": "نقش کارشناس کنترل داخلی در حوزه مالی، حقوقی و انطباق برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "finance_legal_compliance"
+    },
+    {
+      "id": "finance_legal_compliance_09",
+      "family": "finance_legal_compliance",
+      "title_fa": "کارشناس بودجه و برنامه‌ریزی",
+      "title_en": "Finance & Legal 9",
+      "short_desc_fa": "نقش کارشناس بودجه و برنامه‌ریزی در حوزه مالی، حقوقی و انطباق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "finance_legal_compliance"
+    },
+    {
+      "id": "hr_admin_operations_01",
+      "family": "hr_admin_operations",
+      "title_fa": "کارشناس منابع انسانی",
+      "title_en": "People & Operations 1",
+      "short_desc_fa": "نقش کارشناس منابع انسانی در حوزه منابع انسانی و عملیات برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "hr_admin_operations"
+    },
+    {
+      "id": "hr_admin_operations_02",
+      "family": "hr_admin_operations",
+      "title_fa": "کارشناس جذب و استخدام",
+      "title_en": "People & Operations 2",
+      "short_desc_fa": "نقش کارشناس جذب و استخدام در حوزه منابع انسانی و عملیات برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "hr_admin_operations"
+    },
+    {
+      "id": "hr_admin_operations_03",
+      "family": "hr_admin_operations",
+      "title_fa": "کارشناس آموزش",
+      "title_en": "People & Operations 3",
+      "short_desc_fa": "نقش کارشناس آموزش در حوزه منابع انسانی و عملیات تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "hr_admin_operations"
+    },
+    {
+      "id": "hr_admin_operations_04",
+      "family": "hr_admin_operations",
+      "title_fa": "کارشناس روابط کارکنان",
+      "title_en": "People & Operations 4",
+      "short_desc_fa": "نقش کارشناس روابط کارکنان در حوزه منابع انسانی و عملیات تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "hr_admin_operations"
+    },
+    {
+      "id": "hr_admin_operations_05",
+      "family": "hr_admin_operations",
+      "title_fa": "مدیر عملیات",
+      "title_en": "People & Operations 5",
+      "short_desc_fa": "نقش مدیر عملیات در حوزه منابع انسانی و عملیات تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "hr_admin_operations"
+    },
+    {
+      "id": "hr_admin_operations_06",
+      "family": "hr_admin_operations",
+      "title_fa": "کارشناس امور اداری",
+      "title_en": "People & Operations 6",
+      "short_desc_fa": "نقش کارشناس امور اداری در حوزه منابع انسانی و عملیات برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "hr_admin_operations"
+    },
+    {
+      "id": "hr_admin_operations_07",
+      "family": "hr_admin_operations",
+      "title_fa": "کارشناس برنامه‌ریزی منابع",
+      "title_en": "People & Operations 7",
+      "short_desc_fa": "نقش کارشناس برنامه‌ریزی منابع در حوزه منابع انسانی و عملیات تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "hr_admin_operations"
+    },
+    {
+      "id": "hr_admin_operations_08",
+      "family": "hr_admin_operations",
+      "title_fa": "مدیر اداری",
+      "title_en": "People & Operations 8",
+      "short_desc_fa": "نقش مدیر اداری در حوزه منابع انسانی و عملیات برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "hr_admin_operations"
+    },
+    {
+      "id": "hr_admin_operations_09",
+      "family": "hr_admin_operations",
+      "title_fa": "کارشناس توسعه سازمانی",
+      "title_en": "People & Operations 9",
+      "short_desc_fa": "نقش کارشناس توسعه سازمانی در حوزه منابع انسانی و عملیات تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "E",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 65,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "hr_admin_operations"
+    },
+    {
+      "id": "research_education_training_01",
+      "family": "research_education_training",
+      "title_fa": "پژوهشگر",
+      "title_en": "Research & Learning 1",
+      "short_desc_fa": "نقش پژوهشگر در حوزه پژوهش و آموزش برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "research_education_training"
+    },
+    {
+      "id": "research_education_training_02",
+      "family": "research_education_training",
+      "title_fa": "تحلیلگر پژوهش",
+      "title_en": "Research & Learning 2",
+      "short_desc_fa": "نقش تحلیلگر پژوهش در حوزه پژوهش و آموزش برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "research_education_training"
+    },
+    {
+      "id": "research_education_training_03",
+      "family": "research_education_training",
+      "title_fa": "مدرس",
+      "title_en": "Research & Learning 3",
+      "short_desc_fa": "نقش مدرس در حوزه پژوهش و آموزش تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "research_education_training"
+    },
+    {
+      "id": "research_education_training_04",
+      "family": "research_education_training",
+      "title_fa": "طراح آموزشی",
+      "title_en": "Research & Learning 4",
+      "short_desc_fa": "نقش طراح آموزشی در حوزه پژوهش و آموزش تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "research_education_training"
+    },
+    {
+      "id": "research_education_training_05",
+      "family": "research_education_training",
+      "title_fa": "کارشناس آموزش سازمانی",
+      "title_en": "Research & Learning 5",
+      "short_desc_fa": "نقش کارشناس آموزش سازمانی در حوزه پژوهش و آموزش تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "research_education_training"
+    },
+    {
+      "id": "research_education_training_06",
+      "family": "research_education_training",
+      "title_fa": "تسهیل‌گر کارگاه",
+      "title_en": "Research & Learning 6",
+      "short_desc_fa": "نقش تسهیل‌گر کارگاه در حوزه پژوهش و آموزش برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "research_education_training"
+    },
+    {
+      "id": "research_education_training_07",
+      "family": "research_education_training",
+      "title_fa": "تولیدکننده محتوای آموزشی",
+      "title_en": "Research & Learning 7",
+      "short_desc_fa": "نقش تولیدکننده محتوای آموزشی در حوزه پژوهش و آموزش تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "research_education_training"
+    },
+    {
+      "id": "research_education_training_08",
+      "family": "research_education_training",
+      "title_fa": "کارشناس ارزیابی یادگیری",
+      "title_en": "Research & Learning 8",
+      "short_desc_fa": "نقش کارشناس ارزیابی یادگیری در حوزه پژوهش و آموزش برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "research_education_training"
+    },
+    {
+      "id": "research_education_training_09",
+      "family": "research_education_training",
+      "title_fa": "پژوهشگر کاربر",
+      "title_en": "Research & Learning 9",
+      "short_desc_fa": "نقش پژوهشگر کاربر در حوزه پژوهش و آموزش تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "C",
+        "S"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "research_education_training"
+    },
+    {
+      "id": "creative_media_01",
+      "family": "creative_media",
+      "title_fa": "طراح گرافیک",
+      "title_en": "Creative Media 1",
+      "short_desc_fa": "نقش طراح گرافیک در حوزه رسانه و محتوای خلاق برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "creative_media"
+    },
+    {
+      "id": "creative_media_02",
+      "family": "creative_media",
+      "title_fa": "تدوین‌گر ویدیو",
+      "title_en": "Creative Media 2",
+      "short_desc_fa": "نقش تدوین‌گر ویدیو در حوزه رسانه و محتوای خلاق برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "creative_media"
+    },
+    {
+      "id": "creative_media_03",
+      "family": "creative_media",
+      "title_fa": "تصویرساز",
+      "title_en": "Creative Media 3",
+      "short_desc_fa": "نقش تصویرساز در حوزه رسانه و محتوای خلاق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "creative_media"
+    },
+    {
+      "id": "creative_media_04",
+      "family": "creative_media",
+      "title_fa": "نویسنده محتوا",
+      "title_en": "Creative Media 4",
+      "short_desc_fa": "نقش نویسنده محتوا در حوزه رسانه و محتوای خلاق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "creative_media"
+    },
+    {
+      "id": "creative_media_05",
+      "family": "creative_media",
+      "title_fa": "عکاس",
+      "title_en": "Creative Media 5",
+      "short_desc_fa": "نقش عکاس در حوزه رسانه و محتوای خلاق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "creative_media"
+    },
+    {
+      "id": "creative_media_06",
+      "family": "creative_media",
+      "title_fa": "مدیر خلاق",
+      "title_en": "Creative Media 6",
+      "short_desc_fa": "نقش مدیر خلاق در حوزه رسانه و محتوای خلاق برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "creative_media"
+    },
+    {
+      "id": "creative_media_07",
+      "family": "creative_media",
+      "title_fa": "کارشناس موشن گرافیک",
+      "title_en": "Creative Media 7",
+      "short_desc_fa": "نقش کارشناس موشن گرافیک در حوزه رسانه و محتوای خلاق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "creative_media"
+    },
+    {
+      "id": "creative_media_08",
+      "family": "creative_media",
+      "title_fa": "طراح هویت بصری",
+      "title_en": "Creative Media 8",
+      "short_desc_fa": "نقش طراح هویت بصری در حوزه رسانه و محتوای خلاق برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "creative_media"
+    },
+    {
+      "id": "creative_media_09",
+      "family": "creative_media",
+      "title_fa": "تولیدکننده محتوای تصویری",
+      "title_en": "Creative Media 9",
+      "short_desc_fa": "نقش تولیدکننده محتوای تصویری در حوزه رسانه و محتوای خلاق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "creative_media"
+    },
+    {
+      "id": "other_not_sure_01",
+      "family": "other_not_sure",
+      "title_fa": "کارشناس عمومی فناوری",
+      "title_en": "Other / Not Sure 1",
+      "short_desc_fa": "نقش کارشناس عمومی فناوری در حوزه حوزه‌های دیگر برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "other_not_sure"
+    },
+    {
+      "id": "other_not_sure_02",
+      "family": "other_not_sure",
+      "title_fa": "دستیار پروژه",
+      "title_en": "Other / Not Sure 2",
+      "short_desc_fa": "نقش دستیار پروژه در حوزه حوزه‌های دیگر برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "other_not_sure"
+    },
+    {
+      "id": "other_not_sure_03",
+      "family": "other_not_sure",
+      "title_fa": "کارآموز فناوری",
+      "title_en": "Other / Not Sure 3",
+      "short_desc_fa": "نقش کارآموز فناوری در حوزه حوزه‌های دیگر تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "other_not_sure"
+    },
+    {
+      "id": "other_not_sure_04",
+      "family": "other_not_sure",
+      "title_fa": "کارشناس پشتیبانی عمومی",
+      "title_en": "Other / Not Sure 4",
+      "short_desc_fa": "نقش کارشناس پشتیبانی عمومی در حوزه حوزه‌های دیگر تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "other_not_sure"
+    },
+    {
+      "id": "other_not_sure_05",
+      "family": "other_not_sure",
+      "title_fa": "هماهنگ‌کننده پروژه",
+      "title_en": "Other / Not Sure 5",
+      "short_desc_fa": "نقش هماهنگ‌کننده پروژه در حوزه حوزه‌های دیگر تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "other_not_sure"
+    },
+    {
+      "id": "other_not_sure_06",
+      "family": "other_not_sure",
+      "title_fa": "کارشناس چندمهارتی",
+      "title_en": "Other / Not Sure 6",
+      "short_desc_fa": "نقش کارشناس چندمهارتی در حوزه حوزه‌های دیگر برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "other_not_sure"
+    },
+    {
+      "id": "other_not_sure_07",
+      "family": "other_not_sure",
+      "title_fa": "دستیار عملیات",
+      "title_en": "Other / Not Sure 7",
+      "short_desc_fa": "نقش دستیار عملیات در حوزه حوزه‌های دیگر تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "other_not_sure"
+    },
+    {
+      "id": "other_not_sure_08",
+      "family": "other_not_sure",
+      "title_fa": "نقش تازه‌کار فناوری",
+      "title_en": "Other / Not Sure 8",
+      "short_desc_fa": "نقش نقش تازه‌کار فناوری در حوزه حوزه‌های دیگر برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "other_not_sure"
+    },
+    {
+      "id": "other_not_sure_09",
+      "family": "other_not_sure",
+      "title_fa": "نقش چندحوزه‌ای",
+      "title_en": "Other / Not Sure 9",
+      "short_desc_fa": "نقش نقش چندحوزه‌ای در حوزه حوزه‌های دیگر تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
+      "entry_level_friendly": false,
+      "riasec_top": [
+        "I",
+        "R",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "other_not_sure"
+    },
+    {
+      "id": "software_engineering_extra",
+      "family": "software_engineering",
+      "title_fa": "توسعه‌دهنده ابزارهای داخلی",
+      "title_en": "Software Engineering Specialist",
+      "short_desc_fa": "نقش توسعه‌دهنده ابزارهای داخلی در حوزه مهندسی نرم‌افزار برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "software_engineering"
+    },
+    {
+      "id": "data_ai_extra",
+      "family": "data_ai",
+      "title_fa": "کارشناس گزارش‌سازی داده",
+      "title_en": "Data & AI Specialist",
+      "short_desc_fa": "نقش کارشناس گزارش‌سازی داده در حوزه داده و هوش مصنوعی برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "data_ai"
+    },
+    {
+      "id": "other_not_sure_extra",
+      "family": "other_not_sure",
+      "title_fa": "علاقه‌مند به چند حوزه",
+      "title_en": "Other / Not Sure Specialist",
+      "short_desc_fa": "نقش علاقه‌مند به چند حوزه در حوزه حوزه‌های دیگر برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
+      "entry_level_friendly": true,
+      "riasec_top": [
+        "I",
+        "S",
+        "C"
+      ],
+      "dimension_profile": {
+        "integrity": {
+          "target": 70,
+          "weight": 0.8
+        },
+        "critical_thinking": {
+          "target": 60,
+          "weight": 0.8
+        },
+        "accountability_ownership": {
+          "target": 70,
+          "weight": 0.7
+        },
+        "communication": {
+          "target": 55,
+          "weight": 0.5
+        }
+      },
+      "family_hard_skill_ref": "other_not_sure"
+    }
+  ],
+  "items": [
+    {
+      "id": "HS-ROLE-BUSINESS_ANALYSIS_PM",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "دوست دارم در حوزه تحلیل کسب‌وکار و مدیریت محصول کار کنم و مهارت‌های تخصصی آن را یاد بگیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-ROLE-CREATIVE_MEDIA",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "دوست دارم در حوزه رسانه و محتوای خلاق کار کنم و مهارت‌های تخصصی آن را یاد بگیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-ROLE-DATA_AI",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "دوست دارم در حوزه داده و هوش مصنوعی کار کنم و مهارت‌های تخصصی آن را یاد بگیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-ROLE-FINANCE_LEGAL_COMPLIANCE",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "دوست دارم در حوزه مالی، حقوقی و انطباق کار کنم و مهارت‌های تخصصی آن را یاد بگیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-ROLE-HR_ADMIN_OPERATIONS",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "دوست دارم در حوزه منابع انسانی و عملیات کار کنم و مهارت‌های تخصصی آن را یاد بگیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-ROLE-IT_INFRA_SUPPORT",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "دوست دارم در حوزه زیرساخت و پشتیبانی فناوری کار کنم و مهارت‌های تخصصی آن را یاد بگیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-ROLE-MARKETING_CONTENT_GROWTH",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "دوست دارم در حوزه بازاریابی و تولید محتوا کار کنم و مهارت‌های تخصصی آن را یاد بگیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-ROLE-OTHER_NOT_SURE",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "دوست دارم در حوزه حوزه‌های دیگر کار کنم و مهارت‌های تخصصی آن را یاد بگیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-ROLE-PRODUCT_DESIGN",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "دوست دارم در حوزه طراحی محصول کار کنم و مهارت‌های تخصصی آن را یاد بگیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-ROLE-QA_DEVOPS_SECURITY",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "دوست دارم در حوزه کیفیت، دواپس و امنیت کار کنم و مهارت‌های تخصصی آن را یاد بگیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-ROLE-RESEARCH_EDUCATION_TRAINING",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "دوست دارم در حوزه پژوهش و آموزش کار کنم و مهارت‌های تخصصی آن را یاد بگیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-ROLE-SALES_PARTNERSHIPS_CUSTOMER_SUCCESS",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "دوست دارم در حوزه فروش و موفقیت مشتری کار کنم و مهارت‌های تخصصی آن را یاد بگیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-ROLE-SOFTWARE_ENGINEERING",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "دوست دارم در حوزه مهندسی نرم‌افزار کار کنم و مهارت‌های تخصصی آن را یاد بگیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-SOFTWARE_ENGINEERING-01",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "برای شروع کار روی یک مسئله مهندسی نرم‌افزار، کدام گام منطقی‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-SOFTWARE_ENGINEERING-02",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "برای تحویل باکیفیت در مهندسی نرم‌افزار، کدام کار مهم‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بازبینی تحویل می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-SOFTWARE_ENGINEERING-03",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "وقتی در پروژه مهندسی نرم‌افزار ابهام پیش می‌آید، چه می‌کنید؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+        },
+        {
+          "id": "o2",
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "ابهام را نادیده می‌گیرم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-SOFTWARE_ENGINEERING-04",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "برای همکاری بهتر در مهندسی نرم‌افزار، کدام رفتار مؤثرتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "بی‌هدف جلسه می‌گذارم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-SOFTWARE_ENGINEERING-05",
+      "instrument": "hardskills",
+      "dimension": "software_engineering",
+      "role_family": "software_engineering",
+      "stage": 6,
+      "text_fa": "برای رشد در مهندسی نرم‌افزار، کدام رویکرد مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+        },
+        {
+          "id": "o1",
+          "text_fa": "روی روش‌های قدیمی می‌مانم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-DATA_AI-01",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "برای شروع کار روی یک مسئله داده و هوش مصنوعی، کدام گام منطقی‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-DATA_AI-02",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "برای تحویل باکیفیت در داده و هوش مصنوعی، کدام کار مهم‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بازبینی تحویل می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-DATA_AI-03",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "وقتی در پروژه داده و هوش مصنوعی ابهام پیش می‌آید، چه می‌کنید؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+        },
+        {
+          "id": "o2",
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "ابهام را نادیده می‌گیرم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-DATA_AI-04",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "برای همکاری بهتر در داده و هوش مصنوعی، کدام رفتار مؤثرتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "بی‌هدف جلسه می‌گذارم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-DATA_AI-05",
+      "instrument": "hardskills",
+      "dimension": "data_ai",
+      "role_family": "data_ai",
+      "stage": 6,
+      "text_fa": "برای رشد در داده و هوش مصنوعی، کدام رویکرد مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+        },
+        {
+          "id": "o1",
+          "text_fa": "روی روش‌های قدیمی می‌مانم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-PRODUCT_DESIGN-01",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "برای شروع کار روی یک مسئله طراحی محصول، کدام گام منطقی‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-PRODUCT_DESIGN-02",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "برای تحویل باکیفیت در طراحی محصول، کدام کار مهم‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بازبینی تحویل می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-PRODUCT_DESIGN-03",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "وقتی در پروژه طراحی محصول ابهام پیش می‌آید، چه می‌کنید؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+        },
+        {
+          "id": "o2",
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "ابهام را نادیده می‌گیرم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-PRODUCT_DESIGN-04",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "برای همکاری بهتر در طراحی محصول، کدام رفتار مؤثرتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "بی‌هدف جلسه می‌گذارم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-PRODUCT_DESIGN-05",
+      "instrument": "hardskills",
+      "dimension": "product_design",
+      "role_family": "product_design",
+      "stage": 6,
+      "text_fa": "برای رشد در طراحی محصول، کدام رویکرد مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+        },
+        {
+          "id": "o1",
+          "text_fa": "روی روش‌های قدیمی می‌مانم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-QA_DEVOPS_SECURITY-01",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "برای شروع کار روی یک مسئله کیفیت، دواپس و امنیت، کدام گام منطقی‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-QA_DEVOPS_SECURITY-02",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "برای تحویل باکیفیت در کیفیت، دواپس و امنیت، کدام کار مهم‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بازبینی تحویل می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-QA_DEVOPS_SECURITY-03",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "وقتی در پروژه کیفیت، دواپس و امنیت ابهام پیش می‌آید، چه می‌کنید؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+        },
+        {
+          "id": "o2",
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "ابهام را نادیده می‌گیرم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-QA_DEVOPS_SECURITY-04",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "برای همکاری بهتر در کیفیت، دواپس و امنیت، کدام رفتار مؤثرتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "بی‌هدف جلسه می‌گذارم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-QA_DEVOPS_SECURITY-05",
+      "instrument": "hardskills",
+      "dimension": "qa_devops_security",
+      "role_family": "qa_devops_security",
+      "stage": 6,
+      "text_fa": "برای رشد در کیفیت، دواپس و امنیت، کدام رویکرد مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+        },
+        {
+          "id": "o1",
+          "text_fa": "روی روش‌های قدیمی می‌مانم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-IT_INFRA_SUPPORT-01",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "برای شروع کار روی یک مسئله زیرساخت و پشتیبانی فناوری، کدام گام منطقی‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-IT_INFRA_SUPPORT-02",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "برای تحویل باکیفیت در زیرساخت و پشتیبانی فناوری، کدام کار مهم‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بازبینی تحویل می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-IT_INFRA_SUPPORT-03",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "وقتی در پروژه زیرساخت و پشتیبانی فناوری ابهام پیش می‌آید، چه می‌کنید؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+        },
+        {
+          "id": "o2",
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "ابهام را نادیده می‌گیرم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-IT_INFRA_SUPPORT-04",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "برای همکاری بهتر در زیرساخت و پشتیبانی فناوری، کدام رفتار مؤثرتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "بی‌هدف جلسه می‌گذارم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-IT_INFRA_SUPPORT-05",
+      "instrument": "hardskills",
+      "dimension": "it_infra_support",
+      "role_family": "it_infra_support",
+      "stage": 6,
+      "text_fa": "برای رشد در زیرساخت و پشتیبانی فناوری، کدام رویکرد مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+        },
+        {
+          "id": "o1",
+          "text_fa": "روی روش‌های قدیمی می‌مانم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-BUSINESS_ANALYSIS_PM-01",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "برای شروع کار روی یک مسئله تحلیل کسب‌وکار و مدیریت محصول، کدام گام منطقی‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-BUSINESS_ANALYSIS_PM-02",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "برای تحویل باکیفیت در تحلیل کسب‌وکار و مدیریت محصول، کدام کار مهم‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بازبینی تحویل می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-BUSINESS_ANALYSIS_PM-03",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "وقتی در پروژه تحلیل کسب‌وکار و مدیریت محصول ابهام پیش می‌آید، چه می‌کنید؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+        },
+        {
+          "id": "o2",
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "ابهام را نادیده می‌گیرم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-BUSINESS_ANALYSIS_PM-04",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "برای همکاری بهتر در تحلیل کسب‌وکار و مدیریت محصول، کدام رفتار مؤثرتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "بی‌هدف جلسه می‌گذارم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-BUSINESS_ANALYSIS_PM-05",
+      "instrument": "hardskills",
+      "dimension": "business_analysis_pm",
+      "role_family": "business_analysis_pm",
+      "stage": 6,
+      "text_fa": "برای رشد در تحلیل کسب‌وکار و مدیریت محصول، کدام رویکرد مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+        },
+        {
+          "id": "o1",
+          "text_fa": "روی روش‌های قدیمی می‌مانم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-MARKETING_CONTENT_GROWTH-01",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "برای شروع کار روی یک مسئله بازاریابی و تولید محتوا، کدام گام منطقی‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-MARKETING_CONTENT_GROWTH-02",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "برای تحویل باکیفیت در بازاریابی و تولید محتوا، کدام کار مهم‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بازبینی تحویل می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-MARKETING_CONTENT_GROWTH-03",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "وقتی در پروژه بازاریابی و تولید محتوا ابهام پیش می‌آید، چه می‌کنید؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+        },
+        {
+          "id": "o2",
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "ابهام را نادیده می‌گیرم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-MARKETING_CONTENT_GROWTH-04",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "برای همکاری بهتر در بازاریابی و تولید محتوا، کدام رفتار مؤثرتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "بی‌هدف جلسه می‌گذارم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-MARKETING_CONTENT_GROWTH-05",
+      "instrument": "hardskills",
+      "dimension": "marketing_content_growth",
+      "role_family": "marketing_content_growth",
+      "stage": 6,
+      "text_fa": "برای رشد در بازاریابی و تولید محتوا، کدام رویکرد مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+        },
+        {
+          "id": "o1",
+          "text_fa": "روی روش‌های قدیمی می‌مانم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-SALES_PARTNERSHIPS_CUSTOMER_SUCCESS-01",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "برای شروع کار روی یک مسئله فروش و موفقیت مشتری، کدام گام منطقی‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-SALES_PARTNERSHIPS_CUSTOMER_SUCCESS-02",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "برای تحویل باکیفیت در فروش و موفقیت مشتری، کدام کار مهم‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بازبینی تحویل می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-SALES_PARTNERSHIPS_CUSTOMER_SUCCESS-03",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "وقتی در پروژه فروش و موفقیت مشتری ابهام پیش می‌آید، چه می‌کنید؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+        },
+        {
+          "id": "o2",
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "ابهام را نادیده می‌گیرم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-SALES_PARTNERSHIPS_CUSTOMER_SUCCESS-04",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "برای همکاری بهتر در فروش و موفقیت مشتری، کدام رفتار مؤثرتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "بی‌هدف جلسه می‌گذارم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-SALES_PARTNERSHIPS_CUSTOMER_SUCCESS-05",
+      "instrument": "hardskills",
+      "dimension": "sales_partnerships_customer_success",
+      "role_family": "sales_partnerships_customer_success",
+      "stage": 6,
+      "text_fa": "برای رشد در فروش و موفقیت مشتری، کدام رویکرد مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+        },
+        {
+          "id": "o1",
+          "text_fa": "روی روش‌های قدیمی می‌مانم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-FINANCE_LEGAL_COMPLIANCE-01",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "برای شروع کار روی یک مسئله مالی، حقوقی و انطباق، کدام گام منطقی‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-FINANCE_LEGAL_COMPLIANCE-02",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "برای تحویل باکیفیت در مالی، حقوقی و انطباق، کدام کار مهم‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بازبینی تحویل می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-FINANCE_LEGAL_COMPLIANCE-03",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "وقتی در پروژه مالی، حقوقی و انطباق ابهام پیش می‌آید، چه می‌کنید؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+        },
+        {
+          "id": "o2",
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "ابهام را نادیده می‌گیرم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-FINANCE_LEGAL_COMPLIANCE-04",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "برای همکاری بهتر در مالی، حقوقی و انطباق، کدام رفتار مؤثرتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "بی‌هدف جلسه می‌گذارم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-FINANCE_LEGAL_COMPLIANCE-05",
+      "instrument": "hardskills",
+      "dimension": "finance_legal_compliance",
+      "role_family": "finance_legal_compliance",
+      "stage": 6,
+      "text_fa": "برای رشد در مالی، حقوقی و انطباق، کدام رویکرد مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+        },
+        {
+          "id": "o1",
+          "text_fa": "روی روش‌های قدیمی می‌مانم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-HR_ADMIN_OPERATIONS-01",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "برای شروع کار روی یک مسئله منابع انسانی و عملیات، کدام گام منطقی‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-HR_ADMIN_OPERATIONS-02",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "برای تحویل باکیفیت در منابع انسانی و عملیات، کدام کار مهم‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بازبینی تحویل می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-HR_ADMIN_OPERATIONS-03",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "وقتی در پروژه منابع انسانی و عملیات ابهام پیش می‌آید، چه می‌کنید؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+        },
+        {
+          "id": "o2",
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "ابهام را نادیده می‌گیرم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-HR_ADMIN_OPERATIONS-04",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "برای همکاری بهتر در منابع انسانی و عملیات، کدام رفتار مؤثرتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "بی‌هدف جلسه می‌گذارم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-HR_ADMIN_OPERATIONS-05",
+      "instrument": "hardskills",
+      "dimension": "hr_admin_operations",
+      "role_family": "hr_admin_operations",
+      "stage": 6,
+      "text_fa": "برای رشد در منابع انسانی و عملیات، کدام رویکرد مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+        },
+        {
+          "id": "o1",
+          "text_fa": "روی روش‌های قدیمی می‌مانم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-RESEARCH_EDUCATION_TRAINING-01",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "برای شروع کار روی یک مسئله پژوهش و آموزش، کدام گام منطقی‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-RESEARCH_EDUCATION_TRAINING-02",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "برای تحویل باکیفیت در پژوهش و آموزش، کدام کار مهم‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بازبینی تحویل می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-RESEARCH_EDUCATION_TRAINING-03",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "وقتی در پروژه پژوهش و آموزش ابهام پیش می‌آید، چه می‌کنید؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+        },
+        {
+          "id": "o2",
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "ابهام را نادیده می‌گیرم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-RESEARCH_EDUCATION_TRAINING-04",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "برای همکاری بهتر در پژوهش و آموزش، کدام رفتار مؤثرتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "بی‌هدف جلسه می‌گذارم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-RESEARCH_EDUCATION_TRAINING-05",
+      "instrument": "hardskills",
+      "dimension": "research_education_training",
+      "role_family": "research_education_training",
+      "stage": 6,
+      "text_fa": "برای رشد در پژوهش و آموزش، کدام رویکرد مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+        },
+        {
+          "id": "o1",
+          "text_fa": "روی روش‌های قدیمی می‌مانم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-CREATIVE_MEDIA-01",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "برای شروع کار روی یک مسئله رسانه و محتوای خلاق، کدام گام منطقی‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-CREATIVE_MEDIA-02",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "برای تحویل باکیفیت در رسانه و محتوای خلاق، کدام کار مهم‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بازبینی تحویل می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-CREATIVE_MEDIA-03",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "وقتی در پروژه رسانه و محتوای خلاق ابهام پیش می‌آید، چه می‌کنید؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+        },
+        {
+          "id": "o2",
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "ابهام را نادیده می‌گیرم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-CREATIVE_MEDIA-04",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "برای همکاری بهتر در رسانه و محتوای خلاق، کدام رفتار مؤثرتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "بی‌هدف جلسه می‌گذارم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-CREATIVE_MEDIA-05",
+      "instrument": "hardskills",
+      "dimension": "creative_media",
+      "role_family": "creative_media",
+      "stage": 6,
+      "text_fa": "برای رشد در رسانه و محتوای خلاق، کدام رویکرد مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+        },
+        {
+          "id": "o1",
+          "text_fa": "روی روش‌های قدیمی می‌مانم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-OTHER_NOT_SURE-01",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "برای شروع کار روی یک مسئله حوزه‌های دیگر، کدام گام منطقی‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-OTHER_NOT_SURE-02",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "برای تحویل باکیفیت در حوزه‌های دیگر، کدام کار مهم‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "بدون بازبینی تحویل می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-OTHER_NOT_SURE-03",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "وقتی در پروژه حوزه‌های دیگر ابهام پیش می‌آید، چه می‌کنید؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+        },
+        {
+          "id": "o2",
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "ابهام را نادیده می‌گیرم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-OTHER_NOT_SURE-04",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "برای همکاری بهتر در حوزه‌های دیگر، کدام رفتار مؤثرتر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+        },
+        {
+          "id": "o1",
+          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "بی‌هدف جلسه می‌گذارم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    },
+    {
+      "id": "HS-QUIZ-OTHER_NOT_SURE-05",
+      "instrument": "hardskills",
+      "dimension": "other_not_sure",
+      "role_family": "other_not_sure",
+      "stage": 6,
+      "text_fa": "برای رشد در حوزه‌های دیگر، کدام رویکرد مناسب‌تر است؟",
+      "type": "mcq",
+      "options": [
+        {
+          "id": "o0",
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+        },
+        {
+          "id": "o1",
+          "text_fa": "روی روش‌های قدیمی می‌مانم."
+        },
+        {
+          "id": "o2",
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+        },
+        {
+          "id": "o3",
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {
+        "o0": 2,
+        "o1": 0,
+        "o2": 3,
+        "o3": 0
+      },
+      "required": false,
+      "version": "1.0.0"
+    }
+  ]
+}

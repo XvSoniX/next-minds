@@ -51,6 +51,7 @@ INSTALLED_APPS = [
     'projects',
     'contact',
     'surveys',
+    'talent',
 ]
 
 MIDDLEWARE = [

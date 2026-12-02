@@ -10,6 +10,8 @@ import { TeamPage } from './pages/TeamPage';
 import { TeamMemberDetailPage } from './pages/TeamMemberDetailPage';
 import { SurveysPage } from './pages/SurveysPage';
 import { SurveyDetailPage } from './pages/SurveyDetailPage';
+import { JoinPage } from './pages/JoinPage';
+import { AssessmentPage } from './pages/AssessmentPage';
 
 export function App() {
   return (
@@ -28,6 +30,8 @@ export function App() {
           <Route path="surveys/:slug" element={<SurveyDetailPage />} />
           <Route path="hackathon" element={<HackathonPage />} />
           <Route path="collaboration" element={<CollaborationPage />} />
+          <Route path="join" element={<JoinPage />} />
+          <Route path="join/assessment" element={<AssessmentPage />} />
           <Route path="*" element={<Navigate to="/fa" replace />} />
         </Route>
 

@@ -1,0 +1,813 @@
+{
+  "bank_version": "1.0.0",
+  "questions": [
+    {
+      "id": "IQ-GAP-01",
+      "dimension": "assessment_gap",
+      "gap_id": "real_time_problem_solving",
+      "tags": [
+        "behavioral",
+        "evidence"
+      ],
+      "text_fa": "یک مسئله واقعی که اخیراً حل کرده‌اید را توضیح دهید: مسئله چه بود، چه گزینه‌هایی بررسی کردید و به چه نتیجه‌ای رسیدید؟",
+      "follow_up_fa": "چه چیزی در همان لحظه معلوم نبود و چطور تصمیم گرفتید؟"
+    },
+    {
+      "id": "IQ-GAP-02",
+      "dimension": "assessment_gap",
+      "gap_id": "team_dynamics_observation",
+      "tags": [
+        "behavioral",
+        "evidence"
+      ],
+      "text_fa": "تجربه اخیرتان در یک تیم را توصیف کنید: نقش شما چه بود و چگونه با اختلاف نظر روبه‌رو شدید؟",
+      "follow_up_fa": "چه کاری کردید که گفت‌وگو به نتیجه برسد؟"
+    },
+    {
+      "id": "IQ-GAP-03",
+      "dimension": "assessment_gap",
+      "gap_id": "presentation_skills",
+      "tags": [
+        "behavioral",
+        "evidence"
+      ],
+      "text_fa": "آخرین باری که ایده‌ای را ارائه دادید چه بود و چگونه آن را برای مخاطب ساده کردید؟",
+      "follow_up_fa": "چه چیزی را عمداً نگفتید و چرا؟"
+    },
+    {
+      "id": "IQ-GAP-04",
+      "dimension": "assessment_gap",
+      "gap_id": "stress_response_live",
+      "tags": [
+        "behavioral",
+        "evidence"
+      ],
+      "text_fa": "روزهای پراسترس کاری را چطور مدیریت می‌کنید؟ یک نمونه مشخص تعریف کنید.",
+      "follow_up_fa": "چه نشانه‌ای به شما می‌گوید فشار از حد گذشته است؟"
+    },
+    {
+      "id": "IQ-GAP-05",
+      "dimension": "assessment_gap",
+      "gap_id": "in_person_work_context",
+      "tags": [
+        "behavioral",
+        "evidence"
+      ],
+      "text_fa": "تجربه کار حضوری و همکاری نزدیک با همکاران را چگونه توصیف می‌کنید؟",
+      "follow_up_fa": "چه چیزی در همکاری حضوری برای شما سخت‌تر است؟"
+    },
+    {
+      "id": "IQ-GAP-06",
+      "dimension": "assessment_gap",
+      "gap_id": "ethical_behavior_pressure",
+      "tags": [
+        "behavioral",
+        "evidence"
+      ],
+      "text_fa": "اگر مدیرتان بخواهد وضعیت واقعی کار را در گزارش بهتر نشان دهید، چه می‌کنید؟",
+      "follow_up_fa": "چطور این پاسخ را با احترام و بدون تنش مطرح می‌کنید؟"
+    },
+    {
+      "id": "IQ-GAP-07",
+      "dimension": "assessment_gap",
+      "gap_id": "technical_depth_live",
+      "tags": [
+        "behavioral",
+        "evidence"
+      ],
+      "text_fa": "یکی از مباحث تخصصی حوزه خود را انتخاب کنید و توضیح دهید چگونه بر آن تسلط پیدا کردید.",
+      "follow_up_fa": "اگر قرار بود به یک همکار تازه آموزشش دهید، از کجا شروع می‌کردید؟"
+    },
+    {
+      "id": "IQ-GAP-08",
+      "dimension": "assessment_gap",
+      "gap_id": "motivation_partnership_readiness",
+      "tags": [
+        "behavioral",
+        "evidence"
+      ],
+      "text_fa": "چرا به همکاری با NextMinds علاقه‌مندید و چه چیزی در این مسیر برای شما مهم است؟",
+      "follow_up_fa": "چه انتظاری از ما دارید که اگر برآورده نشود، برایتان مهم است؟"
+    },
+    {
+      "id": "IQ-BEH-01",
+      "dimension": "communication",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "تجربه‌تان را از توضیح یک موضوع پیچیده به مخاطب غیرفنی تعریف کنید.",
+      "follow_up_fa": "چه چیزی را ساده کردید و بازخورد مخاطب چه بود؟"
+    },
+    {
+      "id": "IQ-BEH-02",
+      "dimension": "empathy_collaboration",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "تجربه‌ای بگویید که حال هم‌تیمی‌تان را فهمیدید و کارتان را تنظیم کردید.",
+      "follow_up_fa": "چه نشانه‌هایی را دیده بودید؟"
+    },
+    {
+      "id": "IQ-BEH-03",
+      "dimension": "accountability_ownership",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "تجربه‌ای تعریف کنید که مسئولیت خطا را پذیرفتید.",
+      "follow_up_fa": "چه کردید تا اعتماد بازگردد؟"
+    },
+    {
+      "id": "IQ-BEH-04",
+      "dimension": "resilience_stress",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "روزهای پراسترس را چطور مدیریت می‌کنید؟",
+      "follow_up_fa": "چه رفتاری کمک می‌کند آرام بمانید؟"
+    },
+    {
+      "id": "IQ-BEH-05",
+      "dimension": "adaptability_learning",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "آخرین مهارتی که یاد گرفتید چیست؟",
+      "follow_up_fa": "چطور آن را تمرین و ارزیابی کردید؟"
+    },
+    {
+      "id": "IQ-BEH-06",
+      "dimension": "conflict_handling",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "تجربه‌ای از اختلاف نظر با همکار بگویید.",
+      "follow_up_fa": "چطور به توافق رسیدید؟"
+    },
+    {
+      "id": "IQ-BEH-07",
+      "dimension": "initiative_leadership",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "نمونه‌ای بگویید که خودتان کاری را آغاز کردید.",
+      "follow_up_fa": "چرا منتظر دستور نماندید؟"
+    },
+    {
+      "id": "IQ-BEH-08",
+      "dimension": "self_management",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "کارهای روزتان را چطور اولویت‌بندی می‌کنید؟",
+      "follow_up_fa": "چه چیزی را آگاهانه کنار می‌گذارید؟"
+    },
+    {
+      "id": "IQ-BEH-09",
+      "dimension": "critical_thinking",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "نمونه‌ای از حل مسئله با داده بگویید.",
+      "follow_up_fa": "چه فرضی را آزمودید؟"
+    },
+    {
+      "id": "IQ-BEH-10",
+      "dimension": "client_orientation",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "تجربه‌ای از فهم نیاز واقعی مشتری بگویید.",
+      "follow_up_fa": "چه سؤالی پرسیدید که نیاز روشن شد؟"
+    },
+    {
+      "id": "IQ-BEH-11",
+      "dimension": "integrity",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "نمونه‌ای بگویید که صداقت برایتان هزینه داشت.",
+      "follow_up_fa": "چرا تصمیم گرفتید صادق باشید؟"
+    },
+    {
+      "id": "IQ-BEH-12",
+      "dimension": "communication",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "نمونه‌ای بگویید که با گوش دادن فعال، مسئله‌ای را حل کردید.",
+      "follow_up_fa": "چه سؤالی پرسیدید که مسیر گفت‌وگو را تغییر داد؟"
+    },
+    {
+      "id": "IQ-BEH-13",
+      "dimension": "empathy_collaboration",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "با همکاری که سبک کاری متفاوتی دارد چگونه همکاری می‌کنید؟",
+      "follow_up_fa": "چه چیزی را تغییر دادید تا همکاری بهتر شود؟"
+    },
+    {
+      "id": "IQ-BEH-14",
+      "dimension": "accountability_ownership",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "نمونه‌ای بگویید که کاری خارج از شرح وظایف‌تان را جلو بردید.",
+      "follow_up_fa": "چرا تصمیم گرفتید خودتان اقدام کنید؟"
+    },
+    {
+      "id": "IQ-BEH-15",
+      "dimension": "resilience_stress",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "نمونه‌ای از مواجهه با بازخورد سخت بگویید.",
+      "follow_up_fa": "بعد از آن بازخورد چه کردید؟"
+    },
+    {
+      "id": "IQ-BEH-16",
+      "dimension": "adaptability_learning",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "نمونه‌ای از تغییر ناگهانی اولویت‌ها بگویید.",
+      "follow_up_fa": "چطور خودتان را سریع تنظیم کردید؟"
+    },
+    {
+      "id": "IQ-BEH-17",
+      "dimension": "conflict_handling",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "وقتی اختلاف دو همکار کار تیم را کند می‌کند چه می‌کنید؟",
+      "follow_up_fa": "نقش شما در حل آن چه بود؟"
+    },
+    {
+      "id": "IQ-BEH-18",
+      "dimension": "initiative_leadership",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "تجربه‌ای از رهبری تیم بدون اختیار رسمی تعریف کنید.",
+      "follow_up_fa": "چطور همراهی دیگران را جلب کردید؟"
+    },
+    {
+      "id": "IQ-BEH-19",
+      "dimension": "self_management",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "در برابر کارهای فوری که برنامه‌تان را به‌هم می‌زند چه می‌کنید؟",
+      "follow_up_fa": "چطور به ذی‌نفع «نه» می‌گویید؟"
+    },
+    {
+      "id": "IQ-BEH-20",
+      "dimension": "critical_thinking",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "وقتی داده با فرضیه‌تان نمی‌خواند چه می‌کنید؟",
+      "follow_up_fa": "چطور بی‌طرفی‌تان را حفظ کردید؟"
+    },
+    {
+      "id": "IQ-BEH-21",
+      "dimension": "client_orientation",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "وقتی مشتری خواسته‌ای دارد که به نفعش نیست چه می‌کنید؟",
+      "follow_up_fa": "چطور او را متقاعد کردید؟"
+    },
+    {
+      "id": "IQ-BEH-22",
+      "dimension": "integrity",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "اگر متوجه اشتباه همکارتان شوید چه می‌کنید؟",
+      "follow_up_fa": "چطور آن را مطرح می‌کنید؟"
+    },
+    {
+      "id": "IQ-BEH-23",
+      "dimension": "communication",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "آخرین بار که بازخورد دشواری را باید منتقل می‌کردید، چگونه عمل کردید؟",
+      "follow_up_fa": "چگونه مطمئن شدید پیام‌تان درست فهمیده شد؟"
+    },
+    {
+      "id": "IQ-BEH-24",
+      "dimension": "empathy_collaboration",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "نمونه‌ای از همکاری موفق در تیمی متنوع تعریف کنید.",
+      "follow_up_fa": "سهم شما در این همکاری چه بود؟"
+    },
+    {
+      "id": "IQ-BEH-25",
+      "dimension": "accountability_ownership",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "وقتی کار عقب می‌افتد، چه می‌کنید؟",
+      "follow_up_fa": "چطور به ذی‌نفع اطلاع می‌دهید؟"
+    },
+    {
+      "id": "IQ-BEH-26",
+      "dimension": "resilience_stress",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "وقتی چند کار همزمان فشار می‌آورد چه می‌کنید؟",
+      "follow_up_fa": "چطور اولویت‌ها را تعیین می‌کنید؟"
+    },
+    {
+      "id": "IQ-BEH-27",
+      "dimension": "adaptability_learning",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "با ابزار تازه‌ای که تجربه ندارید چگونه کنار می‌آیید؟",
+      "follow_up_fa": "از چه منابعی کمک گرفتید؟"
+    },
+    {
+      "id": "IQ-BEH-28",
+      "dimension": "conflict_handling",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "با انتقاد ناعادلانه چگونه روبه‌رو می‌شوید؟",
+      "follow_up_fa": "پس از آن چه اتفاقی افتاد؟"
+    },
+    {
+      "id": "IQ-BEH-29",
+      "dimension": "initiative_leadership",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "در جلسه‌ای که مسئول ندارد چطور نقش می‌گیرید؟",
+      "follow_up_fa": "چه چیزی باعث شد جلو بایستید؟"
+    },
+    {
+      "id": "IQ-BEH-30",
+      "dimension": "self_management",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "نمونه‌ای از مدیریت همزمان کار و مسئله شخصی بگویید.",
+      "follow_up_fa": "چه هماهنگی‌هایی انجام دادید؟"
+    },
+    {
+      "id": "IQ-BEH-31",
+      "dimension": "critical_thinking",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "ادعای یک گزارش را چطور بررسی می‌کنید؟",
+      "follow_up_fa": "چه سؤالی از تهیه‌کننده پرسیدید؟"
+    },
+    {
+      "id": "IQ-BEH-32",
+      "dimension": "client_orientation",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "انتظار مشتری را چطور مدیریت می‌کنید؟",
+      "follow_up_fa": "چه چیزی را از ابتدا روشن می‌کنید؟"
+    },
+    {
+      "id": "IQ-BEH-33",
+      "dimension": "integrity",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "با اطلاعات محرمانه چطور کار می‌کنید؟",
+      "follow_up_fa": "چه مرزی برای خودتان تعیین کرده‌اید؟"
+    },
+    {
+      "id": "IQ-BEH-34",
+      "dimension": "communication",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "وضعیت یک پروژه را چطور به ذی‌نفعان گزارش می‌دهید؟",
+      "follow_up_fa": "چه چیزی را ساده و چه چیزی را با جزئیات می‌گویید؟"
+    },
+    {
+      "id": "IQ-BEH-35",
+      "dimension": "empathy_collaboration",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "وقتی هم‌تیمی کمک نمی‌گیرد، چه می‌کنید؟",
+      "follow_up_fa": "چطور مرز کمک و استقلال او را حفظ کردید؟"
+    },
+    {
+      "id": "IQ-BEH-36",
+      "dimension": "accountability_ownership",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "پیگیری تحویل کارها را چگونه انجام می‌دهید؟",
+      "follow_up_fa": "چه روشی برای ثبت وضعیت دارید؟"
+    },
+    {
+      "id": "IQ-BEH-37",
+      "dimension": "resilience_stress",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "تجربه‌ای از شکست در پروژه تعریف کنید.",
+      "follow_up_fa": "چه چیزی را از آن تجربه یاد گرفتید؟"
+    },
+    {
+      "id": "IQ-BEH-38",
+      "dimension": "adaptability_learning",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "تجربه‌ای از یادگیری از بازخورد منفی تعریف کنید.",
+      "follow_up_fa": "چه چیزی در روش کارتان عوض شد؟"
+    },
+    {
+      "id": "IQ-BEH-39",
+      "dimension": "conflict_handling",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "نمونه‌ای از مذاکره بر سر منابع مشترک تعریف کنید.",
+      "follow_up_fa": "چه معیاری برای توافق تعیین کردید؟"
+    },
+    {
+      "id": "IQ-BEH-40",
+      "dimension": "initiative_leadership",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "نمونه‌ای از تصمیم سخت در میانه مسیر بگویید.",
+      "follow_up_fa": "چه اطلاعاتی به شما کمک کرد؟"
+    },
+    {
+      "id": "IQ-BEH-41",
+      "dimension": "self_management",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "تمرکزتان را در کار چطور حفظ می‌کنید؟",
+      "follow_up_fa": "چه عادتی کمک‌کننده بوده است؟"
+    },
+    {
+      "id": "IQ-BEH-42",
+      "dimension": "critical_thinking",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "نمونه‌ای از تصمیم بین دو گزینه نزدیک تعریف کنید.",
+      "follow_up_fa": "چه معیاری تصمیم را روشن کرد؟"
+    },
+    {
+      "id": "IQ-BEH-43",
+      "dimension": "client_orientation",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "نمونه‌ای از حل مشکل مشتری زیر فشار زمانی تعریف کنید.",
+      "follow_up_fa": "چه تصمیمی گرفتید؟"
+    },
+    {
+      "id": "IQ-BEH-44",
+      "dimension": "integrity",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "تجربه‌ای از فشار برای کوتاه آمدن از اصول بگویید.",
+      "follow_up_fa": "چه چیزی به شما کمک کرد مقاومت کنید؟"
+    },
+    {
+      "id": "IQ-BEH-45",
+      "dimension": "communication",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "در جلسه‌ای با نظرات متناقض، گفت‌وگو را چگونه هدایت کردید؟",
+      "follow_up_fa": "چه کاری کردید تا همه فرصت گفتن پیدا کنند؟"
+    },
+    {
+      "id": "IQ-BEH-46",
+      "dimension": "empathy_collaboration",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "چطور به عضو تازه تیم کمک می‌کنید جا بیفتد؟",
+      "follow_up_fa": "چه کاری کردید که احساس راحتی کند؟"
+    },
+    {
+      "id": "IQ-BEH-47",
+      "dimension": "accountability_ownership",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "آخرین بار که تعهدی دادید و سخت شد چه کردید؟",
+      "follow_up_fa": "چه چیزی را اولویت‌بندی کردید؟"
+    },
+    {
+      "id": "IQ-BEH-48",
+      "dimension": "resilience_stress",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "چطور بعد از یک روز سخت، آماده روز بعد می‌شوید؟",
+      "follow_up_fa": "چه مرزی برای خودتان تعیین می‌کنید؟"
+    },
+    {
+      "id": "IQ-BEH-49",
+      "dimension": "adaptability_learning",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "چطور یادگیری را در برنامه کاری‌تان جا می‌دهید؟",
+      "follow_up_fa": "چه زمانی در هفته به آن اختصاص می‌دهید؟"
+    },
+    {
+      "id": "IQ-BEH-50",
+      "dimension": "conflict_handling",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "چطور مرزهای حرفه‌ای را در تنش حفظ می‌کنید؟",
+      "follow_up_fa": "چه چیزی را در گفت‌وگو نگفتید؟"
+    },
+    {
+      "id": "IQ-BEH-51",
+      "dimension": "initiative_leadership",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "پیشنهاد بهبود را چطور در تیم مطرح می‌کنید؟",
+      "follow_up_fa": "واکنش تیم چه بود؟"
+    },
+    {
+      "id": "IQ-BEH-52",
+      "dimension": "self_management",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "برای جلسات چطور آماده می‌شوید؟",
+      "follow_up_fa": "چه چیزی را از قبل برای حاضران می‌فرستید؟"
+    },
+    {
+      "id": "IQ-BEH-53",
+      "dimension": "critical_thinking",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "از تعصب تأییدی در تصمیم‌ها چطور دوری می‌کنید؟",
+      "follow_up_fa": "چه کسی را برای نقد ایده درگیر می‌کنید؟"
+    },
+    {
+      "id": "IQ-BEH-54",
+      "dimension": "client_orientation",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "بازخورد منفی مشتری را چطور به بهبود تبدیل می‌کنید؟",
+      "follow_up_fa": "چه تغییری ایجاد شد؟"
+    },
+    {
+      "id": "IQ-BEH-55",
+      "dimension": "integrity",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "در گزارش‌ها چطور واقعیت را بدون اغراق بیان می‌کنید؟",
+      "follow_up_fa": "نمونه‌ای از گزارش دقیق بگویید."
+    },
+    {
+      "id": "IQ-BEH-56",
+      "dimension": "communication",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "آخرین سوءتفاهم ارتباطی که دیدید چه بود و چه کردید؟",
+      "follow_up_fa": "چگونه از تکرار آن جلوگیری کردید؟"
+    },
+    {
+      "id": "IQ-BEH-57",
+      "dimension": "empathy_collaboration",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "آخرین بار که به نفع تیم از خواسته خودتان گذشتید چه بود؟",
+      "follow_up_fa": "چه هزینه‌ای برایتان داشت؟"
+    },
+    {
+      "id": "IQ-BEH-58",
+      "dimension": "accountability_ownership",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "نمونه‌ای بگویید که مسئولیت نتیجه تیمی را پذیرفتید.",
+      "follow_up_fa": "چه تغییری در رویه تیم دادید؟"
+    },
+    {
+      "id": "IQ-BEH-59",
+      "dimension": "resilience_stress",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "در فشار زمانی چگونه کیفیت را حفظ می‌کنید؟",
+      "follow_up_fa": "چه چیزی را آگاهانه حذف می‌کنید؟"
+    },
+    {
+      "id": "IQ-BEH-60",
+      "dimension": "adaptability_learning",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "نمونه‌ای بگویید که روش کاری‌تان را به‌خاطر داده تغییر دادید.",
+      "follow_up_fa": "چه شاهدی باعث تغییر شد؟"
+    },
+    {
+      "id": "IQ-BEH-61",
+      "dimension": "conflict_handling",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "آخرین بار که در جمع مخالفت کردید چه بود؟",
+      "follow_up_fa": "چطور لحن را مدیریت کردید؟"
+    },
+    {
+      "id": "IQ-BEH-62",
+      "dimension": "initiative_leadership",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "تجربه‌ای از واگذاری کار و پیگیری آن تعریف کنید.",
+      "follow_up_fa": "چطور مطمئن شدید کار انجام می‌شود؟"
+    },
+    {
+      "id": "IQ-BEH-63",
+      "dimension": "self_management",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "اشتباه‌های کوچک را چطور پیش از بزرگ شدن پیدا می‌کنید؟",
+      "follow_up_fa": "چه بررسی دوره‌ای دارید؟"
+    },
+    {
+      "id": "IQ-BEH-64",
+      "dimension": "critical_thinking",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "آخرین فرض اشتباهی که داشتید چه بود؟",
+      "follow_up_fa": "چطور آن را کشف کردید؟"
+    },
+    {
+      "id": "IQ-BEH-65",
+      "dimension": "client_orientation",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "بین خواسته مشتری و محدودیت‌های فنی چطور تعادل می‌سازید؟",
+      "follow_up_fa": "چه گزینه‌هایی پیشنهاد دادید؟"
+    },
+    {
+      "id": "IQ-BEH-66",
+      "dimension": "integrity",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "اگر منافع شخصی‌تان با منافع سازمان تضاد پیدا کند چه می‌کنید؟",
+      "follow_up_fa": "چطور موضوع را شفاف می‌کنید؟"
+    },
+    {
+      "id": "IQ-BEH-67",
+      "dimension": "communication",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "چطور مطمئن می‌شوید پیام نوشتاری‌تان روشن است؟",
+      "follow_up_fa": "مثالی بگویید که پیام بعد از بازنویسی بهتر شد."
+    },
+    {
+      "id": "IQ-BEH-68",
+      "dimension": "empathy_collaboration",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "نظرهای مخالف را در تیم چگونه مدیریت می‌کنید؟",
+      "follow_up_fa": "نمونه‌ای بگویید که نظر مخالف به بهبود منجر شد."
+    },
+    {
+      "id": "IQ-BEH-69",
+      "dimension": "accountability_ownership",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "چطور مشخص می‌کنید یک کار «تمام‌شده» است؟",
+      "follow_up_fa": "چه معیاری برای پذیرش تعیین می‌کنید؟"
+    },
+    {
+      "id": "IQ-BEH-70",
+      "dimension": "resilience_stress",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "چطور با ابهام‌های طولانی کنار می‌آیید؟",
+      "follow_up_fa": "چه چیزی به شما اطمینان می‌دهد؟"
+    },
+    {
+      "id": "IQ-BEH-71",
+      "dimension": "adaptability_learning",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "دانش تازه را چطور به تیم منتقل می‌کنید؟",
+      "follow_up_fa": "چه کسی از آن استفاده کرد؟"
+    },
+    {
+      "id": "IQ-BEH-72",
+      "dimension": "conflict_handling",
+      "gap_id": null,
+      "tags": [
+        "behavioral"
+      ],
+      "text_fa": "اختلاف را چطور از مسئله کاری جدا می‌کنید؟",
+      "follow_up_fa": "چه کاری کمک می‌کند به فرد مقابل برچسب نزنید؟"
+    }
+  ]
+}

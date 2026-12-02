@@ -1,0 +1,1025 @@
+{
+  "bank_version": "1.0.0",
+  "items": [
+    {
+      "id": "BF-O-01",
+      "instrument": "bigfive",
+      "dimension": "big5_openness",
+      "stage": 1,
+      "text_fa": "وقتی ایده‌ای با تجربه من نمی‌خواند، پیش از رد کردن آن را آزمایش می‌کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-O-02",
+      "instrument": "bigfive",
+      "dimension": "big5_openness",
+      "stage": 1,
+      "text_fa": "حاضرم برای یادگیری چیزی تازه، در جمع تازه‌کار و کند به نظر برسم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-O-03",
+      "instrument": "bigfive",
+      "dimension": "big5_openness",
+      "stage": 1,
+      "text_fa": "از مسئله‌هایی که راه‌حل روشنی ندارند بیشتر یاد می‌گیرم تا از مسئله‌های تکراری.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-O-04",
+      "instrument": "bigfive",
+      "dimension": "big5_openness",
+      "stage": 1,
+      "text_fa": "در بحث، نظر مخالف را جدی می‌گیرم حتی وقتی مطمئنم خودم درست می‌گویم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-O-05",
+      "instrument": "bigfive",
+      "dimension": "big5_openness",
+      "stage": 1,
+      "text_fa": "وقتی ابزار یا روش تازه‌ای وارد کار می‌شود، خودم پیش‌قدم یادگیری می‌شوم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-O-06",
+      "instrument": "bigfive",
+      "dimension": "big5_openness",
+      "stage": 1,
+      "text_fa": "وقتی برنامه‌ای که ماه‌ها رویش کار کرده‌ام تغییر کند، سخت می‌توانم خودم را تطبیق دهم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": true,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-C-01",
+      "instrument": "bigfive",
+      "dimension": "big5_conscientiousness",
+      "stage": 1,
+      "text_fa": "کارهای مهم را پیش از رسیدن مهلت تمام می‌کنم، حتی اگر کسی پیگیری نکند.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-C-02",
+      "instrument": "bigfive",
+      "dimension": "big5_conscientiousness",
+      "stage": 1,
+      "text_fa": "اگر بفهمم وعده‌ام قابل انجام نیست، زودتر اطلاع می‌دهم تا در آخرین لحظه.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-C-03",
+      "instrument": "bigfive",
+      "dimension": "big5_conscientiousness",
+      "stage": 1,
+      "text_fa": "کارهای خسته‌کننده و تکراری را هم تا انتها با همان دقت انجام می‌دهم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-C-04",
+      "instrument": "bigfive",
+      "dimension": "big5_conscientiousness",
+      "stage": 1,
+      "text_fa": "پیش از تحویل کار، آن را یک بار با چشم کسی که قرار است استفاده کند بررسی می‌کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-C-05",
+      "instrument": "bigfive",
+      "dimension": "big5_conscientiousness",
+      "stage": 1,
+      "text_fa": "برای کارهای بلندمدت برنامه می‌نویسم و در مسیر آن را بازبینی می‌کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-C-06",
+      "instrument": "bigfive",
+      "dimension": "big5_conscientiousness",
+      "stage": 1,
+      "text_fa": "اگر کارها زیاد شوند، معمولاً جزئیات را رها می‌کنم تا فقط تمام شود.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": true,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-E-01",
+      "instrument": "bigfive",
+      "dimension": "big5_extraversion",
+      "stage": 1,
+      "text_fa": "در جمعی که کسی را نمی‌شناسم، خودم شروع‌کننده گفت‌وگو می‌شوم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-E-02",
+      "instrument": "bigfive",
+      "dimension": "big5_extraversion",
+      "stage": 1,
+      "text_fa": "در جلسه‌ای که بحث گیر کرده، حاضرم هدایت گفت‌وگو را بر عهده بگیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-E-03",
+      "instrument": "bigfive",
+      "dimension": "big5_extraversion",
+      "stage": 1,
+      "text_fa": "وقتی نگرانی‌ام را در جمع مطرح می‌کنم، راحت‌تر به نتیجه می‌رسیم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-E-04",
+      "instrument": "bigfive",
+      "dimension": "big5_extraversion",
+      "stage": 1,
+      "text_fa": "ترجیح می‌دهم در جلسه‌ها بیشتر گوش کنم تا اینکه نظر بدهم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": true,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-E-05",
+      "instrument": "bigfive",
+      "dimension": "big5_extraversion",
+      "stage": 1,
+      "text_fa": "در محیط‌های پرتعامل و شلوغ، انرژی می‌گیرم و کارم را بهتر انجام می‌دهم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-E-06",
+      "instrument": "bigfive",
+      "dimension": "big5_extraversion",
+      "stage": 1,
+      "text_fa": "هیجان و علاقه‌ام را به‌راحتی با هم‌تیمی‌ها به اشتراک می‌گذارم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-A-01",
+      "instrument": "bigfive",
+      "dimension": "big5_agreeableness",
+      "stage": 1,
+      "text_fa": "وقتی هم‌تیمی‌ام اشتباه می‌کند، پیش از قضاوت دنبال دلیل رفتارش می‌گردم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-A-02",
+      "instrument": "bigfive",
+      "dimension": "big5_agreeableness",
+      "stage": 1,
+      "text_fa": "حاضرم بخشی از وقت خودم را صرف حل مشکل کسی کنم که به من مربوط نیست.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-A-03",
+      "instrument": "bigfive",
+      "dimension": "big5_agreeableness",
+      "stage": 1,
+      "text_fa": "با کسی که با او اختلاف جدی دارم هم می‌توانم محترمانه همکاری کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-A-04",
+      "instrument": "bigfive",
+      "dimension": "big5_agreeableness",
+      "stage": 1,
+      "text_fa": "در تیم، پیش از پیشنهاد راه‌حل، مطمئن می‌شوم همه حرفشان را زده‌اند.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-A-05",
+      "instrument": "bigfive",
+      "dimension": "big5_agreeableness",
+      "stage": 1,
+      "text_fa": "اگر برای رسیدن به هدف تیم لازم باشد، از خواسته خودم می‌گذرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-A-06",
+      "instrument": "bigfive",
+      "dimension": "big5_agreeableness",
+      "stage": 1,
+      "text_fa": "وقتی کسی از من انتقاد می‌کند، اول به دفاع از خودم فکر می‌کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": true,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-N-01",
+      "instrument": "bigfive",
+      "dimension": "big5_emotional_stability",
+      "stage": 1,
+      "text_fa": "اغلب بدون دلیل روشن دلشوره دارم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": true,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-N-02",
+      "instrument": "bigfive",
+      "dimension": "big5_emotional_stability",
+      "stage": 1,
+      "text_fa": "در موقعیت‌های پرتنش، تصمیم‌هایم را آرام و مرحله‌به‌مرحله می‌گیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-N-03",
+      "instrument": "bigfive",
+      "dimension": "big5_emotional_stability",
+      "stage": 1,
+      "text_fa": "وقتی کار خوب پیش نمی‌رود، زود عصبانی می‌شوم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": true,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-N-04",
+      "instrument": "bigfive",
+      "dimension": "big5_emotional_stability",
+      "stage": 1,
+      "text_fa": "بعد از یک ناکامی جدی، در همان روز می‌توانم به کار برگردم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-N-05",
+      "instrument": "bigfive",
+      "dimension": "big5_emotional_stability",
+      "stage": 1,
+      "text_fa": "به‌سختی می‌توانم نگرانی‌های کاری را بعد از ساعت کار کنار بگذارم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": true,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "BF-N-06",
+      "instrument": "bigfive",
+      "dimension": "big5_emotional_stability",
+      "stage": 1,
+      "text_fa": "حتی وقتی همه‌چیز به‌هم می‌ریزد، می‌توانم روی مهم‌ترین کارم تمرکز کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    }
+  ]
+}

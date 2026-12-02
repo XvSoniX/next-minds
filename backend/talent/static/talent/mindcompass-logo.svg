@@ -1,0 +1,8 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="-50 -50 100 100" width="512" height="512" role="img">
+  <title>MindCompass</title>
+  <circle cx="0" cy="0" r="40" fill="none" stroke="#7C3AED" stroke-width="3.5"/>
+  <path d="M0,-40 L0,-33 M0,40 L0,33 M-40,0 L-33,0 M40,0 L33,0" stroke="#7C3AED" stroke-width="3" stroke-linecap="round"/>
+  <path d="M0,-28 L6,-6 L28,0 L6,6 L0,28 L-6,6 L-28,0 L-6,-6 Z" fill="#14B8A6"/>
+  <path d="M0,-28 L6,-6 L-6,-6 Z" fill="#4F46E5"/>
+  <circle cx="0" cy="0" r="3.5" fill="#fff"/>
+</svg>

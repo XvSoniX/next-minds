@@ -1,0 +1,571 @@
+{
+  "bank_version": "1.0.0",
+  "items": [
+    {
+      "id": "VA-01",
+      "instrument": "validity",
+      "dimension": "validity_check",
+      "stage": 1,
+      "text_fa": "هیچ‌وقت کار اشتباهی نکرده‌ام که بعداً پشیمان شوم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0",
+      "validity_kind": "impression_management"
+    },
+    {
+      "id": "VA-02",
+      "instrument": "validity",
+      "dimension": "validity_check",
+      "stage": 1,
+      "text_fa": "در همه شرایط و با همه افراد با احترام و مهربانی رفتار می‌کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0",
+      "validity_kind": "impression_management"
+    },
+    {
+      "id": "VA-03",
+      "instrument": "validity",
+      "dimension": "validity_check",
+      "stage": 1,
+      "text_fa": "هرگز در زندگی‌ام به کسی دروغ نگفته‌ام.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0",
+      "validity_kind": "impression_management"
+    },
+    {
+      "id": "VA-04",
+      "instrument": "validity",
+      "dimension": "validity_check",
+      "stage": 2,
+      "text_fa": "هیچ‌وقت حتی یک دقیقه هم دیر به جلسه نرسیده‌ام.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0",
+      "validity_kind": "impression_management"
+    },
+    {
+      "id": "VA-05",
+      "instrument": "validity",
+      "dimension": "validity_check",
+      "stage": 2,
+      "text_fa": "در هیچ موقعیتی حتی لحظه‌ای عصبانی نشده‌ام.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0",
+      "validity_kind": "impression_management"
+    },
+    {
+      "id": "VA-06",
+      "instrument": "validity",
+      "dimension": "validity_check",
+      "stage": 2,
+      "text_fa": "همیشه همه قوانین را بدون استثنا رعایت می‌کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0",
+      "validity_kind": "impression_management"
+    },
+    {
+      "id": "VA-07",
+      "instrument": "validity",
+      "dimension": "validity_check",
+      "stage": 3,
+      "text_fa": "هیچ‌وقت در زندگی‌ام احساس خستگی نکرده‌ام.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0",
+      "validity_kind": "impression_management"
+    },
+    {
+      "id": "VA-08",
+      "instrument": "validity",
+      "dimension": "validity_check",
+      "stage": 3,
+      "text_fa": "در طول روز هیچ‌وقت غذا نمی‌خورم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0",
+      "validity_kind": "infrequency"
+    },
+    {
+      "id": "VA-09",
+      "instrument": "validity",
+      "dimension": "validity_check",
+      "stage": 3,
+      "text_fa": "همه انسان‌ها در همه موضوع‌ها با من موافق‌اند.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0",
+      "validity_kind": "infrequency"
+    },
+    {
+      "id": "VA-10",
+      "instrument": "validity",
+      "dimension": "validity_check",
+      "stage": 4,
+      "text_fa": "من هیچ‌وقت هیچ چیزی را فراموش نمی‌کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0",
+      "validity_kind": "infrequency"
+    },
+    {
+      "id": "VA-11",
+      "instrument": "validity",
+      "dimension": "validity_check",
+      "stage": 4,
+      "text_fa": "پیش از تصمیم‌های مهم، اطلاعات بیشتری جمع می‌کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0",
+      "validity_kind": "consistency",
+      "pair": "VA-12"
+    },
+    {
+      "id": "VA-12",
+      "instrument": "validity",
+      "dimension": "validity_check",
+      "stage": 4,
+      "text_fa": "بدون جمع‌آوری اطلاعات، سریع تصمیم می‌گیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0",
+      "validity_kind": "consistency",
+      "pair": "VA-11"
+    },
+    {
+      "id": "VA-13",
+      "instrument": "validity",
+      "dimension": "validity_check",
+      "stage": 5,
+      "text_fa": "منافع تیم را بر خواسته‌های خودم ترجیح می‌دهم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0",
+      "validity_kind": "consistency",
+      "pair": "VA-14"
+    },
+    {
+      "id": "VA-14",
+      "instrument": "validity",
+      "dimension": "validity_check",
+      "stage": 5,
+      "text_fa": "وقتی خسته هستم، فقط به خواسته‌های خودم می‌رسم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0",
+      "validity_kind": "consistency",
+      "pair": "VA-13"
+    },
+    {
+      "id": "VA-15",
+      "instrument": "validity",
+      "dimension": "validity_check",
+      "stage": 6,
+      "text_fa": "به وعده‌هایم پایبند می‌مانم، حتی وقتی سخت می‌شود.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0",
+      "validity_kind": "consistency",
+      "pair": "VA-16"
+    },
+    {
+      "id": "VA-16",
+      "instrument": "validity",
+      "dimension": "validity_check",
+      "stage": 6,
+      "text_fa": "اگر شرایط سخت شود، از تعهداتم کنار می‌کشم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0",
+      "validity_kind": "consistency",
+      "pair": "VA-15"
+    }
+  ]
+}

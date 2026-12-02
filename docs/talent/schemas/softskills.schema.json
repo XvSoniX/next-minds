@@ -1,0 +1,84 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nextminds.ir/schemas/talent/softskills.schema.json",
+  "title": "MindCompass softskills item",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "instrument",
+        "dimension",
+        "text_fa",
+        "type",
+        "options",
+        "reverse",
+        "version"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Z0-9][A-Z0-9_-]+$"
+        },
+        "instrument": {
+          "type": "string"
+        },
+        "dimension": {
+          "type": "string"
+        },
+        "text_fa": {
+          "type": "string",
+          "minLength": 4
+        },
+        "type": {
+          "enum": [
+            "likert",
+            "sjt",
+            "forced_choice",
+            "ranking",
+            "mcq",
+            "self_rating",
+            "text"
+          ]
+        },
+        "options": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "text_fa"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "text_fa": {
+                "type": "string"
+              },
+              "key": {
+                "type": [
+                  "integer",
+                  "number",
+                  "boolean"
+                ]
+              }
+            },
+            "additionalProperties": false
+          }
+        },
+        "reverse": {
+          "type": "boolean"
+        },
+        "version": {
+          "type": "string"
+        },
+        "time_limit_s": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    }
+  ]
+}

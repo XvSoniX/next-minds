@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "bank_version",
+    "questions"
+  ],
+  "properties": {
+    "bank_version": {
+      "type": "string"
+    },
+    "questions": {
+      "type": "array",
+      "minItems": 80,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "dimension",
+          "tags",
+          "text_fa",
+          "follow_up_fa"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "dimension": {
+            "type": "string"
+          },
+          "gap_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "text_fa": {
+            "type": "string"
+          },
+          "follow_up_fa": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

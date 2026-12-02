@@ -1,0 +1,661 @@
+{
+  "bank_version": "1.0.0",
+  "items": [
+    {
+      "id": "VL-L-01",
+      "instrument": "values",
+      "dimension": "ownership",
+      "stage": 4,
+      "text_fa": "اگر نتیجه کار تیمی خراب شود، سهم خودم را در آن می‌پذیرم، حتی وقتی کسی از من نمی‌پرسد.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-L-02",
+      "instrument": "values",
+      "dimension": "uncertainty_tolerance",
+      "stage": 4,
+      "text_fa": "برای من سخت است در شرایط مبهم و بدون جزئیات روشن کار کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": true,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-L-03",
+      "instrument": "values",
+      "dimension": "delayed_gratification",
+      "stage": 4,
+      "text_fa": "حاضرم پاداش فوری را کنار بگذارم تا نتیجه بزرگ‌تر در چند ماه آینده به دست آید.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-L-04",
+      "instrument": "values",
+      "dimension": "transparency",
+      "stage": 4,
+      "text_fa": "وضعیت واقعی کار را حتی وقتی خوشایند نیست، شفاف می‌گویم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-L-05",
+      "instrument": "values",
+      "dimension": "self_direction",
+      "stage": 4,
+      "text_fa": "دوست دارم خودم راه و روش کار را تعیین کنم و مسئولیتش را بپذیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-L-06",
+      "instrument": "values",
+      "dimension": "commitment",
+      "stage": 4,
+      "text_fa": "اگر شرایط سخت شود، به‌راحتی از تعهداتم عقب می‌کشم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": true,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-L-07",
+      "instrument": "values",
+      "dimension": "initiative",
+      "stage": 4,
+      "text_fa": "بدون اینکه کسی از من بخواهد، برای بهتر شدن کار قدم برمی‌دارم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-L-08",
+      "instrument": "values",
+      "dimension": "team_over_self",
+      "stage": 4,
+      "text_fa": "منافع تیم را بر خواسته‌های فردی‌ام ترجیح می‌دهم، حتی وقتی ناراضی باشم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-L-09",
+      "instrument": "values",
+      "dimension": "learning",
+      "stage": 4,
+      "text_fa": "یادگیری مستمر بخشی از کار من است، نه کاری که فقط وقت آزاد می‌طلبد.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-L-10",
+      "instrument": "values",
+      "dimension": "communication",
+      "stage": 4,
+      "text_fa": "بازخورد صریح و زودهنگام را ترجیح می‌دهم، حتی اگر ناراحت‌کننده باشد.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "کاملاً مخالفم"
+        },
+        {
+          "id": 2,
+          "text_fa": "مخالفم"
+        },
+        {
+          "id": 3,
+          "text_fa": "نه موافقم نه مخالفم"
+        },
+        {
+          "id": 4,
+          "text_fa": "موافقم"
+        },
+        {
+          "id": 5,
+          "text_fa": "کاملاً موافقم"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-F-01",
+      "instrument": "values",
+      "dimension": "uncertainty_tolerance",
+      "stage": 4,
+      "text_fa": "در شروع پروژه‌ای با اطلاعات ناقص، کدام گزینه به شما نزدیک‌تر است؟",
+      "type": "forced_choice",
+      "options": [
+        {
+          "id": "a",
+          "text_fa": "با فرض‌های روشن شروع می‌کنم و در مسیر اصلاح می‌کنم."
+        },
+        {
+          "id": "b",
+          "text_fa": "صبر می‌کنم اطلاعات کامل شود و بعد شروع می‌کنم."
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-F-02",
+      "instrument": "values",
+      "dimension": "delayed_gratification",
+      "stage": 4,
+      "text_fa": "کدام گزینه را ترجیح می‌دهید؟",
+      "type": "forced_choice",
+      "options": [
+        {
+          "id": "a",
+          "text_fa": "نتیجه بزرگ‌تر در آینده، حتی با صبر طولانی."
+        },
+        {
+          "id": "b",
+          "text_fa": "نتیجه کوچک اما فوری."
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-F-03",
+      "instrument": "values",
+      "dimension": "transparency",
+      "stage": 4,
+      "text_fa": "کدام رفتار را حرفه‌ای‌تر می‌دانید؟",
+      "type": "forced_choice",
+      "options": [
+        {
+          "id": "a",
+          "text_fa": "شفاف گفتن وضعیت واقعی پروژه، حتی وقتی خوشایند نیست."
+        },
+        {
+          "id": "b",
+          "text_fa": "نگه‌داشتن مشکل‌ها تا زمان حل شدن."
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-F-04",
+      "instrument": "values",
+      "dimension": "self_direction",
+      "stage": 4,
+      "text_fa": "در محیط کار کدام حالت را ترجیح می‌دهید؟",
+      "type": "forced_choice",
+      "options": [
+        {
+          "id": "a",
+          "text_fa": "خودم روش کار را تعیین کنم و مسئولیتش را بپذیرم."
+        },
+        {
+          "id": "b",
+          "text_fa": "مسیر کار از قبل روشن و دقیق مشخص باشد."
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-F-05",
+      "instrument": "values",
+      "dimension": "commitment",
+      "stage": 4,
+      "text_fa": "اگر پروژه‌ای سخت شود، کدام گزینه به شما نزدیک‌تر است؟",
+      "type": "forced_choice",
+      "options": [
+        {
+          "id": "a",
+          "text_fa": "تا پایان می‌مانم و برای جبران تلاش می‌کنم."
+        },
+        {
+          "id": "b",
+          "text_fa": "اگر نتیجه‌اش ارزش نداشته باشد، کنار می‌کشم."
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-F-06",
+      "instrument": "values",
+      "dimension": "initiative",
+      "stage": 4,
+      "text_fa": "وقتی مشکلی را می‌بینید که مسئول روشنی ندارد، چه می‌کنید؟",
+      "type": "forced_choice",
+      "options": [
+        {
+          "id": "a",
+          "text_fa": "خودم بررسی می‌کنم و راه‌حل پیشنهاد می‌دهم."
+        },
+        {
+          "id": "b",
+          "text_fa": "به مسئول مربوطه اطلاع می‌دهم و منتظر می‌مانم."
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-F-07",
+      "instrument": "values",
+      "dimension": "team_over_self",
+      "stage": 4,
+      "text_fa": "کدام گزینه را انتخاب می‌کنید؟",
+      "type": "forced_choice",
+      "options": [
+        {
+          "id": "a",
+          "text_fa": "تصمیمی که به نفع تیم است، حتی اگر منفعت شخصی‌ام کمتر شود."
+        },
+        {
+          "id": "b",
+          "text_fa": "تصمیمی که به رشد و منفعت خودم کمک بیشتری کند."
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-F-08",
+      "instrument": "values",
+      "dimension": "ownership",
+      "stage": 4,
+      "text_fa": "وقتی تیم به نتیجه مطلوب نمی‌رسد، کدام گزینه به شما نزدیک‌تر است؟",
+      "type": "forced_choice",
+      "options": [
+        {
+          "id": "a",
+          "text_fa": "سهم خودم را بازبینی می‌کنم و برای اصلاح قدم برمی‌دارم."
+        },
+        {
+          "id": "b",
+          "text_fa": "منتظر می‌مانم مسئول پروژه تصمیم بگیرد."
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-F-09",
+      "instrument": "values",
+      "dimension": "uncertainty_tolerance",
+      "stage": 4,
+      "text_fa": "در شرایط نامطمئن کدام را ترجیح می‌دهید؟",
+      "type": "forced_choice",
+      "options": [
+        {
+          "id": "a",
+          "text_fa": "زود تصمیم می‌گیرم و با بازخورد تنظیم می‌کنم."
+        },
+        {
+          "id": "b",
+          "text_fa": "تا روشن شدن همه ابهام‌ها تصمیم را عقب می‌اندازم."
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-F-10",
+      "instrument": "values",
+      "dimension": "delayed_gratification",
+      "stage": 4,
+      "text_fa": "کدام گزینه را انتخاب می‌کنید؟",
+      "type": "forced_choice",
+      "options": [
+        {
+          "id": "a",
+          "text_fa": "شش ماه روی مهارتی سخت کار کنم تا در آینده اثرش را ببینم."
+        },
+        {
+          "id": "b",
+          "text_fa": "روی کاری تمرکز کنم که نتیجه‌اش را زود می‌بینم."
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-F-11",
+      "instrument": "values",
+      "dimension": "transparency",
+      "stage": 4,
+      "text_fa": "در جلسه گزارش‌دهی، کدام گزینه را می‌گویید؟",
+      "type": "forced_choice",
+      "options": [
+        {
+          "id": "a",
+          "text_fa": "وضعیت واقعی را می‌گویم، حتی اگر بخشی از کار عقب است."
+        },
+        {
+          "id": "b",
+          "text_fa": "بیشتر روی پیشرفت‌ها تمرکز می‌کنم تا تیم روحیه بگیرد."
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-F-12",
+      "instrument": "values",
+      "dimension": "self_direction",
+      "stage": 4,
+      "text_fa": "کدام حالت را ترجیح می‌دهید؟",
+      "type": "forced_choice",
+      "options": [
+        {
+          "id": "a",
+          "text_fa": "آزادی عمل در انتخاب روش‌ها، همراه با مسئولیت روشن."
+        },
+        {
+          "id": "b",
+          "text_fa": "دستورالعمل‌های دقیق که احتمال خطا را کم می‌کند."
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-E-01",
+      "instrument": "values",
+      "dimension": "partnership_expectations",
+      "stage": 4,
+      "text_fa": "از یک همکاری خوب چه انتظاری دارید؟",
+      "type": "text",
+      "options": [],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-E-02",
+      "instrument": "values",
+      "dimension": "partnership_expectations",
+      "stage": 4,
+      "text_fa": "مهم‌ترین چیزی که می‌خواهید در شش ماه آینده یاد بگیرید چیست؟",
+      "type": "text",
+      "options": [],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-E-03",
+      "instrument": "values",
+      "dimension": "partnership_expectations",
+      "stage": 4,
+      "text_fa": "در چه شرایطی بهترین عملکرد را دارید؟",
+      "type": "text",
+      "options": [],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "VL-E-04",
+      "instrument": "values",
+      "dimension": "partnership_expectations",
+      "stage": 4,
+      "text_fa": "چه چیزی باعث می‌شود از کارتان رضایت داشته باشید؟",
+      "type": "text",
+      "options": [],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    }
+  ]
+}

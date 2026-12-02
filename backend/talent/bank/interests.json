@@ -1,0 +1,1093 @@
+{
+  "bank_version": "1.0.0",
+  "items": [
+    {
+      "id": "IN-R-01",
+      "instrument": "interests",
+      "dimension": "riasec_R",
+      "stage": 5,
+      "text_fa": "دست‌کم گرفتن و تعمیر چیزی که خراب شده را دوست دارم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-02",
+      "instrument": "interests",
+      "dimension": "riasec_R",
+      "stage": 5,
+      "text_fa": "یاد گرفتن کار با ماشین یا ابزار فنی برایم جذاب است.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-03",
+      "instrument": "interests",
+      "dimension": "riasec_R",
+      "stage": 5,
+      "text_fa": "ترجیح می‌دهم مسئله‌ای را عملی حل کنم تا اینکه فقط درباره‌اش بخوانم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-04",
+      "instrument": "interests",
+      "dimension": "riasec_R",
+      "stage": 5,
+      "text_fa": "کار میدانی، حتی با شرایط سخت، برایم جذاب‌تر از کار پشت میز است.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-05",
+      "instrument": "interests",
+      "dimension": "riasec_I",
+      "stage": 5,
+      "text_fa": "داده‌های خام را بررسی می‌کنم تا الگویی پیدا کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-06",
+      "instrument": "interests",
+      "dimension": "riasec_I",
+      "stage": 5,
+      "text_fa": "برای پاسخ به یک سؤال، حاضر به طراحی و اجرای آزمایش هستم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-07",
+      "instrument": "interests",
+      "dimension": "riasec_I",
+      "stage": 5,
+      "text_fa": "مقاله یا گزارش علمی بخوانم و یافته‌ها را نقد کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-08",
+      "instrument": "interests",
+      "dimension": "riasec_I",
+      "stage": 5,
+      "text_fa": "ساعت‌ها روی یک مسئله منطقی سخت کار کنم تا حلش کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-09",
+      "instrument": "interests",
+      "dimension": "riasec_A",
+      "stage": 5,
+      "text_fa": "محتوای تصویری یا نوشتاری خلاقانه بسازم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-10",
+      "instrument": "interests",
+      "dimension": "riasec_A",
+      "stage": 5,
+      "text_fa": "رنگ، فرم و ترکیب بصری را طراحی کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-11",
+      "instrument": "interests",
+      "dimension": "riasec_A",
+      "stage": 5,
+      "text_fa": "داستان یا روایت تازه‌ای درباره یک موضوع بسازم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-12",
+      "instrument": "interests",
+      "dimension": "riasec_A",
+      "stage": 5,
+      "text_fa": "در کارهای هنری مثل موسیقی یا نمایش مشارکت کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-13",
+      "instrument": "interests",
+      "dimension": "riasec_S",
+      "stage": 5,
+      "text_fa": "مطلبی را به کسی آموزش دهم تا واقعاً یاد بگیرد.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-14",
+      "instrument": "interests",
+      "dimension": "riasec_S",
+      "stage": 5,
+      "text_fa": "به کسی که با مشکلی روبه‌روست کمک کنم، حتی اگر وقت بگیرد.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-15",
+      "instrument": "interests",
+      "dimension": "riasec_S",
+      "stage": 5,
+      "text_fa": "در تیم کار کنم و به هم‌تیمی‌ها انرژی بدهم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-16",
+      "instrument": "interests",
+      "dimension": "riasec_S",
+      "stage": 5,
+      "text_fa": "در فعالیت‌های داوطلبانه و اجتماعی مشارکت کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-17",
+      "instrument": "interests",
+      "dimension": "riasec_E",
+      "stage": 5,
+      "text_fa": "دیگران را برای یک ایده متقاعد کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-18",
+      "instrument": "interests",
+      "dimension": "riasec_E",
+      "stage": 5,
+      "text_fa": "رهبری یک تیم یا پروژه را بر عهده بگیرم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-19",
+      "instrument": "interests",
+      "dimension": "riasec_E",
+      "stage": 5,
+      "text_fa": "در جلسه ارائه کنم و نظر جمع را همراه کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-20",
+      "instrument": "interests",
+      "dimension": "riasec_E",
+      "stage": 5,
+      "text_fa": "کار تازه‌ای راه بیندازم یا کسب‌وکاری بسازم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-21",
+      "instrument": "interests",
+      "dimension": "riasec_C",
+      "stage": 5,
+      "text_fa": "اطلاعات و فایل‌ها را مرتب و سازمان‌دهی کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-22",
+      "instrument": "interests",
+      "dimension": "riasec_C",
+      "stage": 5,
+      "text_fa": "گزارش و جدول دقیق تهیه کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-23",
+      "instrument": "interests",
+      "dimension": "riasec_C",
+      "stage": 5,
+      "text_fa": "بر اساس رویه‌های روشن و مرحله‌به‌مرحله کار کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-R-24",
+      "instrument": "interests",
+      "dimension": "riasec_C",
+      "stage": 5,
+      "text_fa": "با ابزار یا نرم‌افزار، داده‌ها را مدیریت کنم.",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً علاقه‌ای ندارم"
+        },
+        {
+          "id": 2,
+          "text_fa": "بی‌تفاوت"
+        },
+        {
+          "id": 3,
+          "text_fa": "تا حدودی علاقه دارم"
+        },
+        {
+          "id": 4,
+          "text_fa": "زیاد"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار زیاد"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-M-01",
+      "instrument": "interests",
+      "dimension": "motivation",
+      "stage": 5,
+      "text_fa": "استقلال در تصمیم‌گیری چقدر برای شما مهم است؟",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً مهم نیست"
+        },
+        {
+          "id": 2,
+          "text_fa": "کم‌اهمیت است"
+        },
+        {
+          "id": 3,
+          "text_fa": "متوسط است"
+        },
+        {
+          "id": 4,
+          "text_fa": "مهم است"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار مهم است"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-M-02",
+      "instrument": "interests",
+      "dimension": "motivation",
+      "stage": 5,
+      "text_fa": "فرصت یادگیری و تسلط بر مهارت تازه چقدر برای شما مهم است؟",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً مهم نیست"
+        },
+        {
+          "id": 2,
+          "text_fa": "کم‌اهمیت است"
+        },
+        {
+          "id": 3,
+          "text_fa": "متوسط است"
+        },
+        {
+          "id": 4,
+          "text_fa": "مهم است"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار مهم است"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-M-03",
+      "instrument": "interests",
+      "dimension": "motivation",
+      "stage": 5,
+      "text_fa": "احساس هدفمندی در کار چقدر برای شما مهم است؟",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً مهم نیست"
+        },
+        {
+          "id": 2,
+          "text_fa": "کم‌اهمیت است"
+        },
+        {
+          "id": 3,
+          "text_fa": "متوسط است"
+        },
+        {
+          "id": 4,
+          "text_fa": "مهم است"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار مهم است"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-M-04",
+      "instrument": "interests",
+      "dimension": "motivation",
+      "stage": 5,
+      "text_fa": "درآمد مناسب و عادلانه چقدر برای شما مهم است؟",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً مهم نیست"
+        },
+        {
+          "id": 2,
+          "text_fa": "کم‌اهمیت است"
+        },
+        {
+          "id": 3,
+          "text_fa": "متوسط است"
+        },
+        {
+          "id": 4,
+          "text_fa": "مهم است"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار مهم است"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-M-05",
+      "instrument": "interests",
+      "dimension": "motivation",
+      "stage": 5,
+      "text_fa": "دیده شدن و قدردانی از تلاش چقدر برای شما مهم است؟",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً مهم نیست"
+        },
+        {
+          "id": 2,
+          "text_fa": "کم‌اهمیت است"
+        },
+        {
+          "id": 3,
+          "text_fa": "متوسط است"
+        },
+        {
+          "id": 4,
+          "text_fa": "مهم است"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار مهم است"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-M-06",
+      "instrument": "interests",
+      "dimension": "motivation",
+      "stage": 5,
+      "text_fa": "ثبات و امنیت شغلی چقدر برای شما مهم است؟",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً مهم نیست"
+        },
+        {
+          "id": 2,
+          "text_fa": "کم‌اهمیت است"
+        },
+        {
+          "id": 3,
+          "text_fa": "متوسط است"
+        },
+        {
+          "id": 4,
+          "text_fa": "مهم است"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار مهم است"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-M-07",
+      "instrument": "interests",
+      "dimension": "motivation",
+      "stage": 5,
+      "text_fa": "فرصت خلاقیت و تجربه‌های تازه چقدر برای شما مهم است؟",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً مهم نیست"
+        },
+        {
+          "id": 2,
+          "text_fa": "کم‌اهمیت است"
+        },
+        {
+          "id": 3,
+          "text_fa": "متوسط است"
+        },
+        {
+          "id": 4,
+          "text_fa": "مهم است"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار مهم است"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    },
+    {
+      "id": "IN-M-08",
+      "instrument": "interests",
+      "dimension": "motivation",
+      "stage": 5,
+      "text_fa": "اثر مثبت و ملموس کار بر دیگران چقدر برای شما مهم است؟",
+      "type": "likert",
+      "options": [
+        {
+          "id": 1,
+          "text_fa": "اصلاً مهم نیست"
+        },
+        {
+          "id": 2,
+          "text_fa": "کم‌اهمیت است"
+        },
+        {
+          "id": 3,
+          "text_fa": "متوسط است"
+        },
+        {
+          "id": 4,
+          "text_fa": "مهم است"
+        },
+        {
+          "id": 5,
+          "text_fa": "بسیار مهم است"
+        }
+      ],
+      "reverse": false,
+      "keys": {},
+      "required": true,
+      "version": "1.0.0"
+    }
+  ]
+}

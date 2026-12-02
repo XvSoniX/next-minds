@@ -5,6 +5,7 @@ import { Phone, Mail, ShieldCheck, MapPin, Globe, Sparkles, ArrowUpRight } from 
 import { BrandMark } from './BrandMark';
 import { siteConfigApi } from '../api';
 import type { SiteConfig } from '../api/types';
+import { MindCompassMark } from './MindCompassMark';
 
 export const Footer: React.FC = () => {
   const { t } = useTranslation();
@@ -44,6 +45,21 @@ export const Footer: React.FC = () => {
                 </span>
               </div>
             </div>
+
+            <Link
+              to={`/${lang}/join`}
+              className="inline-flex items-center gap-3 rounded-2xl border border-purple-200/80 dark:border-purple-500/25 bg-white/80 dark:bg-[#140E2B]/70 px-3 py-2 hover:border-purple-400 dark:hover:border-violet-400 transition-colors"
+            >
+              <MindCompassMark size={34} />
+              <span className="flex flex-col text-start leading-tight">
+                <span className="text-sm font-bold text-slate-900 dark:text-white">
+                  Mind<span className="text-purple-600 dark:text-violet-300">Compass</span>
+                </span>
+                <span className="text-[11px] text-slate-500 dark:text-slate-400 font-body">
+                  {lang === 'fa' ? 'ارزیابی استعداد و علاقه‌مندی' : 'Talent & interest assessment'}
+                </span>
+              </span>
+            </Link>
             
             <p className="text-slate-600 dark:text-slate-300 leading-relaxed font-body text-xs sm:text-sm max-w-sm">
               {t('about.description')}
@@ -90,6 +106,11 @@ export const Footer: React.FC = () => {
               <li>
                 <Link to={`/${lang}/hackathon`} className="hover:text-sky-600 dark:hover:text-cyan-400 text-slate-600 dark:text-slate-300 transition-colors inline-flex items-center gap-1">
                   <span>{t('nav.hackathon')}</span>
+                </Link>
+              </li>
+              <li>
+                <Link to={`/${lang}/join`} className="hover:text-sky-600 dark:hover:text-cyan-400 text-slate-600 dark:text-slate-300 transition-colors inline-flex items-center gap-1">
+                  <span>{lang === 'fa' ? 'همکاری با ما' : 'Join NextMinds'}</span>
                 </Link>
               </li>
               <li>
@@ -165,6 +186,14 @@ export const Footer: React.FC = () => {
         {/* Bottom copyright line */}
         <div className="mt-14 pt-8 border-t border-purple-500/20 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400 font-body">
           <p>© {currentYear} {t('contact.rights')}</p>
+          <div
+            className="flex items-center justify-center rounded-xl bg-white px-3 py-2 shadow-sm"
+            aria-label={lang === 'fa' ? 'نماد اعتماد الکترونیکی' : 'E-commerce trust seal'}
+            dangerouslySetInnerHTML={{
+              __html:
+                "<a referrerpolicy='origin' target='_blank' href='https://trustseal.enamad.ir/?id=8803499&Code=DztazBLzKDxz8C0oV97diTKrVRKIhvZ6'><img referrerpolicy='origin' src='https://trustseal.enamad.ir/logo.aspx?id=8803499&Code=DztazBLzKDxz8C0oV97diTKrVRKIhvZ6' alt='' style='cursor:pointer' code='DztazBLzKDxz8C0oV97diTKrVRKIhvZ6'></a>",
+            }}
+          />
           <div className="flex items-center gap-4 text-slate-400 font-mono">
             <span>Takapoo Garan Sepehr Mana (NextMinds)</span>
             <a href="https://nextminds.ir" target="_blank" rel="noreferrer" className="text-cyan-400 hover:underline inline-flex items-center gap-0.5">
