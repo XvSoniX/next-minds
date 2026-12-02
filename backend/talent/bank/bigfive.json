@@ -6,7 +6,7 @@
       "instrument": "bigfive",
       "dimension": "big5_openness",
       "stage": 1,
-      "text_fa": "از ایده‌های تازه و متفاوت لذت می‌برم.",
+      "text_fa": "وقتی ایده‌ای با تجربه من نمی‌خواند، پیش از رد کردن آن را آزمایش می‌کنم.",
       "type": "likert",
       "options": [
         {
@@ -40,7 +40,7 @@
       "instrument": "bigfive",
       "dimension": "big5_openness",
       "stage": 1,
-      "text_fa": "به موضوع‌های متنوع و ناآشنا کنجکاو هستم.",
+      "text_fa": "حاضرم برای یادگیری چیزی تازه، در جمع تازه‌کار و کند به نظر برسم.",
       "type": "likert",
       "options": [
         {
@@ -74,7 +74,7 @@
       "instrument": "bigfive",
       "dimension": "big5_openness",
       "stage": 1,
-      "text_fa": "دوست دارم مسائل را از زوایای تازه بررسی کنم.",
+      "text_fa": "از مسئله‌هایی که راه‌حل روشنی ندارند بیشتر یاد می‌گیرم تا از مسئله‌های تکراری.",
       "type": "likert",
       "options": [
         {
@@ -108,7 +108,7 @@
       "instrument": "bigfive",
       "dimension": "big5_openness",
       "stage": 1,
-      "text_fa": "از هنر، موسیقی یا ادبیات الهام می‌گیرم.",
+      "text_fa": "در بحث، نظر مخالف را جدی می‌گیرم حتی وقتی مطمئنم خودم درست می‌گویم.",
       "type": "likert",
       "options": [
         {
@@ -142,7 +142,7 @@
       "instrument": "bigfive",
       "dimension": "big5_openness",
       "stage": 1,
-      "text_fa": "به‌سرعت با روش‌ها و ابزارهای جدید خو می‌گیرم.",
+      "text_fa": "وقتی ابزار یا روش تازه‌ای وارد کار می‌شود، خودم پیش‌قدم یادگیری می‌شوم.",
       "type": "likert",
       "options": [
         {
@@ -176,7 +176,7 @@
       "instrument": "bigfive",
       "dimension": "big5_openness",
       "stage": 1,
-      "text_fa": "ترجیح می‌دهم به جای روش‌های تکراری، راه‌حل تازه بیازمایم.",
+      "text_fa": "وقتی برنامه‌ای که ماه‌ها رویش کار کرده‌ام تغییر کند، سخت می‌توانم خودم را تطبیق دهم.",
       "type": "likert",
       "options": [
         {
@@ -200,7 +200,7 @@
           "text_fa": "کاملاً موافقم"
         }
       ],
-      "reverse": false,
+      "reverse": true,
       "keys": {},
       "required": true,
       "version": "1.0.0"
@@ -210,7 +210,7 @@
       "instrument": "bigfive",
       "dimension": "big5_conscientiousness",
       "stage": 1,
-      "text_fa": "کارهایم را با نظم و برنامه‌ریزی پیش می‌برم.",
+      "text_fa": "کارهای مهم را پیش از رسیدن مهلت تمام می‌کنم، حتی اگر کسی پیگیری نکند.",
       "type": "likert",
       "options": [
         {
@@ -244,7 +244,7 @@
       "instrument": "bigfive",
       "dimension": "big5_conscientiousness",
       "stage": 1,
-      "text_fa": "به وعده‌هایی که می‌دهم پایبند می‌مانم.",
+      "text_fa": "اگر بفهمم وعده‌ام قابل انجام نیست، زودتر اطلاع می‌دهم تا در آخرین لحظه.",
       "type": "likert",
       "options": [
         {
@@ -278,7 +278,7 @@
       "instrument": "bigfive",
       "dimension": "big5_conscientiousness",
       "stage": 1,
-      "text_fa": "تا کار را کامل نکنم، رهایش نمی‌کنم.",
+      "text_fa": "کارهای خسته‌کننده و تکراری را هم تا انتها با همان دقت انجام می‌دهم.",
       "type": "likert",
       "options": [
         {
@@ -312,7 +312,7 @@
       "instrument": "bigfive",
       "dimension": "big5_conscientiousness",
       "stage": 1,
-      "text_fa": "جزئیات کار را با دقت بررسی می‌کنم.",
+      "text_fa": "پیش از تحویل کار، آن را یک بار با چشم کسی که قرار است استفاده کند بررسی می‌کنم.",
       "type": "likert",
       "options": [
         {
@@ -346,7 +346,7 @@
       "instrument": "bigfive",
       "dimension": "big5_conscientiousness",
       "stage": 1,
-      "text_fa": "برای رسیدن به هدف، برنامه بلندمدت دارم.",
+      "text_fa": "برای کارهای بلندمدت برنامه می‌نویسم و در مسیر آن را بازبینی می‌کنم.",
       "type": "likert",
       "options": [
         {
@@ -380,7 +380,7 @@
       "instrument": "bigfive",
       "dimension": "big5_conscientiousness",
       "stage": 1,
-      "text_fa": "کارها را به‌موقع و بدون عقب‌افتادگی تحویل می‌دهم.",
+      "text_fa": "اگر کارها زیاد شوند، معمولاً جزئیات را رها می‌کنم تا فقط تمام شود.",
       "type": "likert",
       "options": [
         {
@@ -404,7 +404,7 @@
           "text_fa": "کاملاً موافقم"
         }
       ],
-      "reverse": false,
+      "reverse": true,
       "keys": {},
       "required": true,
       "version": "1.0.0"
@@ -414,7 +414,7 @@
       "instrument": "bigfive",
       "dimension": "big5_extraversion",
       "stage": 1,
-      "text_fa": "در جمع‌های تازه زود با دیگران گرم می‌گیرم.",
+      "text_fa": "در جمعی که کسی را نمی‌شناسم، خودم شروع‌کننده گفت‌وگو می‌شوم.",
       "type": "likert",
       "options": [
         {
@@ -448,7 +448,7 @@
       "instrument": "bigfive",
       "dimension": "big5_extraversion",
       "stage": 1,
-      "text_fa": "دوست دارم در گروه، نقش فعال و پرانرژی داشته باشم.",
+      "text_fa": "در جلسه‌ای که بحث گیر کرده، حاضرم هدایت گفت‌وگو را بر عهده بگیرم.",
       "type": "likert",
       "options": [
         {
@@ -482,7 +482,7 @@
       "instrument": "bigfive",
       "dimension": "big5_extraversion",
       "stage": 1,
-      "text_fa": "صحبت کردن در جمع برایم آسان است.",
+      "text_fa": "وقتی نگرانی‌ام را در جمع مطرح می‌کنم، راحت‌تر به نتیجه می‌رسیم.",
       "type": "likert",
       "options": [
         {
@@ -516,7 +516,7 @@
       "instrument": "bigfive",
       "dimension": "big5_extraversion",
       "stage": 1,
-      "text_fa": "معمولاً آغازکننده گفت‌وگو هستم.",
+      "text_fa": "ترجیح می‌دهم در جلسه‌ها بیشتر گوش کنم تا اینکه نظر بدهم.",
       "type": "likert",
       "options": [
         {
@@ -540,7 +540,7 @@
           "text_fa": "کاملاً موافقم"
         }
       ],
-      "reverse": false,
+      "reverse": true,
       "keys": {},
       "required": true,
       "version": "1.0.0"
@@ -550,7 +550,7 @@
       "instrument": "bigfive",
       "dimension": "big5_extraversion",
       "stage": 1,
-      "text_fa": "در محیط‌های شلوغ و پرتعامل احساس خوبی دارم.",
+      "text_fa": "در محیط‌های پرتعامل و شلوغ، انرژی می‌گیرم و کارم را بهتر انجام می‌دهم.",
       "type": "likert",
       "options": [
         {
@@ -584,7 +584,7 @@
       "instrument": "bigfive",
       "dimension": "big5_extraversion",
       "stage": 1,
-      "text_fa": "احساسات و هیجانم را به‌راحتی بروز می‌دهم.",
+      "text_fa": "هیجان و علاقه‌ام را به‌راحتی با هم‌تیمی‌ها به اشتراک می‌گذارم.",
       "type": "likert",
       "options": [
         {
@@ -618,7 +618,7 @@
       "instrument": "bigfive",
       "dimension": "big5_agreeableness",
       "stage": 1,
-      "text_fa": "به احساسات دیگران توجه می‌کنم.",
+      "text_fa": "وقتی هم‌تیمی‌ام اشتباه می‌کند، پیش از قضاوت دنبال دلیل رفتارش می‌گردم.",
       "type": "likert",
       "options": [
         {
@@ -652,7 +652,7 @@
       "instrument": "bigfive",
       "dimension": "big5_agreeableness",
       "stage": 1,
-      "text_fa": "حاضرم برای کمک به هم‌تیمی‌ها وقت بگذارم.",
+      "text_fa": "حاضرم بخشی از وقت خودم را صرف حل مشکل کسی کنم که به من مربوط نیست.",
       "type": "likert",
       "options": [
         {
@@ -686,7 +686,7 @@
       "instrument": "bigfive",
       "dimension": "big5_agreeableness",
       "stage": 1,
-      "text_fa": "با افرادی که با آن‌ها اختلاف دارم هم با احترام رفتار می‌کنم.",
+      "text_fa": "با کسی که با او اختلاف جدی دارم هم می‌توانم محترمانه همکاری کنم.",
       "type": "likert",
       "options": [
         {
@@ -720,7 +720,7 @@
       "instrument": "bigfive",
       "dimension": "big5_agreeableness",
       "stage": 1,
-      "text_fa": "اعتماد به دیگران را نقطه شروع همکاری می‌دانم.",
+      "text_fa": "در تیم، پیش از پیشنهاد راه‌حل، مطمئن می‌شوم همه حرفشان را زده‌اند.",
       "type": "likert",
       "options": [
         {
@@ -754,7 +754,7 @@
       "instrument": "bigfive",
       "dimension": "big5_agreeableness",
       "stage": 1,
-      "text_fa": "پیش از قضاوت، حرف طرف مقابل را کامل می‌شنوم.",
+      "text_fa": "اگر برای رسیدن به هدف تیم لازم باشد، از خواسته خودم می‌گذرم.",
       "type": "likert",
       "options": [
         {
@@ -788,7 +788,7 @@
       "instrument": "bigfive",
       "dimension": "big5_agreeableness",
       "stage": 1,
-      "text_fa": "از همکاری در کارهای گروهی لذت می‌برم.",
+      "text_fa": "وقتی کسی از من انتقاد می‌کند، اول به دفاع از خودم فکر می‌کنم.",
       "type": "likert",
       "options": [
         {
@@ -812,7 +812,7 @@
           "text_fa": "کاملاً موافقم"
         }
       ],
-      "reverse": false,
+      "reverse": true,
       "keys": {},
       "required": true,
       "version": "1.0.0"
@@ -856,7 +856,7 @@
       "instrument": "bigfive",
       "dimension": "big5_emotional_stability",
       "stage": 1,
-      "text_fa": "در موقعیت‌های پرتنش آرامشم را حفظ می‌کنم.",
+      "text_fa": "در موقعیت‌های پرتنش، تصمیم‌هایم را آرام و مرحله‌به‌مرحله می‌گیرم.",
       "type": "likert",
       "options": [
         {
@@ -890,7 +890,7 @@
       "instrument": "bigfive",
       "dimension": "big5_emotional_stability",
       "stage": 1,
-      "text_fa": "زود عصبانی می‌شوم.",
+      "text_fa": "وقتی کار خوب پیش نمی‌رود، زود عصبانی می‌شوم.",
       "type": "likert",
       "options": [
         {
@@ -924,7 +924,7 @@
       "instrument": "bigfive",
       "dimension": "big5_emotional_stability",
       "stage": 1,
-      "text_fa": "پس از موفقیت‌های کوچک، به مسیرم امیدوارتر می‌شوم.",
+      "text_fa": "بعد از یک ناکامی جدی، در همان روز می‌توانم به کار برگردم.",
       "type": "likert",
       "options": [
         {
@@ -958,7 +958,7 @@
       "instrument": "bigfive",
       "dimension": "big5_emotional_stability",
       "stage": 1,
-      "text_fa": "به‌سختی می‌توانم نگرانی‌هایم را کنار بگذارم.",
+      "text_fa": "به‌سختی می‌توانم نگرانی‌های کاری را بعد از ساعت کار کنار بگذارم.",
       "type": "likert",
       "options": [
         {
@@ -992,7 +992,7 @@
       "instrument": "bigfive",
       "dimension": "big5_emotional_stability",
       "stage": 1,
-      "text_fa": "بعد از ناکامی، به‌سرعت به حالت عادی برمی‌گردم.",
+      "text_fa": "حتی وقتی همه‌چیز به‌هم می‌ریزد، می‌توانم روی مهم‌ترین کارم تمرکز کنم.",
       "type": "likert",
       "options": [
         {

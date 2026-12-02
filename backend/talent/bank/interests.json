@@ -6,7 +6,7 @@
       "instrument": "interests",
       "dimension": "riasec_R",
       "stage": 5,
-      "text_fa": "درست کردن و سرهم‌بندی وسایل و تجهیزات را دوست دارم.",
+      "text_fa": "دست‌کم گرفتن و تعمیر چیزی که خراب شده را دوست دارم.",
       "type": "likert",
       "options": [
         {
@@ -40,7 +40,7 @@
       "instrument": "interests",
       "dimension": "riasec_R",
       "stage": 5,
-      "text_fa": "کار با ابزار و ماشین‌آلات برایم جذاب است.",
+      "text_fa": "یاد گرفتن کار با ماشین یا ابزار فنی برایم جذاب است.",
       "type": "likert",
       "options": [
         {
@@ -74,7 +74,7 @@
       "instrument": "interests",
       "dimension": "riasec_R",
       "stage": 5,
-      "text_fa": "دوست دارم مشکل فنی یک دستگاه را با دست‌های خودم برطرف کنم.",
+      "text_fa": "ترجیح می‌دهم مسئله‌ای را عملی حل کنم تا اینکه فقط درباره‌اش بخوانم.",
       "type": "likert",
       "options": [
         {
@@ -108,7 +108,7 @@
       "instrument": "interests",
       "dimension": "riasec_R",
       "stage": 5,
-      "text_fa": "کار عملی و میدانی را به کار پشت میز ترجیح می‌دهم.",
+      "text_fa": "کار میدانی، حتی با شرایط سخت، برایم جذاب‌تر از کار پشت میز است.",
       "type": "likert",
       "options": [
         {
@@ -142,7 +142,7 @@
       "instrument": "interests",
       "dimension": "riasec_I",
       "stage": 5,
-      "text_fa": "داده‌ها را بررسی کنم تا الگو یا رابطه‌ای پیدا کنم.",
+      "text_fa": "داده‌های خام را بررسی می‌کنم تا الگویی پیدا کنم.",
       "type": "likert",
       "options": [
         {
@@ -176,7 +176,7 @@
       "instrument": "interests",
       "dimension": "riasec_I",
       "stage": 5,
-      "text_fa": "درباره یک پدیده سؤال بپرسم و برای پاسخ آزمایش کنم.",
+      "text_fa": "برای پاسخ به یک سؤال، حاضر به طراحی و اجرای آزمایش هستم.",
       "type": "likert",
       "options": [
         {
@@ -210,7 +210,7 @@
       "instrument": "interests",
       "dimension": "riasec_I",
       "stage": 5,
-      "text_fa": "مقاله و منبع علمی بخوانم و یافته‌ها را تحلیل کنم.",
+      "text_fa": "مقاله یا گزارش علمی بخوانم و یافته‌ها را نقد کنم.",
       "type": "likert",
       "options": [
         {
@@ -244,7 +244,7 @@
       "instrument": "interests",
       "dimension": "riasec_I",
       "stage": 5,
-      "text_fa": "معما و مسئله منطقی حل کنم.",
+      "text_fa": "ساعت‌ها روی یک مسئله منطقی سخت کار کنم تا حلش کنم.",
       "type": "likert",
       "options": [
         {
@@ -414,7 +414,7 @@
       "instrument": "interests",
       "dimension": "riasec_S",
       "stage": 5,
-      "text_fa": "مطلبی را به دیگران آموزش دهم.",
+      "text_fa": "مطلبی را به کسی آموزش دهم تا واقعاً یاد بگیرد.",
       "type": "likert",
       "options": [
         {
@@ -448,7 +448,7 @@
       "instrument": "interests",
       "dimension": "riasec_S",
       "stage": 5,
-      "text_fa": "به کسی که با مشکلی روبه‌روست کمک کنم.",
+      "text_fa": "به کسی که با مشکلی روبه‌روست کمک کنم، حتی اگر وقت بگیرد.",
       "type": "likert",
       "options": [
         {

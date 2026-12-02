@@ -1,4 +1,3 @@
-@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Geist:wght@300;400;500;600;700;800&display=swap');
 @import "vazirmatn/Vazirmatn-font-face.css";
 @import "sahel-font/dist/font-face.css";
 @import "tailwindcss";
@@ -9,22 +8,30 @@
 @custom-variant dark (&:where(.dark, .dark *));
 
 /* -------------------------------------------------------------
-   Typography: Peyda / Dana / Vazirmatn + Space Grotesk
+   Typography: Sahel / Vazirmatn for Persian, self-hosted Latin faces.
+   The fonts are bundled locally so the site renders identically on the
+   local machine and on the server, without calling Google Fonts.
 ------------------------------------------------------------- */
+/* Variable Latin faces (single file per family, full weight axis). */
 @font-face {
-  font-family: 'Peyda';
-  src: url('/fonts/peyda.woff2') format('woff2'),
-       url('/fonts/peyda.woff') format('woff');
+  font-family: 'Space Grotesk';
+  src: url('/fonts/space-grotesk-var.woff2') format('woff2');
   font-weight: 300 800;
+  font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'Dana';
-  src: url('/fonts/dana.woff2') format('woff2'),
-       url('/fonts/dana.woff') format('woff');
-  font-weight: 300 900;
+  font-family: 'Plus Jakarta Sans';
+  src: url('/fonts/plus-jakarta-sans-var.woff2') format('woff2');
+  font-weight: 300 800;
+  font-style: normal;
   font-display: swap;
+}
+
+@theme {
+  --font-sans: 'Sahel', 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --default-font-family: 'Sahel', 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
 
 :root {
@@ -49,8 +56,8 @@
   --text-secondary: #475569;
   --text-muted: #64748B;
 
-  --font-persian: 'Sahel', 'Peyda', 'Vazirmatn', -apple-system, BlinkMacSystemFont, sans-serif;
-  --font-en: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+  --font-persian: 'Sahel', 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-en: 'Space Grotesk', 'Plus Jakarta Sans', 'Sahel', 'Vazirmatn', sans-serif;
 }
 
 html.dark {

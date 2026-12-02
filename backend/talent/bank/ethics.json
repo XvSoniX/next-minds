@@ -40,7 +40,7 @@
       "instrument": "ethics",
       "dimension": "honesty_humility",
       "stage": 2,
-      "text_fa": "اشتباه‌هایم را می‌پذیرم و پنهانشان نمی‌کنم.",
+      "text_fa": "اشتباهم را زودتر از آنکه کسی کشف کند اعلام می‌کنم.",
       "type": "likert",
       "options": [
         {
@@ -74,7 +74,7 @@
       "instrument": "ethics",
       "dimension": "honesty_humility",
       "stage": 2,
-      "text_fa": "به دیگران همان اندازه احترام می‌گذارم که به خودم.",
+      "text_fa": "با کسی که از او خوشم نمی‌آید هم منصفانه رفتار می‌کنم.",
       "type": "likert",
       "options": [
         {
@@ -132,7 +132,7 @@
           "text_fa": "کاملاً موافقم"
         }
       ],
-      "reverse": false,
+      "reverse": true,
       "keys": {},
       "required": true,
       "version": "1.0.0"
@@ -142,7 +142,7 @@
       "instrument": "ethics",
       "dimension": "honesty_humility",
       "stage": 2,
-      "text_fa": "به قوانین پایبند می‌مانم، حتی وقتی نفع من چیز دیگری می‌گوید.",
+      "text_fa": "قوانین را حتی وقتی نفع من چیز دیگری می‌گوید رعایت می‌کنم.",
       "type": "likert",
       "options": [
         {
@@ -176,7 +176,7 @@
       "instrument": "ethics",
       "dimension": "honesty_humility",
       "stage": 2,
-      "text_fa": "دستاوردهای همکارانم را صادقانه تحسین می‌کنم.",
+      "text_fa": "دستاورد همکارم را صادقانه تحسین می‌کنم، حتی وقتی به نفع من نیست.",
       "type": "likert",
       "options": [
         {
@@ -210,7 +210,7 @@
       "instrument": "ethics",
       "dimension": "honesty_humility",
       "stage": 2,
-      "text_fa": "بدون اینکه کسی بپرسد، کار اشتباهم را تصحیح می‌کنم.",
+      "text_fa": "اگر بفهمم کار اشتباهی کرده‌ام، بدون اینکه کسی بپرسد اصلاحش می‌کنم.",
       "type": "likert",
       "options": [
         {
@@ -244,7 +244,7 @@
       "instrument": "ethics",
       "dimension": "honesty_humility",
       "stage": 2,
-      "text_fa": "ترجیح می‌دهم حقیقت تلخ را بگویم تا دروغ راحت.",
+      "text_fa": "حقیقت تلخ را می‌گویم، حتی اگر دروغ راحت‌تر باشد.",
       "type": "likert",
       "options": [
         {
@@ -278,7 +278,7 @@
       "instrument": "ethics",
       "dimension": "honesty_humility",
       "stage": 2,
-      "text_fa": "از اینکه به خاطر پول یا موقعیت اصولم را زیر پا بگذارم بیزارم.",
+      "text_fa": "برای پول یا موقعیت، اصولم را زیر پا نمی‌گذارم.",
       "type": "likert",
       "options": [
         {
@@ -312,7 +312,7 @@
       "instrument": "ethics",
       "dimension": "honesty_humility",
       "stage": 2,
-      "text_fa": "وقتی کسی به من اعتماد می‌کند، این اعتماد را پاس می‌دارم.",
+      "text_fa": "اعتمادی که کسی به من کرده را حتی در شرایط سخت پاس می‌دارم.",
       "type": "likert",
       "options": [
         {

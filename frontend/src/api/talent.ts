@@ -11,5 +11,5 @@ export const talentApi = {
   roles: async (token: string, role_choices: string[]) => (await apiClient.post('/api/v1/talent/roles/', { token, role_choices })).data,
   stage: async (stage: number, token: string) => (await apiClient.get<{ stage: number; items: PublicItem[] }>(`/api/v1/talent/stage/${stage}/`, { params: { token } })).data,
   answers: async (stage: number, token: string, answers: Array<{ item_id: string; value: unknown; time_ms: number }>, duration_s: number) => (await apiClient.post(`/api/v1/talent/stage/${stage}/answers/`, { token, answers, duration_s })).data,
-  submit: async (token: string) => (await apiClient.post<{ ok: boolean; message: string }>('/api/v1/talent/submit/', { token })).data,
+  submit: async (token: string, final_feedback = "") => (await apiClient.post<{ ok: boolean; message: string }>('/api/v1/talent/submit/', { token, final_feedback })).data,
 };

@@ -1,9 +1,17 @@
-# راهنمای افزودن فونت‌های رسمی دانا (Dana) و پیدا (Peyda)
+# فونت‌های NextMinds
 
-سیستم تایپوگرافی پروژه NextMinds به گونه‌ای پیکربندی شده است که در صورت قرار دادن فایل‌های فونت در این پوشه، به صورت خودکار فونت **Dana** برای عناوین/دکمه‌ها/ناوبری و فونت **Peyda** برای متن‌های بدنه و توضیحات لود می‌شوند:
+تایپوگرافی سایت به‌صورت کامل محلی (self-hosted) بارگذاری می‌شود و هیچ درخواستی به Google Fonts ارسال نمی‌کند؛ بنابراین روی لوکال‌هاست و سرور ایران یکسان نمایش داده می‌شود.
 
-فایل‌های مورد نیاز:
-- `dana.woff2` یا `dana.woff` (نسخه متغیر Variable یا وزن‌های Regular, Medium, Bold)
-- `peyda.woff2` یا `peyda.woff` (نسخه متغیر Variable یا وزن‌های Regular, Medium, SemiBold)
+- فارسی: **Sahel** (وزن‌های Light/Regular/Bold) و **Vazirmatn** به‌عنوان جایگزین، از بسته‌های npm داخل `node_modules` و از طریق `src/index.css` بارگذاری می‌شوند.
+- لاتین: **Space Grotesk** و **Plus Jakarta Sans** به‌صورت فایل متغیر در همین پوشه قرار دارند:
+  - `space-grotesk-var.woff2` (وزن ۳۰۰ تا ۸۰۰)
+  - `plus-jakarta-sans-var.woff2` (وزن ۳۰۰ تا ۸۰۰)
 
-تا زمانی که فایل‌ها در این پوشه قرار داده شوند، سیستم به صورت هوشمند و بدون اختلال از فونت استاندارد Vazirmatn به عنوان Fallback مطمئن استفاده می‌کند.
+متغیرهای CSS مربوطه در `src/index.css`:
+
+```css
+--font-persian: 'Sahel', 'Vazirmatn', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+--font-en: 'Space Grotesk', 'Plus Jakarta Sans', 'Sahel', 'Vazirmatn', sans-serif;
+```
+
+برای افزودن فونت فارسی اختصاصی (مثلاً Dana یا Peyda)، فایل `.woff2` را در همین پوشه بگذارید و یک قاعدهٔ `@font-face` با همان نام در `src/index.css` اضافه کنید، سپس نام آن را ابتدای `--font-persian` قرار دهید.

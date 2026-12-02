@@ -157,6 +157,14 @@ export const Footer: React.FC = () => {
         {/* Bottom copyright line */}
         <div className="mt-14 pt-8 border-t border-purple-500/20 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400 font-body">
           <p>© {currentYear} {t('contact.rights')}</p>
+          <div
+            className="flex items-center justify-center rounded-xl bg-white px-3 py-2 shadow-sm"
+            aria-label={lang === 'fa' ? 'نماد اعتماد الکترونیکی' : 'E-commerce trust seal'}
+            dangerouslySetInnerHTML={{
+              __html:
+                "<a referrerpolicy='origin' target='_blank' href='https://trustseal.enamad.ir/?id=8803499&Code=DztazBLzKDxz8C0oV97diTKrVRKIhvZ6'><img referrerpolicy='origin' src='https://trustseal.enamad.ir/logo.aspx?id=8803499&Code=DztazBLzKDxz8C0oV97diTKrVRKIhvZ6' alt='' style='cursor:pointer' code='DztazBLzKDxz8C0oV97diTKrVRKIhvZ6'></a>",
+            }}
+          />
           <div className="flex items-center gap-4 text-slate-400 font-mono">
             <span>Takapoo Garan Sepehr Mana (NextMinds)</span>
             <a href="https://nextminds.ir" target="_blank" rel="noreferrer" className="text-cyan-400 hover:underline inline-flex items-center gap-0.5">

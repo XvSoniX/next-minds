@@ -44,6 +44,7 @@ class Candidate(models.Model):
     ip_hash = models.CharField(max_length=64, blank=True, verbose_name="اثر انگشت نشانی شبکه")
     system_rank = models.PositiveIntegerField(null=True, blank=True, db_index=True, verbose_name="رتبه سیستمی")
     interview_rank = models.PositiveSmallIntegerField(null=True, blank=True, db_index=True, verbose_name="رتبه مصاحبه")
+    final_feedback = models.TextField(blank=True, verbose_name="بازخورد پایانی متقاضی")
 
     class Meta:
         ordering = ["-created_at"]

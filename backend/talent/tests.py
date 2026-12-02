@@ -194,3 +194,61 @@ class BankCopyTests(TestCase):
             payload = client.get(reverse("talent:stage", args=[stage]), {"token": token})
             self.assertEqual(payload.status_code, 200)
             self.assertNotIn("?", json.dumps(payload.json(), ensure_ascii=False), f"stage {stage} exposes placeholder text")
+
+
+class ValidityTests(TestCase):
+    def _items(self):
+        from .serializers import _all_items
+
+        return [item for item in _all_items() if item.get("instrument") == "validity"]
+
+    def test_role_specific_stage_items_are_served_and_accepted(self):
+        client = APIClient()
+        response = client.post(
+            reverse("talent:apply"),
+            {"first_name": "Candidate", "last_name": "Example", "phone": "+989121234567", "email": "stage6@example.com", "info_notice_accepted": True},
+            format="json",
+        )
+        token = response.json()["resume_token"]
+        client.post(reverse("talent:roles"), {"token": token, "role_choices": ["software_engineering_01"]}, format="json")
+        stage = client.get(reverse("talent:stage", args=[6]), {"token": token})
+        self.assertEqual(stage.status_code, 200)
+        items = stage.json()["items"]
+        self.assertTrue(any(item["id"].startswith("HS-QUIZ-SOFTWARE_ENGINEERING") for item in items))
+        rows = []
+        for item in items:
+            if item.get("type") in {"likert", "self_rating", "sjt", "mcq", "forced_choice"}:
+                rows.append({"item_id": item["id"], "value": item["options"][0]["id"], "time_ms": 5000})
+        saved = client.post(reverse("talent:answers", args=[6]), {"token": token, "answers": rows, "duration_s": 60}, format="json")
+        self.assertEqual(saved.status_code, 200, saved.content)
+
+    def test_straight_lining_and_absurd_claims_are_flagged(self):
+        items = self._items()
+        answers = {item["id"]: 5 for item in items}
+        for index in range(25):
+            answers[f"SYN-{index}"] = 5
+        items = items + [
+            {"id": f"SYN-{index}", "type": "likert", "instrument": "bigfive", "dimension": "big5_openness"}
+            for index in range(25)
+        ]
+        result = score_candidate(items, answers, get_bank())
+        flag_ids = {flag["id"] for flag in result["flags"]}
+        self.assertIn("straight_lining", flag_ids)
+        self.assertIn("impression_management", flag_ids)
+        self.assertIn("infrequency", flag_ids)
+        self.assertLess(result["scores"]["validity_index"], 60)
+        self.assertTrue(result["scores"]["needs_special_review"])
+
+    def test_thoughtful_answers_keep_validity_high(self):
+        items = self._items()
+        answers = {}
+        for index, item in enumerate(items):
+            answers[item["id"]] = 2 if index % 2 else 4
+        for index in range(25):
+            answers[f"SYN-{index}"] = 1 + (index % 5)
+        items = items + [
+            {"id": f"SYN-{index}", "type": "likert", "instrument": "bigfive", "dimension": "big5_openness"}
+            for index in range(25)
+        ]
+        result = score_candidate(items, answers, get_bank())
+        self.assertGreaterEqual(result["scores"]["validity_index"], 60)

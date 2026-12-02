@@ -37,7 +37,7 @@ class CandidateAdmin(admin.ModelAdmin):
     ordering = ["system_rank", "-submitted_at"]
     list_per_page = 50
     date_hierarchy = "submitted_at"
-    readonly_fields = ["id", "resume_token", "created_at", "updated_at", "submitted_at", "system_rank", "interview_rank", "ip_hash", "user_agent_hash"]
+    readonly_fields = ["id", "resume_token", "created_at", "updated_at", "submitted_at", "system_rank", "interview_rank", "ip_hash", "user_agent_hash", "final_feedback"]
     inlines = [RoleChoiceInline, ResultInline, InterviewInline]
 
     def get_queryset(self, request):

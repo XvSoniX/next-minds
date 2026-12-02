@@ -6,7 +6,7 @@
       "instrument": "values",
       "dimension": "ownership",
       "stage": 4,
-      "text_fa": "مسئولیت نتیجه کار تیمی را می‌پذیرم، حتی وقتی سهم من کوچک بوده است.",
+      "text_fa": "اگر نتیجه کار تیمی خراب شود، سهم خودم را در آن می‌پذیرم، حتی وقتی کسی از من نمی‌پرسد.",
       "type": "likert",
       "options": [
         {
@@ -74,7 +74,7 @@
       "instrument": "values",
       "dimension": "delayed_gratification",
       "stage": 4,
-      "text_fa": "حاضرم پاداش فوری را برای نتیجه بزرگ‌تر در آینده کنار بگذارم.",
+      "text_fa": "حاضرم پاداش فوری را کنار بگذارم تا نتیجه بزرگ‌تر در چند ماه آینده به دست آید.",
       "type": "likert",
       "options": [
         {
@@ -108,7 +108,7 @@
       "instrument": "values",
       "dimension": "transparency",
       "stage": 4,
-      "text_fa": "شفاف گفتن وضعیت واقعی کار، حتی وقتی خوشایند نیست، ارزشمند است.",
+      "text_fa": "وضعیت واقعی کار را حتی وقتی خوشایند نیست، شفاف می‌گویم.",
       "type": "likert",
       "options": [
         {
@@ -142,7 +142,7 @@
       "instrument": "values",
       "dimension": "self_direction",
       "stage": 4,
-      "text_fa": "دوست دارم خودم راه و روش کار را تعیین کنم.",
+      "text_fa": "دوست دارم خودم راه و روش کار را تعیین کنم و مسئولیتش را بپذیرم.",
       "type": "likert",
       "options": [
         {
@@ -176,7 +176,7 @@
       "instrument": "values",
       "dimension": "commitment",
       "stage": 4,
-      "text_fa": "اگر شرایط همراستا نباشد، به‌راحتی از تعهداتم عقب می‌کشم.",
+      "text_fa": "اگر شرایط سخت شود، به‌راحتی از تعهداتم عقب می‌کشم.",
       "type": "likert",
       "options": [
         {
@@ -244,7 +244,7 @@
       "instrument": "values",
       "dimension": "team_over_self",
       "stage": 4,
-      "text_fa": "منافع تیم را بر خواسته‌های فردی‌ام ترجیح می‌دهم.",
+      "text_fa": "منافع تیم را بر خواسته‌های فردی‌ام ترجیح می‌دهم، حتی وقتی ناراضی باشم.",
       "type": "likert",
       "options": [
         {
@@ -278,7 +278,7 @@
       "instrument": "values",
       "dimension": "learning",
       "stage": 4,
-      "text_fa": "یادگیری مستمر بخشی از کار من است، نه کاری جانبی.",
+      "text_fa": "یادگیری مستمر بخشی از کار من است، نه کاری که فقط وقت آزاد می‌طلبد.",
       "type": "likert",
       "options": [
         {
@@ -312,7 +312,7 @@
       "instrument": "values",
       "dimension": "communication",
       "stage": 4,
-      "text_fa": "به بازخورد صریح و زودهنگام اهمیت می‌دهم.",
+      "text_fa": "بازخورد صریح و زودهنگام را ترجیح می‌دهم، حتی اگر ناراحت‌کننده باشد.",
       "type": "likert",
       "options": [
         {

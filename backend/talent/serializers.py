@@ -40,8 +40,8 @@ def _all_items():
         except FileNotFoundError:
             continue
         items.extend(data.get("items", []))
-    role_ids = {role["id"] for role in get_bank()["roles"]["roles"]}
-    items.extend(item for item in get_bank()["roles"].get("items", []) if item.get("role_family") in role_ids)
+    family_ids = {family["id"] for family in get_bank()["roles"]["families"]}
+    items.extend(item for item in get_bank()["roles"].get("items", []) if item.get("role_family") in family_ids)
     unique = {}
     for item in items:
         unique.setdefault(item["id"], item)
@@ -147,7 +147,7 @@ class AnswersSerializer(serializers.Serializer):
         candidate = _candidate(attrs["token"])
         if candidate.status != Candidate.Status.DRAFT:
             raise ValidationError("این ارزیابی دیگر قابل ویرایش نیست.")
-        chosen = set(candidate.role_choices.values_list("role_id", flat=True))
+        chosen = _chosen_role_families(candidate)
         bank = {item["id"]: item for item in _all_items() if item.get("stage", 1) == stage}
         for answer in attrs["answers"]:
             item = bank.get(answer["item_id"])
@@ -210,6 +210,7 @@ class RoleChoiceSerializer(serializers.Serializer):
 
 class SubmitSerializer(serializers.Serializer):
     token = serializers.UUIDField()
+    final_feedback = serializers.CharField(max_length=4000, required=False, allow_blank=True)
 
     def validate(self, attrs):
         request = self.context.get("request")
@@ -223,6 +224,7 @@ class SubmitSerializer(serializers.Serializer):
             raise ValidationError("متقاضی در وضعیت قابل ویرایش نیست.")
         if not candidate.role_choices.exists():
             raise ValidationError({"detail": "پیش از ثبت، باید نقش‌های خود را انتخاب کنید."})
+        candidate.final_feedback = (validated_data.get("final_feedback") or "").strip()
         items = _all_items()
         answer_rows = list(candidate.answers.all())
         answers = {row.item_id: row.value for row in answer_rows}
@@ -237,12 +239,13 @@ class SubmitSerializer(serializers.Serializer):
             if row:
                 item["time_ms"] = row.time_ms
         from .scoring import score_candidate
-        result = score_candidate(active_items, answers, get_bank())
+        chosen_role_ids = list(candidate.role_choices.values_list("role_id", flat=True))
+        result = score_candidate(active_items, answers, get_bank(), chosen_roles=chosen_role_ids)
         from .models import Result
         Result.objects.update_or_create(candidate=candidate, defaults=result)
         candidate.status = Candidate.Status.SUBMITTED
         candidate.submitted_at = timezone.now()
-        candidate.save(update_fields=["status", "submitted_at", "updated_at"])
+        candidate.save(update_fields=["status", "submitted_at", "updated_at", "final_feedback"])
         from .ranking import update_system_ranks
         update_system_ranks()
         from django.core.mail import send_mail

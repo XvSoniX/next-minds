@@ -1,7 +1,121 @@
 {% extends "admin/base_site.html" %}
 {% block content %}
-<h1>{{ title }}</h1><p>{{ candidate.email }} — {{ candidate.phone }} — {{ candidate.get_status_display }}</p>
-<section><h2>رتبه‌ها</h2><p>رتبه سیستمی: {{ candidate.system_rank|default:"—" }} | رتبه مصاحبه: {{ candidate.interview_rank|default:"—" }}</p></section>
-{% if report %}<section><h2>امتیازها و شاخص‌ها</h2><pre>{{ report.scores|pprint }}</pre><p>{{ report_blocks.work_style }}</p><h3>نقاط قوت</h3><ul>{% for item in report_blocks.strengths %}<li>{{ item }}</li>{% endfor %}</ul><h3>زمینه‌های رشد</h3><ul>{% for item in report_blocks.growth_areas %}<li>{{ item }}</li>{% endfor %}</ul><h3>محدودیت‌های ارزیابی</h3><ul>{% for item in report_blocks.assessment_limitations %}<li>{{ item }}</li>{% endfor %}</ul><h3>ریسک‌های همکاری</h3><ul>{% for item in report_blocks.collaboration_risks %}<li>{{ item }}</li>{% empty %}<li>ریسک همکاری ثبت نشده است.</li>{% endfor %}</ul><h2>نقش‌های پیشنهادی</h2><pre>{{ role_matches|pprint }}</pre><h2>شکاف‌های ارزیابی</h2><ul>{% for gap in gaps %}<li><strong>{{ gap.title_fa }}</strong> ({{ gap.severity }}): {{ gap.interview_probe }}</li>{% empty %}<li>شکاف ارزیابی برای این متقاضی ثبت نشده است.</li>{% endfor %}</ul></section>{% endif %}
-<form method="post">{% csrf_token %}<h2>ثبت نتیجه مصاحبه</h2><label>نام مصاحبه‌گر <input name="interviewer_name" value="{{ interview.interviewer_name|default:'' }}"></label><label>تاریخ <input type="date" name="interview_date" value="{{ interview.interview_date|date:'Y-m-d' }}"></label><label>مهارت ارتباطی (۰ تا ۱۰۰) <input type="number" min="0" max="100" name="communication_score" value="{{ interview.communication_score|default:'' }}"></label><label>عمق فنی (۰ تا ۱۰۰) <input type="number" min="0" max="100" name="technical_depth_score" value="{{ interview.technical_depth_score|default:'' }}"></label><label>تناسب فرهنگی (۰ تا ۱۰۰) <input type="number" min="0" max="100" name="cultural_fit_score" value="{{ interview.cultural_fit_score|default:'' }}"></label><label>پیشنهاد <select name="recommendation"><option value="">—</option>{% for value,label in recommendation_choices %}<option value="{{ value }}" {% if interview.recommendation == value %}selected{% endif %}>{{ label }}</option>{% endfor %}</select></label><label>رتبه نهایی (۱ تا ۵) <input type="number" min="1" max="5" name="final_rank" value="{{ interview.final_rank|default:'' }}"></label><label>برداشت کلی <textarea name="overall_impression">{{ interview.overall_impression|default:'' }}</textarea></label><label>نقاط قوت مشاهده‌شده <textarea name="strengths_observed">{{ interview.strengths_observed|default:'' }}</textarea></label><label>نکات و نگرانی‌ها <textarea name="concerns">{{ interview.concerns|default:'' }}</textarea></label><label>یادداشت‌ها <textarea name="notes">{{ interview.notes|default:'' }}</textarea></label><button class="default" type="submit">ذخیره نتیجه مصاحبه</button></form>
-<p><a href="{% url 'admin:talent_candidate_changelist' %}">بازگشت به فهرست متقاضیان</a></p>{% endblock %}
+<style>
+  .mc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin: 12px 0 20px; }
+  .mc-card { background: var(--body-bg, #fff); border: 1px solid var(--hairline-color, #e5e7eb); border-radius: 10px; padding: 12px 14px; }
+  .mc-card span { display: block; font-size: 12px; color: var(--body-quiet-color, #6b7280); }
+  .mc-card strong { font-size: 22px; }
+  .mc-section { margin-bottom: 26px; }
+  .mc-flag { padding: 8px 12px; border-radius: 8px; margin-bottom: 8px; background: #fff7ed; border: 1px solid #fdba74; }
+  .mc-flag.high { background: #fef2f2; border-color: #fca5a5; }
+  .mc-table { width: 100%; border-collapse: collapse; }
+  .mc-table th, .mc-table td { text-align: start; padding: 6px 8px; border-bottom: 1px solid var(--hairline-color, #e5e7eb); }
+  .mc-form label { display: block; margin-bottom: 10px; }
+  .mc-form input, .mc-form textarea, .mc-form select { width: 100%; max-width: 520px; }
+</style>
+
+<h1>{{ title }}</h1>
+<p>{{ candidate.email }} — {{ candidate.phone }} — {{ candidate.get_status_display }}</p>
+
+<div class="mc-grid">
+  <div class="mc-card"><span>رتبه سیستمی</span><strong>{{ candidate.system_rank|default:"—" }}</strong></div>
+  <div class="mc-card"><span>رتبه مصاحبه</span><strong>{{ candidate.interview_rank|default:"—" }}</strong></div>
+  {% if report %}
+  <div class="mc-card"><span>شاخص تناسب</span><strong>{{ report.scores.fit_index }}</strong></div>
+  <div class="mc-card"><span>شاخص اعتبار پاسخ‌ها</span><strong>{{ report.scores.validity_index }}</strong></div>
+  <div class="mc-card"><span>بازبینی ویژه</span><strong>{% if report.scores.needs_special_review %}بله{% else %}خیر{% endif %}</strong></div>
+  {% endif %}
+</div>
+
+{% if candidate.final_feedback %}
+<section class="mc-section">
+  <h2>یادداشت آزاد متقاضی</h2>
+  <p>{{ candidate.final_feedback|linebreaksbr }}</p>
+</section>
+{% endif %}
+
+{% if report %}
+<section class="mc-section">
+  <h2>خلاصه ارزیابی</h2>
+  <p>{{ report_blocks.work_style }}</p>
+  <h3>نقاط قوت</h3>
+  <ul>{% for item in report_blocks.strengths %}<li>{{ item }}</li>{% endfor %}</ul>
+  <h3>زمینه‌های رشد</h3>
+  <ul>{% for item in report_blocks.growth_areas %}<li>{{ item }}</li>{% endfor %}</ul>
+  <h3>امتیاز دسته‌ها</h3>
+  <table class="mc-table">
+    <tr><th>دسته</th><th>امتیاز</th></tr>
+    {% for name, value in report.scores.categories.items %}<tr><td>{{ name }}</td><td>{{ value }}</td></tr>{% endfor %}
+  </table>
+</section>
+
+<section class="mc-section">
+  <h2>نشانه‌های اعتبار و ریسک</h2>
+  {% for flag in report.flags %}
+    <div class="mc-flag {{ flag.severity }}"><strong>{{ flag.id }}</strong> — {{ flag.label_fa }}</div>
+  {% empty %}
+    <p>نشانه‌ای برای بازبینی ثبت نشده است.</p>
+  {% endfor %}
+</section>
+
+<section class="mc-section">
+  <h2>نقش‌های پیشنهادی</h2>
+  <table class="mc-table">
+    <tr><th>نقش</th><th>خانواده</th><th>درصد تناسب</th><th>انتخاب متقاضی</th></tr>
+    {% for role in role_matches.top %}
+      <tr><td>{{ role.role_id }}</td><td>{{ role.family }}</td><td>{{ role.match }}</td><td>{% if role.chosen %}بله{% else %}—{% endif %}</td></tr>
+    {% endfor %}
+  </table>
+</section>
+
+<section class="mc-section">
+  <h2>شکاف‌های ارزیابی</h2>
+  <ul>
+    {% for gap in gaps %}
+      <li><strong>{{ gap.title_fa }}</strong> ({{ gap.severity }}): {{ gap.interview_probe }}</li>
+    {% empty %}
+      <li>شکاف ارزیابی برای این متقاضی ثبت نشده است.</li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="mc-section">
+  <h2>پرسش‌های پیشنهادی مصاحبه</h2>
+  <ol>
+    {% for question in report_blocks.interview_questions %}
+      <li>{{ question.text_fa }}<br><em>پیگیری: {{ question.follow_up_fa }}</em></li>
+    {% empty %}
+      <li>پرسش پیشنهادی ثبت نشده است.</li>
+    {% endfor %}
+  </ol>
+</section>
+{% endif %}
+
+<section class="mc-section">
+  <h2>ثبت نتیجه مصاحبه</h2>
+  <form method="post" class="mc-form">
+    {% csrf_token %}
+    <label>نام مصاحبه‌گر <input name="interviewer_name" value="{{ interview.interviewer_name|default:'' }}"></label>
+    <label>تاریخ <input type="date" name="interview_date" value="{{ interview.interview_date|date:'Y-m-d' }}"></label>
+    <label>مهارت ارتباطی (۰ تا ۱۰۰) <input type="number" min="0" max="100" name="communication_score" value="{{ interview.communication_score|default:'' }}"></label>
+    <label>عمق فنی (۰ تا ۱۰۰) <input type="number" min="0" max="100" name="technical_depth_score" value="{{ interview.technical_depth_score|default:'' }}"></label>
+    <label>تناسب فرهنگی (۰ تا ۱۰۰) <input type="number" min="0" max="100" name="cultural_fit_score" value="{{ interview.cultural_fit_score|default:'' }}"></label>
+    <label>پیشنهاد
+      <select name="recommendation">
+        <option value="">—</option>
+        {% for value, label in recommendation_choices %}
+          <option value="{{ value }}" {% if interview.recommendation == value %}selected{% endif %}>{{ label }}</option>
+        {% endfor %}
+      </select>
+    </label>
+    <label>رتبه نهایی (۱ تا ۵) <input type="number" min="1" max="5" name="final_rank" value="{{ interview.final_rank|default:'' }}"></label>
+    <label>برداشت کلی <textarea name="overall_impression" rows="3">{{ interview.overall_impression|default:'' }}</textarea></label>
+    <label>نقاط قوت مشاهده‌شده <textarea name="strengths_observed" rows="3">{{ interview.strengths_observed|default:'' }}</textarea></label>
+    <label>نکات و نگرانی‌ها <textarea name="concerns" rows="3">{{ interview.concerns|default:'' }}</textarea></label>
+    <label>یادداشت‌ها <textarea name="notes" rows="3">{{ interview.notes|default:'' }}</textarea></label>
+    <button class="default" type="submit">ذخیره نتیجه مصاحبه</button>
+  </form>
+</section>
+
+<p><a href="{% url 'admin:talent_candidate_changelist' %}">بازگشت به فهرست متقاضیان</a></p>
+{% endblock %}
