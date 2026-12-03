@@ -83,7 +83,13 @@ class ResumeView(APIView):
         from rest_framework import serializers
         token = serializers.UUIDField().run_validation(request.data.get("token"))
         candidate = __import__("talent.serializers", fromlist=["_candidate"])._candidate(token)
-        return Response({"ok": True, "next_stage": min(candidate.stage_progress.filter(completed_at__isnull=True).values_list("stage", flat=True).first() or 1, 6)})
+        return Response(
+            {
+                "ok": True,
+                "status": candidate.status,
+                "next_stage": min(candidate.stage_progress.filter(completed_at__isnull=True).values_list("stage", flat=True).first() or 1, 6),
+            }
+        )
 
 
 class RoleChoicesView(APIView):

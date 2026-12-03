@@ -10,6 +10,7 @@ export type CandidateStatus = { valid: boolean; status: string; first_name: stri
 export const talentApi = {
   config: async () => (await apiClient.get<TalentConfig>('/api/v1/talent/config/?v=2')).data,
   status: async (token: string) => (await apiClient.get<CandidateStatus>('/api/v1/talent/status/', { params: { token } })).data,
+  resume: async (token: string) => (await apiClient.post<{ ok: boolean; next_stage: number; status?: string }>('/api/v1/talent/resume/', { token })).data,
   apply: async (payload: CandidateApplication) => (await apiClient.post<{ resume_token: string }>('/api/v1/talent/apply/', payload)).data,
   roles: async (token: string, role_choices: string[]) => (await apiClient.post('/api/v1/talent/roles/', { token, role_choices })).data,
   stage: async (stage: number, token: string) => (await apiClient.get<{ stage: number; items: PublicItem[] }>(`/api/v1/talent/stage/${stage}/`, { params: { token } })).data,

@@ -106,8 +106,20 @@ export function JoinPage() {
         try {
           const state = await talentApi.status(token);
           if (state.status !== "draft" || storedProfile !== currentProfile) token = "";
-        } catch {
-          token = "";
+        } catch (cause) {
+          // Older deployments do not expose /status/. Fall back to /resume/
+          // so a resumed application is not discarded because of a missing route.
+          const code = (cause as { response?: { status?: number } })?.response?.status;
+          let reusable = false;
+          if (code === 404) {
+            try {
+              const state = await talentApi.resume(token);
+              reusable = !state.status || state.status === "draft";
+            } catch {
+              reusable = false;
+            }
+          }
+          if (!reusable || storedProfile !== currentProfile) token = "";
         }
       }
       if (!token) {
