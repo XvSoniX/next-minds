@@ -34,9 +34,7 @@ server {
     client_max_body_size 50M;
 
     location / {
-        resolver 127.0.0.11 valid=30s ipv6=off;
-        set $danamana_upstream "${DANAMANA_UPSTREAM}";
-        proxy_pass $danamana_upstream;
+        proxy_pass ${DANAMANA_UPSTREAM};
         proxy_http_version 1.1;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
