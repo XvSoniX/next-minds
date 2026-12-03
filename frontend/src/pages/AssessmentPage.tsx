@@ -79,7 +79,7 @@ export function AssessmentPage() {
   const [done, setDone] = useState(false);
   const [candidateName, setCandidateName] = useState("");
   const [missing, setMissing] = useState<string[]>([]);
-  const [tokenState, setTokenState] = useState<"checking" | "ok" | "bad">("checking");
+  const [stageLoading, setStageLoading] = useState(false);
   const topRef = useRef<HTMLDivElement | null>(null);
 
   const isRoleStep = stage === 1;
@@ -91,38 +91,6 @@ export function AssessmentPage() {
       navigate(`/${lang}/join`, { replace: true });
       return;
     }
-    talentApi
-      .status(token)
-      .then((state) => {
-        if (state.status !== "draft") {
-          localStorage.removeItem("mindcompass_token");
-          localStorage.removeItem("mindcompass_answers");
-          localStorage.removeItem("mindcompass_roles");
-          localStorage.setItem(
-            "mindcompass_notice",
-            en ? "Your previous application is already submitted." : "درخواست قبلی شما قبلاً ثبت شده است.",
-          );
-          navigate(`/${lang}/join`, { replace: true });
-          return;
-        }
-        setTokenState("ok");
-      })
-      .catch(() => {
-        localStorage.removeItem("mindcompass_token");
-        localStorage.removeItem("mindcompass_answers");
-        localStorage.removeItem("mindcompass_roles");
-        localStorage.setItem(
-          "mindcompass_notice",
-          en
-            ? "Your session expired. Please enter your details again to continue."
-            : "نشست ارزیابی منقضی شده است. لطفاً برای ادامه، مشخصات خود را دوباره وارد کنید.",
-        );
-        navigate(`/${lang}/join`, { replace: true });
-      });
-  }, [token, lang, navigate, en, done]);
-
-  useEffect(() => {
-    if (done || tokenState !== "ok") return;
     if (isRoleStep) {
       void talentApi
         .config()
@@ -130,17 +98,44 @@ export function AssessmentPage() {
         .catch(() => setError(en ? "The role catalog could not be loaded." : "فهرست نقش‌ها بارگذاری نشد."));
       return;
     }
+    let cancelled = false;
+    setStageLoading(true);
+    setItems([]);
+    setError("");
     void talentApi
       .stage(stage - 1, token)
       .then((data) => {
+        if (cancelled) return;
         setItems(data.items);
         setError("");
+        setStageLoading(false);
       })
-      .catch((cause) =>
-        setError(readableError(cause, en ? "This assessment stage is unavailable." : "این مرحله ارزیابی در دسترس نیست.")),
-      );
+      .catch((cause) => {
+        if (cancelled) return;
+        setStageLoading(false);
+        const status = (cause as { response?: { status?: number } })?.response?.status;
+        if (status === 404) {
+          localStorage.removeItem("mindcompass_token");
+          localStorage.removeItem("mindcompass_answers");
+          localStorage.removeItem("mindcompass_roles");
+          localStorage.setItem(
+            "mindcompass_notice",
+            en
+              ? "We could not find your assessment session. Please enter your details again to continue."
+              : "نشست ارزیابی پیدا نشد. لطفاً برای ادامه، مشخصات خود را دوباره وارد کنید.",
+          );
+          navigate(`/${lang}/join`, { replace: true });
+          return;
+        }
+        setError(
+          readableError(cause, en ? "This assessment stage is unavailable." : "این مرحله ارزیابی در دسترس نیست."),
+        );
+      });
     sessionStorage.setItem("mc_stage_started", String(Date.now()));
-  }, [stage, token, lang, navigate, en, isRoleStep, done, tokenState]);
+    return () => {
+      cancelled = true;
+    };
+  }, [stage, token, lang, navigate, en, isRoleStep, done]);
 
   const setAnswer = useCallback((id: string, value: unknown) => {
     setAnswers((previous) => {
@@ -192,6 +187,7 @@ export function AssessmentPage() {
   }
 
   async function advance() {
+    if (stageLoading) return;
     setError("");
     setNotice("");
     setBusy(true);
@@ -202,6 +198,7 @@ export function AssessmentPage() {
           return;
         }
         await talentApi.roles(token, roleChoices);
+        setItems([]);
         setStage(2);
         setPage(0);
         scrollToTop();
@@ -224,12 +221,13 @@ export function AssessmentPage() {
       }
 
       const elapsed = Math.max(0, Date.now() - Number(sessionStorage.getItem("mc_stage_started") || Date.now()));
+      const elapsedMs = Math.min(elapsed, 86_400_000);
       const rows = items.map((item) => ({
         item_id: item.id,
         value: answers[item.id],
-        time_ms: elapsed,
+        time_ms: elapsedMs,
       }));
-      await talentApi.answers(stage - 1, token, rows, Math.floor(elapsed / 1000));
+      await talentApi.answers(stage - 1, token, rows, Math.min(86_400, Math.floor(elapsed / 1000)));
 
       if (isFinalStep) {
         setCandidateName(readProfileName());
@@ -241,6 +239,7 @@ export function AssessmentPage() {
         localStorage.removeItem("mindcompass_feedback");
         setNotice(result.message);
       } else {
+        setItems([]);
         setStage((value) => value + 1);
         setPage(0);
         scrollToTop();
@@ -268,6 +267,7 @@ export function AssessmentPage() {
       return;
     }
     if (stage > 1) {
+      setItems([]);
       setStage((value) => value - 1);
       setPage(0);
       scrollToTop();
@@ -472,7 +472,13 @@ export function AssessmentPage() {
                 </fieldset>
               )}
 
-              {!items.length && !error && (
+              {stageLoading && (
+                <p className="text-sm text-slate-600 dark:text-slate-300">
+                  {en ? "Loading questions…" : "در حال بارگذاری پرسش‌ها…"}
+                </p>
+              )}
+
+              {!stageLoading && !items.length && !error && (
                 <p className="text-sm text-slate-600 dark:text-slate-300">
                   {en ? "No questions are available for this stage." : "برای این مرحله پرسشی در دسترس نیست."}
                 </p>
@@ -567,7 +573,7 @@ export function AssessmentPage() {
           <button
             type="button"
             onClick={goNextPage}
-            disabled={busy || (!isRoleStep && !items.length)}
+            disabled={busy || stageLoading || (!isRoleStep && !items.length)}
             className="flex-1 rounded-xl bg-sky-700 px-5 py-3 font-semibold text-white transition hover:bg-sky-800 disabled:opacity-60"
           >
             {busy
