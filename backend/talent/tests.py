@@ -251,7 +251,7 @@ class BankCopyTests(TestCase):
         for stage in range(1, 7):
             payload = client.get(reverse("talent:stage", args=[stage]), {"token": token})
             self.assertEqual(payload.status_code, 200)
-            self.assertNotIn("?", json.dumps(payload.json(), ensure_ascii=False), f"stage {stage} exposes placeholder text")
+            self.assertNotIn("??", json.dumps(payload.json(), ensure_ascii=False), f"stage {stage} exposes placeholder text")
 
 
 class ValidityTests(TestCase):

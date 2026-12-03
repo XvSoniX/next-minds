@@ -72,7 +72,7 @@
       "id": "software_engineering_01",
       "family": "software_engineering",
       "title_fa": "توسعه‌دهنده بک‌اند",
-      "title_en": "Software Engineering 1",
+      "title_en": "Backend Developer",
       "short_desc_fa": "نقش توسعه‌دهنده بک‌اند در حوزه مهندسی نرم‌افزار برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -98,13 +98,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "software_engineering"
+      "family_hard_skill_ref": "software_engineering",
+      "short_desc_en": "The Backend Developer role in Software Engineering suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "software_engineering_02",
       "family": "software_engineering",
       "title_fa": "توسعه‌دهنده فرانت‌اند",
-      "title_en": "Software Engineering 2",
+      "title_en": "Frontend Developer",
       "short_desc_fa": "نقش توسعه‌دهنده فرانت‌اند در حوزه مهندسی نرم‌افزار برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -130,13 +131,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "software_engineering"
+      "family_hard_skill_ref": "software_engineering",
+      "short_desc_en": "The Frontend Developer role in Software Engineering suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "software_engineering_03",
       "family": "software_engineering",
       "title_fa": "توسعه‌دهنده فول‌استک",
-      "title_en": "Software Engineering 3",
+      "title_en": "Full-Stack Developer",
       "short_desc_fa": "نقش توسعه‌دهنده فول‌استک در حوزه مهندسی نرم‌افزار تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -162,13 +164,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "software_engineering"
+      "family_hard_skill_ref": "software_engineering",
+      "short_desc_en": "The Full-Stack Developer role in Software Engineering requires relevant experience and the ability to work independently."
     },
     {
       "id": "software_engineering_04",
       "family": "software_engineering",
       "title_fa": "مهندس نرم‌افزار",
-      "title_en": "Software Engineering 4",
+      "title_en": "Software Engineer",
       "short_desc_fa": "نقش مهندس نرم‌افزار در حوزه مهندسی نرم‌افزار تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -194,13 +197,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "software_engineering"
+      "family_hard_skill_ref": "software_engineering",
+      "short_desc_en": "The Software Engineer role in Software Engineering requires relevant experience and the ability to work independently."
     },
     {
       "id": "software_engineering_05",
       "family": "software_engineering",
       "title_fa": "توسعه‌دهنده اپلیکیشن موبایل",
-      "title_en": "Software Engineering 5",
+      "title_en": "Mobile App Developer",
       "short_desc_fa": "نقش توسعه‌دهنده اپلیکیشن موبایل در حوزه مهندسی نرم‌افزار تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -226,13 +230,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "software_engineering"
+      "family_hard_skill_ref": "software_engineering",
+      "short_desc_en": "The Mobile App Developer role in Software Engineering requires relevant experience and the ability to work independently."
     },
     {
       "id": "software_engineering_06",
       "family": "software_engineering",
       "title_fa": "توسعه‌دهنده API و سرویس‌ها",
-      "title_en": "Software Engineering 6",
+      "title_en": "API & Services Developer",
       "short_desc_fa": "نقش توسعه‌دهنده API و سرویس‌ها در حوزه مهندسی نرم‌افزار برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -258,13 +263,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "software_engineering"
+      "family_hard_skill_ref": "software_engineering",
+      "short_desc_en": "The API & Services Developer role in Software Engineering suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "software_engineering_07",
       "family": "software_engineering",
       "title_fa": "مهندس پلتفرم",
-      "title_en": "Software Engineering 7",
+      "title_en": "Platform Engineer",
       "short_desc_fa": "نقش مهندس پلتفرم در حوزه مهندسی نرم‌افزار تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -290,13 +296,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "software_engineering"
+      "family_hard_skill_ref": "software_engineering",
+      "short_desc_en": "The Platform Engineer role in Software Engineering requires relevant experience and the ability to work independently."
     },
     {
       "id": "software_engineering_08",
       "family": "software_engineering",
       "title_fa": "مهندس یکپارچه‌سازی سیستم‌ها",
-      "title_en": "Software Engineering 8",
+      "title_en": "Systems Integration Engineer",
       "short_desc_fa": "نقش مهندس یکپارچه‌سازی سیستم‌ها در حوزه مهندسی نرم‌افزار برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -322,13 +329,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "software_engineering"
+      "family_hard_skill_ref": "software_engineering",
+      "short_desc_en": "The Systems Integration Engineer role in Software Engineering suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "software_engineering_09",
       "family": "software_engineering",
       "title_fa": "مهندس معماری نرم‌افزار",
-      "title_en": "Software Engineering 9",
+      "title_en": "Software Architect",
       "short_desc_fa": "نقش مهندس معماری نرم‌افزار در حوزه مهندسی نرم‌افزار تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -354,13 +362,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "software_engineering"
+      "family_hard_skill_ref": "software_engineering",
+      "short_desc_en": "The Software Architect role in Software Engineering requires relevant experience and the ability to work independently."
     },
     {
       "id": "data_ai_01",
       "family": "data_ai",
       "title_fa": "تحلیلگر داده",
-      "title_en": "Data & AI 1",
+      "title_en": "Data Analyst",
       "short_desc_fa": "نقش تحلیلگر داده در حوزه داده و هوش مصنوعی برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -386,13 +395,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "data_ai"
+      "family_hard_skill_ref": "data_ai",
+      "short_desc_en": "The Data Analyst role in Data & AI suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "data_ai_02",
       "family": "data_ai",
       "title_fa": "دانشمند داده",
-      "title_en": "Data & AI 2",
+      "title_en": "Data Scientist",
       "short_desc_fa": "نقش دانشمند داده در حوزه داده و هوش مصنوعی برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -418,13 +428,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "data_ai"
+      "family_hard_skill_ref": "data_ai",
+      "short_desc_en": "The Data Scientist role in Data & AI suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "data_ai_03",
       "family": "data_ai",
       "title_fa": "مهندس داده",
-      "title_en": "Data & AI 3",
+      "title_en": "Data Engineer",
       "short_desc_fa": "نقش مهندس داده در حوزه داده و هوش مصنوعی تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -450,13 +461,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "data_ai"
+      "family_hard_skill_ref": "data_ai",
+      "short_desc_en": "The Data Engineer role in Data & AI requires relevant experience and the ability to work independently."
     },
     {
       "id": "data_ai_04",
       "family": "data_ai",
       "title_fa": "مهندس یادگیری ماشین",
-      "title_en": "Data & AI 4",
+      "title_en": "Machine Learning Engineer",
       "short_desc_fa": "نقش مهندس یادگیری ماشین در حوزه داده و هوش مصنوعی تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -482,13 +494,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "data_ai"
+      "family_hard_skill_ref": "data_ai",
+      "short_desc_en": "The Machine Learning Engineer role in Data & AI requires relevant experience and the ability to work independently."
     },
     {
       "id": "data_ai_05",
       "family": "data_ai",
       "title_fa": "تحلیلگر هوش تجاری",
-      "title_en": "Data & AI 5",
+      "title_en": "Business Intelligence Analyst",
       "short_desc_fa": "نقش تحلیلگر هوش تجاری در حوزه داده و هوش مصنوعی تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -514,13 +527,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "data_ai"
+      "family_hard_skill_ref": "data_ai",
+      "short_desc_en": "The Business Intelligence Analyst role in Data & AI requires relevant experience and the ability to work independently."
     },
     {
       "id": "data_ai_06",
       "family": "data_ai",
       "title_fa": "مهندس هوش مصنوعی",
-      "title_en": "Data & AI 6",
+      "title_en": "AI Engineer",
       "short_desc_fa": "نقش مهندس هوش مصنوعی در حوزه داده و هوش مصنوعی برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -546,13 +560,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "data_ai"
+      "family_hard_skill_ref": "data_ai",
+      "short_desc_en": "The AI Engineer role in Data & AI suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "data_ai_07",
       "family": "data_ai",
       "title_fa": "کارشناس بینایی ماشین",
-      "title_en": "Data & AI 7",
+      "title_en": "Computer Vision Specialist",
       "short_desc_fa": "نقش کارشناس بینایی ماشین در حوزه داده و هوش مصنوعی تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -578,13 +593,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "data_ai"
+      "family_hard_skill_ref": "data_ai",
+      "short_desc_en": "The Computer Vision Specialist role in Data & AI requires relevant experience and the ability to work independently."
     },
     {
       "id": "data_ai_08",
       "family": "data_ai",
       "title_fa": "مهندس عملیات مدل",
-      "title_en": "Data & AI 8",
+      "title_en": "MLOps Engineer",
       "short_desc_fa": "نقش مهندس عملیات مدل در حوزه داده و هوش مصنوعی برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -610,13 +626,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "data_ai"
+      "family_hard_skill_ref": "data_ai",
+      "short_desc_en": "The MLOps Engineer role in Data & AI suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "data_ai_09",
       "family": "data_ai",
       "title_fa": "تحلیلگر محصول داده",
-      "title_en": "Data & AI 9",
+      "title_en": "Data Product Analyst",
       "short_desc_fa": "نقش تحلیلگر محصول داده در حوزه داده و هوش مصنوعی تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -642,13 +659,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "data_ai"
+      "family_hard_skill_ref": "data_ai",
+      "short_desc_en": "The Data Product Analyst role in Data & AI requires relevant experience and the ability to work independently."
     },
     {
       "id": "product_design_01",
       "family": "product_design",
       "title_fa": "طراح محصول",
-      "title_en": "Product Design 1",
+      "title_en": "Product Designer",
       "short_desc_fa": "نقش طراح محصول در حوزه طراحی محصول برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -674,13 +692,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "product_design"
+      "family_hard_skill_ref": "product_design",
+      "short_desc_en": "The Product Designer role in Product Design suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "product_design_02",
       "family": "product_design",
       "title_fa": "طراح تجربه کاربری",
-      "title_en": "Product Design 2",
+      "title_en": "UX Designer",
       "short_desc_fa": "نقش طراح تجربه کاربری در حوزه طراحی محصول برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -706,13 +725,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "product_design"
+      "family_hard_skill_ref": "product_design",
+      "short_desc_en": "The UX Designer role in Product Design suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "product_design_03",
       "family": "product_design",
       "title_fa": "طراح رابط کاربری",
-      "title_en": "Product Design 3",
+      "title_en": "UI Designer",
       "short_desc_fa": "نقش طراح رابط کاربری در حوزه طراحی محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -738,13 +758,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "product_design"
+      "family_hard_skill_ref": "product_design",
+      "short_desc_en": "The UI Designer role in Product Design requires relevant experience and the ability to work independently."
     },
     {
       "id": "product_design_04",
       "family": "product_design",
       "title_fa": "پژوهشگر کاربر",
-      "title_en": "Product Design 4",
+      "title_en": "User Researcher",
       "short_desc_fa": "نقش پژوهشگر کاربر در حوزه طراحی محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -770,13 +791,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "product_design"
+      "family_hard_skill_ref": "product_design",
+      "short_desc_en": "The User Researcher role in Product Design requires relevant experience and the ability to work independently."
     },
     {
       "id": "product_design_05",
       "family": "product_design",
       "title_fa": "طراح تعامل",
-      "title_en": "Product Design 5",
+      "title_en": "Interaction Designer",
       "short_desc_fa": "نقش طراح تعامل در حوزه طراحی محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -802,13 +824,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "product_design"
+      "family_hard_skill_ref": "product_design",
+      "short_desc_en": "The Interaction Designer role in Product Design requires relevant experience and the ability to work independently."
     },
     {
       "id": "product_design_06",
       "family": "product_design",
       "title_fa": "طراح نمونه اولیه",
-      "title_en": "Product Design 6",
+      "title_en": "Prototype Designer",
       "short_desc_fa": "نقش طراح نمونه اولیه در حوزه طراحی محصول برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -834,13 +857,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "product_design"
+      "family_hard_skill_ref": "product_design",
+      "short_desc_en": "The Prototype Designer role in Product Design suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "product_design_07",
       "family": "product_design",
       "title_fa": "طراح تجربه موبایل",
-      "title_en": "Product Design 7",
+      "title_en": "Mobile Experience Designer",
       "short_desc_fa": "نقش طراح تجربه موبایل در حوزه طراحی محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -866,13 +890,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "product_design"
+      "family_hard_skill_ref": "product_design",
+      "short_desc_en": "The Mobile Experience Designer role in Product Design requires relevant experience and the ability to work independently."
     },
     {
       "id": "product_design_08",
       "family": "product_design",
       "title_fa": "طراح سیستم طراحی",
-      "title_en": "Product Design 8",
+      "title_en": "Design Systems Designer",
       "short_desc_fa": "نقش طراح سیستم طراحی در حوزه طراحی محصول برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -898,13 +923,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "product_design"
+      "family_hard_skill_ref": "product_design",
+      "short_desc_en": "The Design Systems Designer role in Product Design suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "product_design_09",
       "family": "product_design",
       "title_fa": "طراح محتوا و تجربه",
-      "title_en": "Product Design 9",
+      "title_en": "Content & Experience Designer",
       "short_desc_fa": "نقش طراح محتوا و تجربه در حوزه طراحی محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -930,13 +956,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "product_design"
+      "family_hard_skill_ref": "product_design",
+      "short_desc_en": "The Content & Experience Designer role in Product Design requires relevant experience and the ability to work independently."
     },
     {
       "id": "qa_devops_security_01",
       "family": "qa_devops_security",
       "title_fa": "مهندس تست نرم‌افزار",
-      "title_en": "QA, DevOps & Security 1",
+      "title_en": "Software Test Engineer",
       "short_desc_fa": "نقش مهندس تست نرم‌افزار در حوزه کیفیت، دواپس و امنیت برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -962,13 +989,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "qa_devops_security"
+      "family_hard_skill_ref": "qa_devops_security",
+      "short_desc_en": "The Software Test Engineer role in QA, DevOps & Security suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "qa_devops_security_02",
       "family": "qa_devops_security",
       "title_fa": "مهندس تست خودکار",
-      "title_en": "QA, DevOps & Security 2",
+      "title_en": "Test Automation Engineer",
       "short_desc_fa": "نقش مهندس تست خودکار در حوزه کیفیت، دواپس و امنیت برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -994,13 +1022,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "qa_devops_security"
+      "family_hard_skill_ref": "qa_devops_security",
+      "short_desc_en": "The Test Automation Engineer role in QA, DevOps & Security suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "qa_devops_security_03",
       "family": "qa_devops_security",
       "title_fa": "مهندس دواپس",
-      "title_en": "QA, DevOps & Security 3",
+      "title_en": "DevOps Engineer",
       "short_desc_fa": "نقش مهندس دواپس در حوزه کیفیت، دواپس و امنیت تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1026,13 +1055,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "qa_devops_security"
+      "family_hard_skill_ref": "qa_devops_security",
+      "short_desc_en": "The DevOps Engineer role in QA, DevOps & Security requires relevant experience and the ability to work independently."
     },
     {
       "id": "qa_devops_security_04",
       "family": "qa_devops_security",
       "title_fa": "مهندس امنیت",
-      "title_en": "QA, DevOps & Security 4",
+      "title_en": "Security Engineer",
       "short_desc_fa": "نقش مهندس امنیت در حوزه کیفیت، دواپس و امنیت تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1058,13 +1088,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "qa_devops_security"
+      "family_hard_skill_ref": "qa_devops_security",
+      "short_desc_en": "The Security Engineer role in QA, DevOps & Security requires relevant experience and the ability to work independently."
     },
     {
       "id": "qa_devops_security_05",
       "family": "qa_devops_security",
       "title_fa": "تحلیلگر امنیت",
-      "title_en": "QA, DevOps & Security 5",
+      "title_en": "Security Analyst",
       "short_desc_fa": "نقش تحلیلگر امنیت در حوزه کیفیت، دواپس و امنیت تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1090,13 +1121,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "qa_devops_security"
+      "family_hard_skill_ref": "qa_devops_security",
+      "short_desc_en": "The Security Analyst role in QA, DevOps & Security requires relevant experience and the ability to work independently."
     },
     {
       "id": "qa_devops_security_06",
       "family": "qa_devops_security",
       "title_fa": "مهندس قابلیت اطمینان سرویس",
-      "title_en": "QA, DevOps & Security 6",
+      "title_en": "Site Reliability Engineer",
       "short_desc_fa": "نقش مهندس قابلیت اطمینان سرویس در حوزه کیفیت، دواپس و امنیت برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -1122,13 +1154,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "qa_devops_security"
+      "family_hard_skill_ref": "qa_devops_security",
+      "short_desc_en": "The Site Reliability Engineer role in QA, DevOps & Security suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "qa_devops_security_07",
       "family": "qa_devops_security",
       "title_fa": "کارشناس شبکه و زیرساخت",
-      "title_en": "QA, DevOps & Security 7",
+      "title_en": "Network & Infrastructure Specialist",
       "short_desc_fa": "نقش کارشناس شبکه و زیرساخت در حوزه کیفیت، دواپس و امنیت تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1154,13 +1187,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "qa_devops_security"
+      "family_hard_skill_ref": "qa_devops_security",
+      "short_desc_en": "The Network & Infrastructure Specialist role in QA, DevOps & Security requires relevant experience and the ability to work independently."
     },
     {
       "id": "qa_devops_security_08",
       "family": "qa_devops_security",
       "title_fa": "مهندس انتشار و استقرار",
-      "title_en": "QA, DevOps & Security 8",
+      "title_en": "Release & Deployment Engineer",
       "short_desc_fa": "نقش مهندس انتشار و استقرار در حوزه کیفیت، دواپس و امنیت برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -1186,13 +1220,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "qa_devops_security"
+      "family_hard_skill_ref": "qa_devops_security",
+      "short_desc_en": "The Release & Deployment Engineer role in QA, DevOps & Security suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "qa_devops_security_09",
       "family": "qa_devops_security",
       "title_fa": "کارشناس تضمین کیفیت",
-      "title_en": "QA, DevOps & Security 9",
+      "title_en": "Quality Assurance Specialist",
       "short_desc_fa": "نقش کارشناس تضمین کیفیت در حوزه کیفیت، دواپس و امنیت تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1218,13 +1253,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "qa_devops_security"
+      "family_hard_skill_ref": "qa_devops_security",
+      "short_desc_en": "The Quality Assurance Specialist role in QA, DevOps & Security requires relevant experience and the ability to work independently."
     },
     {
       "id": "it_infra_support_01",
       "family": "it_infra_support",
       "title_fa": "کارشناس پشتیبانی فنی",
-      "title_en": "IT Infrastructure & Support 1",
+      "title_en": "Technical Support Specialist",
       "short_desc_fa": "نقش کارشناس پشتیبانی فنی در حوزه زیرساخت و پشتیبانی فناوری برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -1250,13 +1286,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "it_infra_support"
+      "family_hard_skill_ref": "it_infra_support",
+      "short_desc_en": "The Technical Support Specialist role in IT Infrastructure & Support suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "it_infra_support_02",
       "family": "it_infra_support",
       "title_fa": "مدیر شبکه",
-      "title_en": "IT Infrastructure & Support 2",
+      "title_en": "Network Administrator",
       "short_desc_fa": "نقش مدیر شبکه در حوزه زیرساخت و پشتیبانی فناوری برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -1282,13 +1319,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "it_infra_support"
+      "family_hard_skill_ref": "it_infra_support",
+      "short_desc_en": "The Network Administrator role in IT Infrastructure & Support suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "it_infra_support_03",
       "family": "it_infra_support",
       "title_fa": "مدیر سیستم",
-      "title_en": "IT Infrastructure & Support 3",
+      "title_en": "System Administrator",
       "short_desc_fa": "نقش مدیر سیستم در حوزه زیرساخت و پشتیبانی فناوری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1314,13 +1352,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "it_infra_support"
+      "family_hard_skill_ref": "it_infra_support",
+      "short_desc_en": "The System Administrator role in IT Infrastructure & Support requires relevant experience and the ability to work independently."
     },
     {
       "id": "it_infra_support_04",
       "family": "it_infra_support",
       "title_fa": "کارشناس زیرساخت ابری",
-      "title_en": "IT Infrastructure & Support 4",
+      "title_en": "Cloud Infrastructure Specialist",
       "short_desc_fa": "نقش کارشناس زیرساخت ابری در حوزه زیرساخت و پشتیبانی فناوری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1346,13 +1385,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "it_infra_support"
+      "family_hard_skill_ref": "it_infra_support",
+      "short_desc_en": "The Cloud Infrastructure Specialist role in IT Infrastructure & Support requires relevant experience and the ability to work independently."
     },
     {
       "id": "it_infra_support_05",
       "family": "it_infra_support",
       "title_fa": "کارشناس امنیت شبکه",
-      "title_en": "IT Infrastructure & Support 5",
+      "title_en": "Network Security Specialist",
       "short_desc_fa": "نقش کارشناس امنیت شبکه در حوزه زیرساخت و پشتیبانی فناوری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1378,13 +1418,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "it_infra_support"
+      "family_hard_skill_ref": "it_infra_support",
+      "short_desc_en": "The Network Security Specialist role in IT Infrastructure & Support requires relevant experience and the ability to work independently."
     },
     {
       "id": "it_infra_support_06",
       "family": "it_infra_support",
       "title_fa": "کارشناس پشتیبانی کاربران",
-      "title_en": "IT Infrastructure & Support 6",
+      "title_en": "User Support Specialist",
       "short_desc_fa": "نقش کارشناس پشتیبانی کاربران در حوزه زیرساخت و پشتیبانی فناوری برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -1410,13 +1451,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "it_infra_support"
+      "family_hard_skill_ref": "it_infra_support",
+      "short_desc_en": "The User Support Specialist role in IT Infrastructure & Support suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "it_infra_support_07",
       "family": "it_infra_support",
       "title_fa": "مدیر پایگاه داده",
-      "title_en": "IT Infrastructure & Support 7",
+      "title_en": "Database Administrator",
       "short_desc_fa": "نقش مدیر پایگاه داده در حوزه زیرساخت و پشتیبانی فناوری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1442,13 +1484,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "it_infra_support"
+      "family_hard_skill_ref": "it_infra_support",
+      "short_desc_en": "The Database Administrator role in IT Infrastructure & Support requires relevant experience and the ability to work independently."
     },
     {
       "id": "it_infra_support_08",
       "family": "it_infra_support",
       "title_fa": "کارشناس مرکز داده",
-      "title_en": "IT Infrastructure & Support 8",
+      "title_en": "Data Center Specialist",
       "short_desc_fa": "نقش کارشناس مرکز داده در حوزه زیرساخت و پشتیبانی فناوری برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -1474,13 +1517,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "it_infra_support"
+      "family_hard_skill_ref": "it_infra_support",
+      "short_desc_en": "The Data Center Specialist role in IT Infrastructure & Support suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "it_infra_support_09",
       "family": "it_infra_support",
       "title_fa": "کارشناس اتوماسیون زیرساخت",
-      "title_en": "IT Infrastructure & Support 9",
+      "title_en": "Infrastructure Automation Specialist",
       "short_desc_fa": "نقش کارشناس اتوماسیون زیرساخت در حوزه زیرساخت و پشتیبانی فناوری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1506,13 +1550,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "it_infra_support"
+      "family_hard_skill_ref": "it_infra_support",
+      "short_desc_en": "The Infrastructure Automation Specialist role in IT Infrastructure & Support requires relevant experience and the ability to work independently."
     },
     {
       "id": "business_analysis_pm_01",
       "family": "business_analysis_pm",
       "title_fa": "تحلیلگر کسب‌وکار",
-      "title_en": "Business Analysis & Product Management 1",
+      "title_en": "Business Analyst",
       "short_desc_fa": "نقش تحلیلگر کسب‌وکار در حوزه تحلیل کسب‌وکار و مدیریت محصول برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -1538,13 +1583,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "business_analysis_pm"
+      "family_hard_skill_ref": "business_analysis_pm",
+      "short_desc_en": "The Business Analyst role in Business Analysis & Product Management suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "business_analysis_pm_02",
       "family": "business_analysis_pm",
       "title_fa": "مدیر محصول",
-      "title_en": "Business Analysis & Product Management 2",
+      "title_en": "Product Manager",
       "short_desc_fa": "نقش مدیر محصول در حوزه تحلیل کسب‌وکار و مدیریت محصول برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -1570,13 +1616,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "business_analysis_pm"
+      "family_hard_skill_ref": "business_analysis_pm",
+      "short_desc_en": "The Product Manager role in Business Analysis & Product Management suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "business_analysis_pm_03",
       "family": "business_analysis_pm",
       "title_fa": "مالک محصول",
-      "title_en": "Business Analysis & Product Management 3",
+      "title_en": "Product Owner",
       "short_desc_fa": "نقش مالک محصول در حوزه تحلیل کسب‌وکار و مدیریت محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1602,13 +1649,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "business_analysis_pm"
+      "family_hard_skill_ref": "business_analysis_pm",
+      "short_desc_en": "The Product Owner role in Business Analysis & Product Management requires relevant experience and the ability to work independently."
     },
     {
       "id": "business_analysis_pm_04",
       "family": "business_analysis_pm",
       "title_fa": "تحلیلگر سیستم",
-      "title_en": "Business Analysis & Product Management 4",
+      "title_en": "Systems Analyst",
       "short_desc_fa": "نقش تحلیلگر سیستم در حوزه تحلیل کسب‌وکار و مدیریت محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1634,13 +1682,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "business_analysis_pm"
+      "family_hard_skill_ref": "business_analysis_pm",
+      "short_desc_en": "The Systems Analyst role in Business Analysis & Product Management requires relevant experience and the ability to work independently."
     },
     {
       "id": "business_analysis_pm_05",
       "family": "business_analysis_pm",
       "title_fa": "مدیر پروژه",
-      "title_en": "Business Analysis & Product Management 5",
+      "title_en": "Project Manager",
       "short_desc_fa": "نقش مدیر پروژه در حوزه تحلیل کسب‌وکار و مدیریت محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1666,13 +1715,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "business_analysis_pm"
+      "family_hard_skill_ref": "business_analysis_pm",
+      "short_desc_en": "The Project Manager role in Business Analysis & Product Management requires relevant experience and the ability to work independently."
     },
     {
       "id": "business_analysis_pm_06",
       "family": "business_analysis_pm",
       "title_fa": "اسکرام مستر",
-      "title_en": "Business Analysis & Product Management 6",
+      "title_en": "Scrum Master",
       "short_desc_fa": "نقش اسکرام مستر در حوزه تحلیل کسب‌وکار و مدیریت محصول برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -1698,13 +1748,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "business_analysis_pm"
+      "family_hard_skill_ref": "business_analysis_pm",
+      "short_desc_en": "The Scrum Master role in Business Analysis & Product Management suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "business_analysis_pm_07",
       "family": "business_analysis_pm",
       "title_fa": "تحلیلگر فرایند",
-      "title_en": "Business Analysis & Product Management 7",
+      "title_en": "Process Analyst",
       "short_desc_fa": "نقش تحلیلگر فرایند در حوزه تحلیل کسب‌وکار و مدیریت محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1730,13 +1781,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "business_analysis_pm"
+      "family_hard_skill_ref": "business_analysis_pm",
+      "short_desc_en": "The Process Analyst role in Business Analysis & Product Management requires relevant experience and the ability to work independently."
     },
     {
       "id": "business_analysis_pm_08",
       "family": "business_analysis_pm",
       "title_fa": "مدیر محصول فنی",
-      "title_en": "Business Analysis & Product Management 8",
+      "title_en": "Technical Product Manager",
       "short_desc_fa": "نقش مدیر محصول فنی در حوزه تحلیل کسب‌وکار و مدیریت محصول برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -1762,13 +1814,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "business_analysis_pm"
+      "family_hard_skill_ref": "business_analysis_pm",
+      "short_desc_en": "The Technical Product Manager role in Business Analysis & Product Management suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "business_analysis_pm_09",
       "family": "business_analysis_pm",
       "title_fa": "کارشناس برنامه‌ریزی و پیگیری",
-      "title_en": "Business Analysis & Product Management 9",
+      "title_en": "Planning & Tracking Specialist",
       "short_desc_fa": "نقش کارشناس برنامه‌ریزی و پیگیری در حوزه تحلیل کسب‌وکار و مدیریت محصول تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1794,13 +1847,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "business_analysis_pm"
+      "family_hard_skill_ref": "business_analysis_pm",
+      "short_desc_en": "The Planning & Tracking Specialist role in Business Analysis & Product Management requires relevant experience and the ability to work independently."
     },
     {
       "id": "marketing_content_growth_01",
       "family": "marketing_content_growth",
       "title_fa": "کارشناس بازاریابی دیجیتال",
-      "title_en": "Marketing, Content & Growth 1",
+      "title_en": "Digital Marketing Specialist",
       "short_desc_fa": "نقش کارشناس بازاریابی دیجیتال در حوزه بازاریابی و تولید محتوا برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -1826,13 +1880,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "marketing_content_growth"
+      "family_hard_skill_ref": "marketing_content_growth",
+      "short_desc_en": "The Digital Marketing Specialist role in Marketing, Content & Growth suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "marketing_content_growth_02",
       "family": "marketing_content_growth",
       "title_fa": "مدیر رشد",
-      "title_en": "Marketing, Content & Growth 2",
+      "title_en": "Growth Manager",
       "short_desc_fa": "نقش مدیر رشد در حوزه بازاریابی و تولید محتوا برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -1858,13 +1913,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "marketing_content_growth"
+      "family_hard_skill_ref": "marketing_content_growth",
+      "short_desc_en": "The Growth Manager role in Marketing, Content & Growth suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "marketing_content_growth_03",
       "family": "marketing_content_growth",
       "title_fa": "کارشناس سئو",
-      "title_en": "Marketing, Content & Growth 3",
+      "title_en": "SEO Specialist",
       "short_desc_fa": "نقش کارشناس سئو در حوزه بازاریابی و تولید محتوا تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1890,13 +1946,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "marketing_content_growth"
+      "family_hard_skill_ref": "marketing_content_growth",
+      "short_desc_en": "The SEO Specialist role in Marketing, Content & Growth requires relevant experience and the ability to work independently."
     },
     {
       "id": "marketing_content_growth_04",
       "family": "marketing_content_growth",
       "title_fa": "تولیدکننده محتوا",
-      "title_en": "Marketing, Content & Growth 4",
+      "title_en": "Content Creator",
       "short_desc_fa": "نقش تولیدکننده محتوا در حوزه بازاریابی و تولید محتوا تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1922,13 +1979,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "marketing_content_growth"
+      "family_hard_skill_ref": "marketing_content_growth",
+      "short_desc_en": "The Content Creator role in Marketing, Content & Growth requires relevant experience and the ability to work independently."
     },
     {
       "id": "marketing_content_growth_05",
       "family": "marketing_content_growth",
       "title_fa": "مدیر شبکه‌های اجتماعی",
-      "title_en": "Marketing, Content & Growth 5",
+      "title_en": "Social Media Manager",
       "short_desc_fa": "نقش مدیر شبکه‌های اجتماعی در حوزه بازاریابی و تولید محتوا تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -1954,13 +2012,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "marketing_content_growth"
+      "family_hard_skill_ref": "marketing_content_growth",
+      "short_desc_en": "The Social Media Manager role in Marketing, Content & Growth requires relevant experience and the ability to work independently."
     },
     {
       "id": "marketing_content_growth_06",
       "family": "marketing_content_growth",
       "title_fa": "کارشناس تبلیغات آنلاین",
-      "title_en": "Marketing, Content & Growth 6",
+      "title_en": "Online Advertising Specialist",
       "short_desc_fa": "نقش کارشناس تبلیغات آنلاین در حوزه بازاریابی و تولید محتوا برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -1986,13 +2045,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "marketing_content_growth"
+      "family_hard_skill_ref": "marketing_content_growth",
+      "short_desc_en": "The Online Advertising Specialist role in Marketing, Content & Growth suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "marketing_content_growth_07",
       "family": "marketing_content_growth",
       "title_fa": "تحلیلگر بازاریابی",
-      "title_en": "Marketing, Content & Growth 7",
+      "title_en": "Marketing Analyst",
       "short_desc_fa": "نقش تحلیلگر بازاریابی در حوزه بازاریابی و تولید محتوا تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2018,13 +2078,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "marketing_content_growth"
+      "family_hard_skill_ref": "marketing_content_growth",
+      "short_desc_en": "The Marketing Analyst role in Marketing, Content & Growth requires relevant experience and the ability to work independently."
     },
     {
       "id": "marketing_content_growth_08",
       "family": "marketing_content_growth",
       "title_fa": "کارشناس ایمیل مارکتینگ",
-      "title_en": "Marketing, Content & Growth 8",
+      "title_en": "Email Marketing Specialist",
       "short_desc_fa": "نقش کارشناس ایمیل مارکتینگ در حوزه بازاریابی و تولید محتوا برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -2050,13 +2111,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "marketing_content_growth"
+      "family_hard_skill_ref": "marketing_content_growth",
+      "short_desc_en": "The Email Marketing Specialist role in Marketing, Content & Growth suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "marketing_content_growth_09",
       "family": "marketing_content_growth",
       "title_fa": "مدیر برند",
-      "title_en": "Marketing, Content & Growth 9",
+      "title_en": "Brand Manager",
       "short_desc_fa": "نقش مدیر برند در حوزه بازاریابی و تولید محتوا تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2082,13 +2144,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "marketing_content_growth"
+      "family_hard_skill_ref": "marketing_content_growth",
+      "short_desc_en": "The Brand Manager role in Marketing, Content & Growth requires relevant experience and the ability to work independently."
     },
     {
       "id": "sales_partnerships_customer_success_01",
       "family": "sales_partnerships_customer_success",
       "title_fa": "کارشناس فروش",
-      "title_en": "Sales & Customer Success 1",
+      "title_en": "Sales Specialist",
       "short_desc_fa": "نقش کارشناس فروش در حوزه فروش و موفقیت مشتری برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -2114,13 +2177,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "sales_partnerships_customer_success"
+      "family_hard_skill_ref": "sales_partnerships_customer_success",
+      "short_desc_en": "The Sales Specialist role in Sales & Customer Success suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "sales_partnerships_customer_success_02",
       "family": "sales_partnerships_customer_success",
       "title_fa": "مدیر فروش",
-      "title_en": "Sales & Customer Success 2",
+      "title_en": "Sales Manager",
       "short_desc_fa": "نقش مدیر فروش در حوزه فروش و موفقیت مشتری برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -2146,13 +2210,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "sales_partnerships_customer_success"
+      "family_hard_skill_ref": "sales_partnerships_customer_success",
+      "short_desc_en": "The Sales Manager role in Sales & Customer Success suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "sales_partnerships_customer_success_03",
       "family": "sales_partnerships_customer_success",
       "title_fa": "کارشناس موفقیت مشتری",
-      "title_en": "Sales & Customer Success 3",
+      "title_en": "Customer Success Specialist",
       "short_desc_fa": "نقش کارشناس موفقیت مشتری در حوزه فروش و موفقیت مشتری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2178,13 +2243,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "sales_partnerships_customer_success"
+      "family_hard_skill_ref": "sales_partnerships_customer_success",
+      "short_desc_en": "The Customer Success Specialist role in Sales & Customer Success requires relevant experience and the ability to work independently."
     },
     {
       "id": "sales_partnerships_customer_success_04",
       "family": "sales_partnerships_customer_success",
       "title_fa": "کارشناس توسعه کسب‌وکار",
-      "title_en": "Sales & Customer Success 4",
+      "title_en": "Business Development Specialist",
       "short_desc_fa": "نقش کارشناس توسعه کسب‌وکار در حوزه فروش و موفقیت مشتری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2210,13 +2276,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "sales_partnerships_customer_success"
+      "family_hard_skill_ref": "sales_partnerships_customer_success",
+      "short_desc_en": "The Business Development Specialist role in Sales & Customer Success requires relevant experience and the ability to work independently."
     },
     {
       "id": "sales_partnerships_customer_success_05",
       "family": "sales_partnerships_customer_success",
       "title_fa": "کارشناس ارتباط با مشتری",
-      "title_en": "Sales & Customer Success 5",
+      "title_en": "Customer Relations Specialist",
       "short_desc_fa": "نقش کارشناس ارتباط با مشتری در حوزه فروش و موفقیت مشتری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2242,13 +2309,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "sales_partnerships_customer_success"
+      "family_hard_skill_ref": "sales_partnerships_customer_success",
+      "short_desc_en": "The Customer Relations Specialist role in Sales & Customer Success requires relevant experience and the ability to work independently."
     },
     {
       "id": "sales_partnerships_customer_success_06",
       "family": "sales_partnerships_customer_success",
       "title_fa": "کارشناس قرارداد و مذاکره",
-      "title_en": "Sales & Customer Success 6",
+      "title_en": "Contracts & Negotiation Specialist",
       "short_desc_fa": "نقش کارشناس قرارداد و مذاکره در حوزه فروش و موفقیت مشتری برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -2274,13 +2342,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "sales_partnerships_customer_success"
+      "family_hard_skill_ref": "sales_partnerships_customer_success",
+      "short_desc_en": "The Contracts & Negotiation Specialist role in Sales & Customer Success suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "sales_partnerships_customer_success_07",
       "family": "sales_partnerships_customer_success",
       "title_fa": "مدیر روابط و همکاری‌ها",
-      "title_en": "Sales & Customer Success 7",
+      "title_en": "Partnerships Manager",
       "short_desc_fa": "نقش مدیر روابط و همکاری‌ها در حوزه فروش و موفقیت مشتری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2306,13 +2375,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "sales_partnerships_customer_success"
+      "family_hard_skill_ref": "sales_partnerships_customer_success",
+      "short_desc_en": "The Partnerships Manager role in Sales & Customer Success requires relevant experience and the ability to work independently."
     },
     {
       "id": "sales_partnerships_customer_success_08",
       "family": "sales_partnerships_customer_success",
       "title_fa": "کارشناس پشتیبانی فروش",
-      "title_en": "Sales & Customer Success 8",
+      "title_en": "Sales Support Specialist",
       "short_desc_fa": "نقش کارشناس پشتیبانی فروش در حوزه فروش و موفقیت مشتری برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -2338,13 +2408,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "sales_partnerships_customer_success"
+      "family_hard_skill_ref": "sales_partnerships_customer_success",
+      "short_desc_en": "The Sales Support Specialist role in Sales & Customer Success suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "sales_partnerships_customer_success_09",
       "family": "sales_partnerships_customer_success",
       "title_fa": "کارشناس فروش داخلی",
-      "title_en": "Sales & Customer Success 9",
+      "title_en": "Inside Sales Specialist",
       "short_desc_fa": "نقش کارشناس فروش داخلی در حوزه فروش و موفقیت مشتری تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2370,13 +2441,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "sales_partnerships_customer_success"
+      "family_hard_skill_ref": "sales_partnerships_customer_success",
+      "short_desc_en": "The Inside Sales Specialist role in Sales & Customer Success requires relevant experience and the ability to work independently."
     },
     {
       "id": "finance_legal_compliance_01",
       "family": "finance_legal_compliance",
       "title_fa": "کارشناس مالی",
-      "title_en": "Finance & Legal 1",
+      "title_en": "Finance Specialist",
       "short_desc_fa": "نقش کارشناس مالی در حوزه مالی، حقوقی و انطباق برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -2402,13 +2474,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "finance_legal_compliance"
+      "family_hard_skill_ref": "finance_legal_compliance",
+      "short_desc_en": "The Finance Specialist role in Finance & Legal suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "finance_legal_compliance_02",
       "family": "finance_legal_compliance",
       "title_fa": "حسابدار",
-      "title_en": "Finance & Legal 2",
+      "title_en": "Accountant",
       "short_desc_fa": "نقش حسابدار در حوزه مالی، حقوقی و انطباق برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -2434,13 +2507,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "finance_legal_compliance"
+      "family_hard_skill_ref": "finance_legal_compliance",
+      "short_desc_en": "The Accountant role in Finance & Legal suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "finance_legal_compliance_03",
       "family": "finance_legal_compliance",
       "title_fa": "تحلیلگر مالی",
-      "title_en": "Finance & Legal 3",
+      "title_en": "Financial Analyst",
       "short_desc_fa": "نقش تحلیلگر مالی در حوزه مالی، حقوقی و انطباق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2466,13 +2540,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "finance_legal_compliance"
+      "family_hard_skill_ref": "finance_legal_compliance",
+      "short_desc_en": "The Financial Analyst role in Finance & Legal requires relevant experience and the ability to work independently."
     },
     {
       "id": "finance_legal_compliance_04",
       "family": "finance_legal_compliance",
       "title_fa": "کارشناس حقوقی",
-      "title_en": "Finance & Legal 4",
+      "title_en": "Legal Specialist",
       "short_desc_fa": "نقش کارشناس حقوقی در حوزه مالی، حقوقی و انطباق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2498,13 +2573,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "finance_legal_compliance"
+      "family_hard_skill_ref": "finance_legal_compliance",
+      "short_desc_en": "The Legal Specialist role in Finance & Legal requires relevant experience and the ability to work independently."
     },
     {
       "id": "finance_legal_compliance_05",
       "family": "finance_legal_compliance",
       "title_fa": "کارشناس انطباق",
-      "title_en": "Finance & Legal 5",
+      "title_en": "Compliance Specialist",
       "short_desc_fa": "نقش کارشناس انطباق در حوزه مالی، حقوقی و انطباق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2530,13 +2606,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "finance_legal_compliance"
+      "family_hard_skill_ref": "finance_legal_compliance",
+      "short_desc_en": "The Compliance Specialist role in Finance & Legal requires relevant experience and the ability to work independently."
     },
     {
       "id": "finance_legal_compliance_06",
       "family": "finance_legal_compliance",
       "title_fa": "کارشناس قراردادها",
-      "title_en": "Finance & Legal 6",
+      "title_en": "Contracts Specialist",
       "short_desc_fa": "نقش کارشناس قراردادها در حوزه مالی، حقوقی و انطباق برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -2562,13 +2639,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "finance_legal_compliance"
+      "family_hard_skill_ref": "finance_legal_compliance",
+      "short_desc_en": "The Contracts Specialist role in Finance & Legal suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "finance_legal_compliance_07",
       "family": "finance_legal_compliance",
       "title_fa": "مدیر مالی",
-      "title_en": "Finance & Legal 7",
+      "title_en": "Finance Manager",
       "short_desc_fa": "نقش مدیر مالی در حوزه مالی، حقوقی و انطباق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2594,13 +2672,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "finance_legal_compliance"
+      "family_hard_skill_ref": "finance_legal_compliance",
+      "short_desc_en": "The Finance Manager role in Finance & Legal requires relevant experience and the ability to work independently."
     },
     {
       "id": "finance_legal_compliance_08",
       "family": "finance_legal_compliance",
       "title_fa": "کارشناس کنترل داخلی",
-      "title_en": "Finance & Legal 8",
+      "title_en": "Internal Control Specialist",
       "short_desc_fa": "نقش کارشناس کنترل داخلی در حوزه مالی، حقوقی و انطباق برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -2626,13 +2705,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "finance_legal_compliance"
+      "family_hard_skill_ref": "finance_legal_compliance",
+      "short_desc_en": "The Internal Control Specialist role in Finance & Legal suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "finance_legal_compliance_09",
       "family": "finance_legal_compliance",
       "title_fa": "کارشناس بودجه و برنامه‌ریزی",
-      "title_en": "Finance & Legal 9",
+      "title_en": "Budgeting & Planning Specialist",
       "short_desc_fa": "نقش کارشناس بودجه و برنامه‌ریزی در حوزه مالی، حقوقی و انطباق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2658,13 +2738,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "finance_legal_compliance"
+      "family_hard_skill_ref": "finance_legal_compliance",
+      "short_desc_en": "The Budgeting & Planning Specialist role in Finance & Legal requires relevant experience and the ability to work independently."
     },
     {
       "id": "hr_admin_operations_01",
       "family": "hr_admin_operations",
       "title_fa": "کارشناس منابع انسانی",
-      "title_en": "People & Operations 1",
+      "title_en": "HR Specialist",
       "short_desc_fa": "نقش کارشناس منابع انسانی در حوزه منابع انسانی و عملیات برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -2690,13 +2771,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "hr_admin_operations"
+      "family_hard_skill_ref": "hr_admin_operations",
+      "short_desc_en": "The HR Specialist role in People & Operations suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "hr_admin_operations_02",
       "family": "hr_admin_operations",
       "title_fa": "کارشناس جذب و استخدام",
-      "title_en": "People & Operations 2",
+      "title_en": "Recruitment Specialist",
       "short_desc_fa": "نقش کارشناس جذب و استخدام در حوزه منابع انسانی و عملیات برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -2722,13 +2804,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "hr_admin_operations"
+      "family_hard_skill_ref": "hr_admin_operations",
+      "short_desc_en": "The Recruitment Specialist role in People & Operations suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "hr_admin_operations_03",
       "family": "hr_admin_operations",
       "title_fa": "کارشناس آموزش",
-      "title_en": "People & Operations 3",
+      "title_en": "Training Specialist",
       "short_desc_fa": "نقش کارشناس آموزش در حوزه منابع انسانی و عملیات تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2754,13 +2837,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "hr_admin_operations"
+      "family_hard_skill_ref": "hr_admin_operations",
+      "short_desc_en": "The Training Specialist role in People & Operations requires relevant experience and the ability to work independently."
     },
     {
       "id": "hr_admin_operations_04",
       "family": "hr_admin_operations",
       "title_fa": "کارشناس روابط کارکنان",
-      "title_en": "People & Operations 4",
+      "title_en": "Employee Relations Specialist",
       "short_desc_fa": "نقش کارشناس روابط کارکنان در حوزه منابع انسانی و عملیات تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2786,13 +2870,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "hr_admin_operations"
+      "family_hard_skill_ref": "hr_admin_operations",
+      "short_desc_en": "The Employee Relations Specialist role in People & Operations requires relevant experience and the ability to work independently."
     },
     {
       "id": "hr_admin_operations_05",
       "family": "hr_admin_operations",
       "title_fa": "مدیر عملیات",
-      "title_en": "People & Operations 5",
+      "title_en": "Operations Manager",
       "short_desc_fa": "نقش مدیر عملیات در حوزه منابع انسانی و عملیات تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2818,13 +2903,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "hr_admin_operations"
+      "family_hard_skill_ref": "hr_admin_operations",
+      "short_desc_en": "The Operations Manager role in People & Operations requires relevant experience and the ability to work independently."
     },
     {
       "id": "hr_admin_operations_06",
       "family": "hr_admin_operations",
       "title_fa": "کارشناس امور اداری",
-      "title_en": "People & Operations 6",
+      "title_en": "Administrative Specialist",
       "short_desc_fa": "نقش کارشناس امور اداری در حوزه منابع انسانی و عملیات برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -2850,13 +2936,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "hr_admin_operations"
+      "family_hard_skill_ref": "hr_admin_operations",
+      "short_desc_en": "The Administrative Specialist role in People & Operations suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "hr_admin_operations_07",
       "family": "hr_admin_operations",
       "title_fa": "کارشناس برنامه‌ریزی منابع",
-      "title_en": "People & Operations 7",
+      "title_en": "Resource Planning Specialist",
       "short_desc_fa": "نقش کارشناس برنامه‌ریزی منابع در حوزه منابع انسانی و عملیات تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2882,13 +2969,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "hr_admin_operations"
+      "family_hard_skill_ref": "hr_admin_operations",
+      "short_desc_en": "The Resource Planning Specialist role in People & Operations requires relevant experience and the ability to work independently."
     },
     {
       "id": "hr_admin_operations_08",
       "family": "hr_admin_operations",
       "title_fa": "مدیر اداری",
-      "title_en": "People & Operations 8",
+      "title_en": "Administrative Manager",
       "short_desc_fa": "نقش مدیر اداری در حوزه منابع انسانی و عملیات برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -2914,13 +3002,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "hr_admin_operations"
+      "family_hard_skill_ref": "hr_admin_operations",
+      "short_desc_en": "The Administrative Manager role in People & Operations suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "hr_admin_operations_09",
       "family": "hr_admin_operations",
       "title_fa": "کارشناس توسعه سازمانی",
-      "title_en": "People & Operations 9",
+      "title_en": "Organizational Development Specialist",
       "short_desc_fa": "نقش کارشناس توسعه سازمانی در حوزه منابع انسانی و عملیات تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -2946,13 +3035,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "hr_admin_operations"
+      "family_hard_skill_ref": "hr_admin_operations",
+      "short_desc_en": "The Organizational Development Specialist role in People & Operations requires relevant experience and the ability to work independently."
     },
     {
       "id": "research_education_training_01",
       "family": "research_education_training",
       "title_fa": "پژوهشگر",
-      "title_en": "Research & Learning 1",
+      "title_en": "Researcher",
       "short_desc_fa": "نقش پژوهشگر در حوزه پژوهش و آموزش برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -2978,13 +3068,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "research_education_training"
+      "family_hard_skill_ref": "research_education_training",
+      "short_desc_en": "The Researcher role in Research & Learning suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "research_education_training_02",
       "family": "research_education_training",
       "title_fa": "تحلیلگر پژوهش",
-      "title_en": "Research & Learning 2",
+      "title_en": "Research Analyst",
       "short_desc_fa": "نقش تحلیلگر پژوهش در حوزه پژوهش و آموزش برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -3010,13 +3101,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "research_education_training"
+      "family_hard_skill_ref": "research_education_training",
+      "short_desc_en": "The Research Analyst role in Research & Learning suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "research_education_training_03",
       "family": "research_education_training",
       "title_fa": "مدرس",
-      "title_en": "Research & Learning 3",
+      "title_en": "Instructor",
       "short_desc_fa": "نقش مدرس در حوزه پژوهش و آموزش تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -3042,13 +3134,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "research_education_training"
+      "family_hard_skill_ref": "research_education_training",
+      "short_desc_en": "The Instructor role in Research & Learning requires relevant experience and the ability to work independently."
     },
     {
       "id": "research_education_training_04",
       "family": "research_education_training",
       "title_fa": "طراح آموزشی",
-      "title_en": "Research & Learning 4",
+      "title_en": "Instructional Designer",
       "short_desc_fa": "نقش طراح آموزشی در حوزه پژوهش و آموزش تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -3074,13 +3167,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "research_education_training"
+      "family_hard_skill_ref": "research_education_training",
+      "short_desc_en": "The Instructional Designer role in Research & Learning requires relevant experience and the ability to work independently."
     },
     {
       "id": "research_education_training_05",
       "family": "research_education_training",
       "title_fa": "کارشناس آموزش سازمانی",
-      "title_en": "Research & Learning 5",
+      "title_en": "Corporate Training Specialist",
       "short_desc_fa": "نقش کارشناس آموزش سازمانی در حوزه پژوهش و آموزش تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -3106,13 +3200,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "research_education_training"
+      "family_hard_skill_ref": "research_education_training",
+      "short_desc_en": "The Corporate Training Specialist role in Research & Learning requires relevant experience and the ability to work independently."
     },
     {
       "id": "research_education_training_06",
       "family": "research_education_training",
       "title_fa": "تسهیل‌گر کارگاه",
-      "title_en": "Research & Learning 6",
+      "title_en": "Workshop Facilitator",
       "short_desc_fa": "نقش تسهیل‌گر کارگاه در حوزه پژوهش و آموزش برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -3138,13 +3233,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "research_education_training"
+      "family_hard_skill_ref": "research_education_training",
+      "short_desc_en": "The Workshop Facilitator role in Research & Learning suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "research_education_training_07",
       "family": "research_education_training",
       "title_fa": "تولیدکننده محتوای آموزشی",
-      "title_en": "Research & Learning 7",
+      "title_en": "Educational Content Creator",
       "short_desc_fa": "نقش تولیدکننده محتوای آموزشی در حوزه پژوهش و آموزش تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -3170,13 +3266,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "research_education_training"
+      "family_hard_skill_ref": "research_education_training",
+      "short_desc_en": "The Educational Content Creator role in Research & Learning requires relevant experience and the ability to work independently."
     },
     {
       "id": "research_education_training_08",
       "family": "research_education_training",
       "title_fa": "کارشناس ارزیابی یادگیری",
-      "title_en": "Research & Learning 8",
+      "title_en": "Learning Assessment Specialist",
       "short_desc_fa": "نقش کارشناس ارزیابی یادگیری در حوزه پژوهش و آموزش برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -3202,13 +3299,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "research_education_training"
+      "family_hard_skill_ref": "research_education_training",
+      "short_desc_en": "The Learning Assessment Specialist role in Research & Learning suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "research_education_training_09",
       "family": "research_education_training",
       "title_fa": "پژوهشگر کاربر",
-      "title_en": "Research & Learning 9",
+      "title_en": "User Researcher",
       "short_desc_fa": "نقش پژوهشگر کاربر در حوزه پژوهش و آموزش تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -3234,13 +3332,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "research_education_training"
+      "family_hard_skill_ref": "research_education_training",
+      "short_desc_en": "The User Researcher role in Research & Learning requires relevant experience and the ability to work independently."
     },
     {
       "id": "creative_media_01",
       "family": "creative_media",
       "title_fa": "طراح گرافیک",
-      "title_en": "Creative Media 1",
+      "title_en": "Graphic Designer",
       "short_desc_fa": "نقش طراح گرافیک در حوزه رسانه و محتوای خلاق برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -3266,13 +3365,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "creative_media"
+      "family_hard_skill_ref": "creative_media",
+      "short_desc_en": "The Graphic Designer role in Creative Media suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "creative_media_02",
       "family": "creative_media",
       "title_fa": "تدوین‌گر ویدیو",
-      "title_en": "Creative Media 2",
+      "title_en": "Video Editor",
       "short_desc_fa": "نقش تدوین‌گر ویدیو در حوزه رسانه و محتوای خلاق برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -3298,13 +3398,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "creative_media"
+      "family_hard_skill_ref": "creative_media",
+      "short_desc_en": "The Video Editor role in Creative Media suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "creative_media_03",
       "family": "creative_media",
       "title_fa": "تصویرساز",
-      "title_en": "Creative Media 3",
+      "title_en": "Illustrator",
       "short_desc_fa": "نقش تصویرساز در حوزه رسانه و محتوای خلاق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -3330,13 +3431,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "creative_media"
+      "family_hard_skill_ref": "creative_media",
+      "short_desc_en": "The Illustrator role in Creative Media requires relevant experience and the ability to work independently."
     },
     {
       "id": "creative_media_04",
       "family": "creative_media",
       "title_fa": "نویسنده محتوا",
-      "title_en": "Creative Media 4",
+      "title_en": "Content Writer",
       "short_desc_fa": "نقش نویسنده محتوا در حوزه رسانه و محتوای خلاق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -3362,13 +3464,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "creative_media"
+      "family_hard_skill_ref": "creative_media",
+      "short_desc_en": "The Content Writer role in Creative Media requires relevant experience and the ability to work independently."
     },
     {
       "id": "creative_media_05",
       "family": "creative_media",
       "title_fa": "عکاس",
-      "title_en": "Creative Media 5",
+      "title_en": "Photographer",
       "short_desc_fa": "نقش عکاس در حوزه رسانه و محتوای خلاق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -3394,13 +3497,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "creative_media"
+      "family_hard_skill_ref": "creative_media",
+      "short_desc_en": "The Photographer role in Creative Media requires relevant experience and the ability to work independently."
     },
     {
       "id": "creative_media_06",
       "family": "creative_media",
       "title_fa": "مدیر خلاق",
-      "title_en": "Creative Media 6",
+      "title_en": "Creative Director",
       "short_desc_fa": "نقش مدیر خلاق در حوزه رسانه و محتوای خلاق برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -3426,13 +3530,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "creative_media"
+      "family_hard_skill_ref": "creative_media",
+      "short_desc_en": "The Creative Director role in Creative Media suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "creative_media_07",
       "family": "creative_media",
       "title_fa": "کارشناس موشن گرافیک",
-      "title_en": "Creative Media 7",
+      "title_en": "Motion Graphics Specialist",
       "short_desc_fa": "نقش کارشناس موشن گرافیک در حوزه رسانه و محتوای خلاق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -3458,13 +3563,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "creative_media"
+      "family_hard_skill_ref": "creative_media",
+      "short_desc_en": "The Motion Graphics Specialist role in Creative Media requires relevant experience and the ability to work independently."
     },
     {
       "id": "creative_media_08",
       "family": "creative_media",
       "title_fa": "طراح هویت بصری",
-      "title_en": "Creative Media 8",
+      "title_en": "Visual Identity Designer",
       "short_desc_fa": "نقش طراح هویت بصری در حوزه رسانه و محتوای خلاق برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -3490,13 +3596,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "creative_media"
+      "family_hard_skill_ref": "creative_media",
+      "short_desc_en": "The Visual Identity Designer role in Creative Media suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "creative_media_09",
       "family": "creative_media",
       "title_fa": "تولیدکننده محتوای تصویری",
-      "title_en": "Creative Media 9",
+      "title_en": "Visual Content Creator",
       "short_desc_fa": "نقش تولیدکننده محتوای تصویری در حوزه رسانه و محتوای خلاق تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -3522,13 +3629,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "creative_media"
+      "family_hard_skill_ref": "creative_media",
+      "short_desc_en": "The Visual Content Creator role in Creative Media requires relevant experience and the ability to work independently."
     },
     {
       "id": "other_not_sure_01",
       "family": "other_not_sure",
       "title_fa": "کارشناس عمومی فناوری",
-      "title_en": "Other / Not Sure 1",
+      "title_en": "General Technology Specialist",
       "short_desc_fa": "نقش کارشناس عمومی فناوری در حوزه حوزه‌های دیگر برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -3554,13 +3662,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "other_not_sure"
+      "family_hard_skill_ref": "other_not_sure",
+      "short_desc_en": "The General Technology Specialist role in Other / Not Sure suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "other_not_sure_02",
       "family": "other_not_sure",
       "title_fa": "دستیار پروژه",
-      "title_en": "Other / Not Sure 2",
+      "title_en": "Project Assistant",
       "short_desc_fa": "نقش دستیار پروژه در حوزه حوزه‌های دیگر برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -3586,13 +3695,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "other_not_sure"
+      "family_hard_skill_ref": "other_not_sure",
+      "short_desc_en": "The Project Assistant role in Other / Not Sure suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "other_not_sure_03",
       "family": "other_not_sure",
       "title_fa": "کارآموز فناوری",
-      "title_en": "Other / Not Sure 3",
+      "title_en": "Technology Intern",
       "short_desc_fa": "نقش کارآموز فناوری در حوزه حوزه‌های دیگر تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -3618,13 +3728,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "other_not_sure"
+      "family_hard_skill_ref": "other_not_sure",
+      "short_desc_en": "The Technology Intern role in Other / Not Sure requires relevant experience and the ability to work independently."
     },
     {
       "id": "other_not_sure_04",
       "family": "other_not_sure",
       "title_fa": "کارشناس پشتیبانی عمومی",
-      "title_en": "Other / Not Sure 4",
+      "title_en": "General Support Specialist",
       "short_desc_fa": "نقش کارشناس پشتیبانی عمومی در حوزه حوزه‌های دیگر تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -3650,13 +3761,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "other_not_sure"
+      "family_hard_skill_ref": "other_not_sure",
+      "short_desc_en": "The General Support Specialist role in Other / Not Sure requires relevant experience and the ability to work independently."
     },
     {
       "id": "other_not_sure_05",
       "family": "other_not_sure",
       "title_fa": "هماهنگ‌کننده پروژه",
-      "title_en": "Other / Not Sure 5",
+      "title_en": "Project Coordinator",
       "short_desc_fa": "نقش هماهنگ‌کننده پروژه در حوزه حوزه‌های دیگر تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -3682,13 +3794,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "other_not_sure"
+      "family_hard_skill_ref": "other_not_sure",
+      "short_desc_en": "The Project Coordinator role in Other / Not Sure requires relevant experience and the ability to work independently."
     },
     {
       "id": "other_not_sure_06",
       "family": "other_not_sure",
       "title_fa": "کارشناس چندمهارتی",
-      "title_en": "Other / Not Sure 6",
+      "title_en": "Multi-Skilled Specialist",
       "short_desc_fa": "نقش کارشناس چندمهارتی در حوزه حوزه‌های دیگر برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -3714,13 +3827,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "other_not_sure"
+      "family_hard_skill_ref": "other_not_sure",
+      "short_desc_en": "The Multi-Skilled Specialist role in Other / Not Sure suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "other_not_sure_07",
       "family": "other_not_sure",
       "title_fa": "دستیار عملیات",
-      "title_en": "Other / Not Sure 7",
+      "title_en": "Operations Assistant",
       "short_desc_fa": "نقش دستیار عملیات در حوزه حوزه‌های دیگر تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -3746,13 +3860,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "other_not_sure"
+      "family_hard_skill_ref": "other_not_sure",
+      "short_desc_en": "The Operations Assistant role in Other / Not Sure requires relevant experience and the ability to work independently."
     },
     {
       "id": "other_not_sure_08",
       "family": "other_not_sure",
       "title_fa": "نقش تازه‌کار فناوری",
-      "title_en": "Other / Not Sure 8",
+      "title_en": "Entry-Level Technology Role",
       "short_desc_fa": "نقش نقش تازه‌کار فناوری در حوزه حوزه‌های دیگر برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -3778,13 +3893,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "other_not_sure"
+      "family_hard_skill_ref": "other_not_sure",
+      "short_desc_en": "The Entry-Level Technology Role role in Other / Not Sure suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "other_not_sure_09",
       "family": "other_not_sure",
       "title_fa": "نقش چندحوزه‌ای",
-      "title_en": "Other / Not Sure 9",
+      "title_en": "Multi-Domain Role",
       "short_desc_fa": "نقش نقش چندحوزه‌ای در حوزه حوزه‌های دیگر تجربه مرتبط و توان اجرای مستقل کارها را می‌طلبد.",
       "entry_level_friendly": false,
       "riasec_top": [
@@ -3810,13 +3926,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "other_not_sure"
+      "family_hard_skill_ref": "other_not_sure",
+      "short_desc_en": "The Multi-Domain Role role in Other / Not Sure requires relevant experience and the ability to work independently."
     },
     {
       "id": "software_engineering_extra",
       "family": "software_engineering",
       "title_fa": "توسعه‌دهنده ابزارهای داخلی",
-      "title_en": "Software Engineering Specialist",
+      "title_en": "Internal Tools Developer",
       "short_desc_fa": "نقش توسعه‌دهنده ابزارهای داخلی در حوزه مهندسی نرم‌افزار برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -3842,13 +3959,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "software_engineering"
+      "family_hard_skill_ref": "software_engineering",
+      "short_desc_en": "The Internal Tools Developer role in Software Engineering suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "data_ai_extra",
       "family": "data_ai",
       "title_fa": "کارشناس گزارش‌سازی داده",
-      "title_en": "Data & AI Specialist",
+      "title_en": "Data Reporting Specialist",
       "short_desc_fa": "نقش کارشناس گزارش‌سازی داده در حوزه داده و هوش مصنوعی برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -3874,13 +3992,14 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "data_ai"
+      "family_hard_skill_ref": "data_ai",
+      "short_desc_en": "The Data Reporting Specialist role in Data & AI suits getting started and focuses on fast learning and teamwork."
     },
     {
       "id": "other_not_sure_extra",
       "family": "other_not_sure",
       "title_fa": "علاقه‌مند به چند حوزه",
-      "title_en": "Other / Not Sure Specialist",
+      "title_en": "Multi-Domain Enthusiast",
       "short_desc_fa": "نقش علاقه‌مند به چند حوزه در حوزه حوزه‌های دیگر برای شروع همکاری مناسب است و بر پایه یادگیری سریع و کار تیمی تمرکز دارد.",
       "entry_level_friendly": true,
       "riasec_top": [
@@ -3906,7 +4025,8 @@
           "weight": 0.5
         }
       },
-      "family_hard_skill_ref": "other_not_sure"
+      "family_hard_skill_ref": "other_not_sure",
+      "short_desc_en": "The Multi-Domain Enthusiast role in Other / Not Sure suits getting started and focuses on fast learning and teamwork."
     }
   ],
   "items": [
@@ -3921,29 +4041,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I'd like to work in business analysis and product management and learn its specialized skills."
     },
     {
       "id": "HS-ROLE-CREATIVE_MEDIA",
@@ -3956,29 +4082,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I'd like to work in media and creative content and learn its specialized skills."
     },
     {
       "id": "HS-ROLE-DATA_AI",
@@ -3991,29 +4123,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I'd like to work in data and AI and learn its specialized skills."
     },
     {
       "id": "HS-ROLE-FINANCE_LEGAL_COMPLIANCE",
@@ -4026,29 +4164,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I'd like to work in finance, legal, and compliance and learn its specialized skills."
     },
     {
       "id": "HS-ROLE-HR_ADMIN_OPERATIONS",
@@ -4061,29 +4205,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I'd like to work in HR and operations and learn its specialized skills."
     },
     {
       "id": "HS-ROLE-IT_INFRA_SUPPORT",
@@ -4096,29 +4246,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I'd like to work in IT infrastructure and support and learn its specialized skills."
     },
     {
       "id": "HS-ROLE-MARKETING_CONTENT_GROWTH",
@@ -4131,29 +4287,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I'd like to work in marketing and content production and learn its specialized skills."
     },
     {
       "id": "HS-ROLE-OTHER_NOT_SURE",
@@ -4166,29 +4328,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I'd like to work in other fields and learn their specialized skills."
     },
     {
       "id": "HS-ROLE-PRODUCT_DESIGN",
@@ -4201,29 +4369,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I'd like to work in product design and learn its specialized skills."
     },
     {
       "id": "HS-ROLE-QA_DEVOPS_SECURITY",
@@ -4236,29 +4410,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I'd like to work in quality, DevOps, and security and learn its specialized skills."
     },
     {
       "id": "HS-ROLE-RESEARCH_EDUCATION_TRAINING",
@@ -4271,29 +4451,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I'd like to work in research and education and learn its specialized skills."
     },
     {
       "id": "HS-ROLE-SALES_PARTNERSHIPS_CUSTOMER_SUCCESS",
@@ -4306,29 +4492,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I'd like to work in sales and customer success and learn its specialized skills."
     },
     {
       "id": "HS-ROLE-SOFTWARE_ENGINEERING",
@@ -4341,29 +4533,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I'd like to work in software engineering and learn its specialized skills."
     },
     {
       "id": "HS-QUIZ-SOFTWARE_ENGINEERING-01",
@@ -4376,19 +4574,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم.",
+          "text_en": "I first clarify the conditions and goals, then start."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم.",
+          "text_en": "I carry out the fastest route without checking."
         },
         {
           "id": "o2",
-          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم.",
+          "text_en": "I clarify goals, scope, and success criteria with the team and lock in the first step."
         },
         {
           "id": "o3",
-          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند.",
+          "text_en": "I wait for others to decide."
         }
       ],
       "reverse": false,
@@ -4399,7 +4601,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "To start work on a software engineering problem, which step is more logical?"
     },
     {
       "id": "HS-QUIZ-SOFTWARE_ENGINEERING-02",
@@ -4412,19 +4615,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم.",
+          "text_en": "I do the work by my previous habit."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بازبینی تحویل می‌دهم."
+          "text_fa": "بدون بازبینی تحویل می‌دهم.",
+          "text_en": "I deliver without review."
         },
         {
           "id": "o2",
-          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم.",
+          "text_en": "I set the quality criterion before starting and compare against it at the end."
         },
         {
           "id": "o3",
-          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم.",
+          "text_en": "I leave quality to the next stage."
         }
       ],
       "reverse": false,
@@ -4435,7 +4642,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For high-quality delivery in software engineering, which action is more important?"
     },
     {
       "id": "HS-QUIZ-SOFTWARE_ENGINEERING-03",
@@ -4448,19 +4656,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم.",
+          "text_en": "I guess and continue."
         },
         {
           "id": "o1",
-          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد.",
+          "text_en": "I stop work until someone asks."
         },
         {
           "id": "o2",
-          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم.",
+          "text_en": "I ask clear questions, record assumptions, and clarify the path."
         },
         {
           "id": "o3",
-          "text_fa": "ابهام را نادیده می‌گیرم."
+          "text_fa": "ابهام را نادیده می‌گیرم.",
+          "text_en": "I ignore the ambiguity."
         }
       ],
       "reverse": false,
@@ -4471,7 +4683,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When ambiguity arises in a software engineering project, what do you do?"
     },
     {
       "id": "HS-QUIZ-SOFTWARE_ENGINEERING-04",
@@ -4484,19 +4697,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم.",
+          "text_en": "I keep information to myself."
         },
         {
           "id": "o1",
-          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+          "text_fa": "فقط در پایان کار گزارش می‌دهم.",
+          "text_en": "I report only at the end of the work."
         },
         {
           "id": "o2",
-          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم.",
+          "text_en": "I regularly and transparently tell the team the status of the work."
         },
         {
           "id": "o3",
-          "text_fa": "بی‌هدف جلسه می‌گذارم."
+          "text_fa": "بی‌هدف جلسه می‌گذارم.",
+          "text_en": "I hold meetings without a purpose."
         }
       ],
       "reverse": false,
@@ -4507,7 +4724,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For better collaboration in software engineering, which behavior is more effective?"
     },
     {
       "id": "HS-QUIZ-SOFTWARE_ENGINEERING-05",
@@ -4520,19 +4738,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید.",
+          "text_en": "I wait for a training opportunity to arise."
         },
         {
           "id": "o1",
-          "text_fa": "روی روش‌های قدیمی می‌مانم."
+          "text_fa": "روی روش‌های قدیمی می‌مانم.",
+          "text_en": "I stay with the old methods."
         },
         {
           "id": "o2",
-          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم.",
+          "text_en": "I get feedback, practice the new skill, and measure the result."
         },
         {
           "id": "o3",
-          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم.",
+          "text_en": "I try all methods at once."
         }
       ],
       "reverse": false,
@@ -4543,7 +4765,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For growth in software engineering, which approach is more suitable?"
     },
     {
       "id": "HS-QUIZ-DATA_AI-01",
@@ -4556,19 +4779,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم.",
+          "text_en": "I first clarify the conditions and goals, then start."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم.",
+          "text_en": "I carry out the fastest route without checking."
         },
         {
           "id": "o2",
-          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم.",
+          "text_en": "I clarify goals, scope, and success criteria with the team and lock in the first step."
         },
         {
           "id": "o3",
-          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند.",
+          "text_en": "I wait for others to decide."
         }
       ],
       "reverse": false,
@@ -4579,7 +4806,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "To start work on a Data and AI problem, which step is more logical?"
     },
     {
       "id": "HS-QUIZ-DATA_AI-02",
@@ -4592,19 +4820,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم.",
+          "text_en": "I do the work by my previous habit."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بازبینی تحویل می‌دهم."
+          "text_fa": "بدون بازبینی تحویل می‌دهم.",
+          "text_en": "I deliver without review."
         },
         {
           "id": "o2",
-          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم.",
+          "text_en": "I set the quality criterion before starting and compare against it at the end."
         },
         {
           "id": "o3",
-          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم.",
+          "text_en": "I leave quality to the next stage."
         }
       ],
       "reverse": false,
@@ -4615,7 +4847,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For high-quality delivery in Data and AI, which action is more important?"
     },
     {
       "id": "HS-QUIZ-DATA_AI-03",
@@ -4628,19 +4861,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم.",
+          "text_en": "I guess and continue."
         },
         {
           "id": "o1",
-          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد.",
+          "text_en": "I stop work until someone asks."
         },
         {
           "id": "o2",
-          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم.",
+          "text_en": "I ask clear questions, record assumptions, and clarify the path."
         },
         {
           "id": "o3",
-          "text_fa": "ابهام را نادیده می‌گیرم."
+          "text_fa": "ابهام را نادیده می‌گیرم.",
+          "text_en": "I ignore the ambiguity."
         }
       ],
       "reverse": false,
@@ -4651,7 +4888,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When ambiguity arises in a Data and AI project, what do you do?"
     },
     {
       "id": "HS-QUIZ-DATA_AI-04",
@@ -4664,19 +4902,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم.",
+          "text_en": "I keep information to myself."
         },
         {
           "id": "o1",
-          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+          "text_fa": "فقط در پایان کار گزارش می‌دهم.",
+          "text_en": "I report only at the end of the work."
         },
         {
           "id": "o2",
-          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم.",
+          "text_en": "I regularly and transparently tell the team the status of the work."
         },
         {
           "id": "o3",
-          "text_fa": "بی‌هدف جلسه می‌گذارم."
+          "text_fa": "بی‌هدف جلسه می‌گذارم.",
+          "text_en": "I hold meetings without a purpose."
         }
       ],
       "reverse": false,
@@ -4687,7 +4929,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For better collaboration in Data and AI, which behavior is more effective?"
     },
     {
       "id": "HS-QUIZ-DATA_AI-05",
@@ -4700,19 +4943,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید.",
+          "text_en": "I wait for a training opportunity to arise."
         },
         {
           "id": "o1",
-          "text_fa": "روی روش‌های قدیمی می‌مانم."
+          "text_fa": "روی روش‌های قدیمی می‌مانم.",
+          "text_en": "I stay with the old methods."
         },
         {
           "id": "o2",
-          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم.",
+          "text_en": "I get feedback, practice the new skill, and measure the result."
         },
         {
           "id": "o3",
-          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم.",
+          "text_en": "I try all methods at once."
         }
       ],
       "reverse": false,
@@ -4723,7 +4970,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For growth in Data and AI, which approach is more suitable?"
     },
     {
       "id": "HS-QUIZ-PRODUCT_DESIGN-01",
@@ -4736,19 +4984,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم.",
+          "text_en": "I first clarify the conditions and goals, then start."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم.",
+          "text_en": "I carry out the fastest route without checking."
         },
         {
           "id": "o2",
-          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم.",
+          "text_en": "I clarify goals, scope, and success criteria with the team and lock in the first step."
         },
         {
           "id": "o3",
-          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند.",
+          "text_en": "I wait for others to decide."
         }
       ],
       "reverse": false,
@@ -4759,7 +5011,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "To start work on a Product Design problem, which step is more logical?"
     },
     {
       "id": "HS-QUIZ-PRODUCT_DESIGN-02",
@@ -4772,19 +5025,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم.",
+          "text_en": "I do the work by my previous habit."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بازبینی تحویل می‌دهم."
+          "text_fa": "بدون بازبینی تحویل می‌دهم.",
+          "text_en": "I deliver without review."
         },
         {
           "id": "o2",
-          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم.",
+          "text_en": "I set the quality criterion before starting and compare against it at the end."
         },
         {
           "id": "o3",
-          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم.",
+          "text_en": "I leave quality to the next stage."
         }
       ],
       "reverse": false,
@@ -4795,7 +5052,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For high-quality delivery in Product Design, which action is more important?"
     },
     {
       "id": "HS-QUIZ-PRODUCT_DESIGN-03",
@@ -4808,19 +5066,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم.",
+          "text_en": "I guess and continue."
         },
         {
           "id": "o1",
-          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد.",
+          "text_en": "I stop work until someone asks."
         },
         {
           "id": "o2",
-          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم.",
+          "text_en": "I ask clear questions, record assumptions, and clarify the path."
         },
         {
           "id": "o3",
-          "text_fa": "ابهام را نادیده می‌گیرم."
+          "text_fa": "ابهام را نادیده می‌گیرم.",
+          "text_en": "I ignore the ambiguity."
         }
       ],
       "reverse": false,
@@ -4831,7 +5093,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When ambiguity arises in a Product Design project, what do you do?"
     },
     {
       "id": "HS-QUIZ-PRODUCT_DESIGN-04",
@@ -4844,19 +5107,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم.",
+          "text_en": "I keep information to myself."
         },
         {
           "id": "o1",
-          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+          "text_fa": "فقط در پایان کار گزارش می‌دهم.",
+          "text_en": "I report only at the end of the work."
         },
         {
           "id": "o2",
-          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم.",
+          "text_en": "I regularly and transparently tell the team the status of the work."
         },
         {
           "id": "o3",
-          "text_fa": "بی‌هدف جلسه می‌گذارم."
+          "text_fa": "بی‌هدف جلسه می‌گذارم.",
+          "text_en": "I hold meetings without a purpose."
         }
       ],
       "reverse": false,
@@ -4867,7 +5134,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For better collaboration in Product Design, which behavior is more effective?"
     },
     {
       "id": "HS-QUIZ-PRODUCT_DESIGN-05",
@@ -4880,19 +5148,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید.",
+          "text_en": "I wait for a training opportunity to arise."
         },
         {
           "id": "o1",
-          "text_fa": "روی روش‌های قدیمی می‌مانم."
+          "text_fa": "روی روش‌های قدیمی می‌مانم.",
+          "text_en": "I stay with the old methods."
         },
         {
           "id": "o2",
-          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم.",
+          "text_en": "I get feedback, practice the new skill, and measure the result."
         },
         {
           "id": "o3",
-          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم.",
+          "text_en": "I try all methods at once."
         }
       ],
       "reverse": false,
@@ -4903,7 +5175,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For growth in Product Design, which approach is more suitable?"
     },
     {
       "id": "HS-QUIZ-QA_DEVOPS_SECURITY-01",
@@ -4916,19 +5189,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم.",
+          "text_en": "I first clarify the conditions and goals, then start."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم.",
+          "text_en": "I carry out the fastest route without checking."
         },
         {
           "id": "o2",
-          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم.",
+          "text_en": "I clarify goals, scope, and success criteria with the team and lock in the first step."
         },
         {
           "id": "o3",
-          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند.",
+          "text_en": "I wait for others to decide."
         }
       ],
       "reverse": false,
@@ -4939,7 +5216,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "To start work on a QA, DevOps and Security problem, which step is more logical?"
     },
     {
       "id": "HS-QUIZ-QA_DEVOPS_SECURITY-02",
@@ -4952,19 +5230,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم.",
+          "text_en": "I do the work by my previous habit."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بازبینی تحویل می‌دهم."
+          "text_fa": "بدون بازبینی تحویل می‌دهم.",
+          "text_en": "I deliver without review."
         },
         {
           "id": "o2",
-          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم.",
+          "text_en": "I set the quality criterion before starting and compare against it at the end."
         },
         {
           "id": "o3",
-          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم.",
+          "text_en": "I leave quality to the next stage."
         }
       ],
       "reverse": false,
@@ -4975,7 +5257,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For high-quality delivery in QA, DevOps and Security, which action is more important?"
     },
     {
       "id": "HS-QUIZ-QA_DEVOPS_SECURITY-03",
@@ -4988,19 +5271,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم.",
+          "text_en": "I guess and continue."
         },
         {
           "id": "o1",
-          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد.",
+          "text_en": "I stop work until someone asks."
         },
         {
           "id": "o2",
-          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم.",
+          "text_en": "I ask clear questions, record assumptions, and clarify the path."
         },
         {
           "id": "o3",
-          "text_fa": "ابهام را نادیده می‌گیرم."
+          "text_fa": "ابهام را نادیده می‌گیرم.",
+          "text_en": "I ignore the ambiguity."
         }
       ],
       "reverse": false,
@@ -5011,7 +5298,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When ambiguity arises in a QA, DevOps and Security project, what do you do?"
     },
     {
       "id": "HS-QUIZ-QA_DEVOPS_SECURITY-04",
@@ -5024,19 +5312,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم.",
+          "text_en": "I keep information to myself."
         },
         {
           "id": "o1",
-          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+          "text_fa": "فقط در پایان کار گزارش می‌دهم.",
+          "text_en": "I report only at the end of the work."
         },
         {
           "id": "o2",
-          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم.",
+          "text_en": "I regularly and transparently tell the team the status of the work."
         },
         {
           "id": "o3",
-          "text_fa": "بی‌هدف جلسه می‌گذارم."
+          "text_fa": "بی‌هدف جلسه می‌گذارم.",
+          "text_en": "I hold meetings without a purpose."
         }
       ],
       "reverse": false,
@@ -5047,7 +5339,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For better collaboration in QA, DevOps and Security, which behavior is more effective?"
     },
     {
       "id": "HS-QUIZ-QA_DEVOPS_SECURITY-05",
@@ -5060,19 +5353,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید.",
+          "text_en": "I wait for a training opportunity to arise."
         },
         {
           "id": "o1",
-          "text_fa": "روی روش‌های قدیمی می‌مانم."
+          "text_fa": "روی روش‌های قدیمی می‌مانم.",
+          "text_en": "I stay with the old methods."
         },
         {
           "id": "o2",
-          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم.",
+          "text_en": "I get feedback, practice the new skill, and measure the result."
         },
         {
           "id": "o3",
-          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم.",
+          "text_en": "I try all methods at once."
         }
       ],
       "reverse": false,
@@ -5083,7 +5380,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For growth in QA, DevOps and Security, which approach is more suitable?"
     },
     {
       "id": "HS-QUIZ-IT_INFRA_SUPPORT-01",
@@ -5096,19 +5394,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم.",
+          "text_en": "I first clarify the conditions and goals, then start."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم.",
+          "text_en": "I carry out the fastest route without checking."
         },
         {
           "id": "o2",
-          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم.",
+          "text_en": "I clarify goals, scope, and success criteria with the team and lock in the first step."
         },
         {
           "id": "o3",
-          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند.",
+          "text_en": "I wait for others to decide."
         }
       ],
       "reverse": false,
@@ -5119,7 +5421,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "To start work on a IT Infrastructure and Support problem, which step is more logical?"
     },
     {
       "id": "HS-QUIZ-IT_INFRA_SUPPORT-02",
@@ -5132,19 +5435,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم.",
+          "text_en": "I do the work by my previous habit."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بازبینی تحویل می‌دهم."
+          "text_fa": "بدون بازبینی تحویل می‌دهم.",
+          "text_en": "I deliver without review."
         },
         {
           "id": "o2",
-          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم.",
+          "text_en": "I set the quality criterion before starting and compare against it at the end."
         },
         {
           "id": "o3",
-          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم.",
+          "text_en": "I leave quality to the next stage."
         }
       ],
       "reverse": false,
@@ -5155,7 +5462,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For high-quality delivery in IT Infrastructure and Support, which action is more important?"
     },
     {
       "id": "HS-QUIZ-IT_INFRA_SUPPORT-03",
@@ -5168,19 +5476,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم.",
+          "text_en": "I guess and continue."
         },
         {
           "id": "o1",
-          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد.",
+          "text_en": "I stop work until someone asks."
         },
         {
           "id": "o2",
-          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم.",
+          "text_en": "I ask clear questions, record assumptions, and clarify the path."
         },
         {
           "id": "o3",
-          "text_fa": "ابهام را نادیده می‌گیرم."
+          "text_fa": "ابهام را نادیده می‌گیرم.",
+          "text_en": "I ignore the ambiguity."
         }
       ],
       "reverse": false,
@@ -5191,7 +5503,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When ambiguity arises in a IT Infrastructure and Support project, what do you do?"
     },
     {
       "id": "HS-QUIZ-IT_INFRA_SUPPORT-04",
@@ -5204,19 +5517,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم.",
+          "text_en": "I keep information to myself."
         },
         {
           "id": "o1",
-          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+          "text_fa": "فقط در پایان کار گزارش می‌دهم.",
+          "text_en": "I report only at the end of the work."
         },
         {
           "id": "o2",
-          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم.",
+          "text_en": "I regularly and transparently tell the team the status of the work."
         },
         {
           "id": "o3",
-          "text_fa": "بی‌هدف جلسه می‌گذارم."
+          "text_fa": "بی‌هدف جلسه می‌گذارم.",
+          "text_en": "I hold meetings without a purpose."
         }
       ],
       "reverse": false,
@@ -5227,7 +5544,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For better collaboration in IT Infrastructure and Support, which behavior is more effective?"
     },
     {
       "id": "HS-QUIZ-IT_INFRA_SUPPORT-05",
@@ -5240,19 +5558,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید.",
+          "text_en": "I wait for a training opportunity to arise."
         },
         {
           "id": "o1",
-          "text_fa": "روی روش‌های قدیمی می‌مانم."
+          "text_fa": "روی روش‌های قدیمی می‌مانم.",
+          "text_en": "I stay with the old methods."
         },
         {
           "id": "o2",
-          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم.",
+          "text_en": "I get feedback, practice the new skill, and measure the result."
         },
         {
           "id": "o3",
-          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم.",
+          "text_en": "I try all methods at once."
         }
       ],
       "reverse": false,
@@ -5263,7 +5585,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For growth in IT Infrastructure and Support, which approach is more suitable?"
     },
     {
       "id": "HS-QUIZ-BUSINESS_ANALYSIS_PM-01",
@@ -5276,19 +5599,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم.",
+          "text_en": "I first clarify the conditions and goals, then start."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم.",
+          "text_en": "I carry out the fastest route without checking."
         },
         {
           "id": "o2",
-          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم.",
+          "text_en": "I clarify goals, scope, and success criteria with the team and lock in the first step."
         },
         {
           "id": "o3",
-          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند.",
+          "text_en": "I wait for others to decide."
         }
       ],
       "reverse": false,
@@ -5299,7 +5626,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "To start work on a Business Analysis and Product Management problem, which step is more logical?"
     },
     {
       "id": "HS-QUIZ-BUSINESS_ANALYSIS_PM-02",
@@ -5312,19 +5640,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم.",
+          "text_en": "I do the work by my previous habit."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بازبینی تحویل می‌دهم."
+          "text_fa": "بدون بازبینی تحویل می‌دهم.",
+          "text_en": "I deliver without review."
         },
         {
           "id": "o2",
-          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم.",
+          "text_en": "I set the quality criterion before starting and compare against it at the end."
         },
         {
           "id": "o3",
-          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم.",
+          "text_en": "I leave quality to the next stage."
         }
       ],
       "reverse": false,
@@ -5335,7 +5667,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For high-quality delivery in Business Analysis and Product Management, which action is more important?"
     },
     {
       "id": "HS-QUIZ-BUSINESS_ANALYSIS_PM-03",
@@ -5348,19 +5681,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم.",
+          "text_en": "I guess and continue."
         },
         {
           "id": "o1",
-          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد.",
+          "text_en": "I stop work until someone asks."
         },
         {
           "id": "o2",
-          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم.",
+          "text_en": "I ask clear questions, record assumptions, and clarify the path."
         },
         {
           "id": "o3",
-          "text_fa": "ابهام را نادیده می‌گیرم."
+          "text_fa": "ابهام را نادیده می‌گیرم.",
+          "text_en": "I ignore the ambiguity."
         }
       ],
       "reverse": false,
@@ -5371,7 +5708,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When ambiguity arises in a Business Analysis and Product Management project, what do you do?"
     },
     {
       "id": "HS-QUIZ-BUSINESS_ANALYSIS_PM-04",
@@ -5384,19 +5722,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم.",
+          "text_en": "I keep information to myself."
         },
         {
           "id": "o1",
-          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+          "text_fa": "فقط در پایان کار گزارش می‌دهم.",
+          "text_en": "I report only at the end of the work."
         },
         {
           "id": "o2",
-          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم.",
+          "text_en": "I regularly and transparently tell the team the status of the work."
         },
         {
           "id": "o3",
-          "text_fa": "بی‌هدف جلسه می‌گذارم."
+          "text_fa": "بی‌هدف جلسه می‌گذارم.",
+          "text_en": "I hold meetings without a purpose."
         }
       ],
       "reverse": false,
@@ -5407,7 +5749,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For better collaboration in Business Analysis and Product Management, which behavior is more effective?"
     },
     {
       "id": "HS-QUIZ-BUSINESS_ANALYSIS_PM-05",
@@ -5420,19 +5763,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید.",
+          "text_en": "I wait for a training opportunity to arise."
         },
         {
           "id": "o1",
-          "text_fa": "روی روش‌های قدیمی می‌مانم."
+          "text_fa": "روی روش‌های قدیمی می‌مانم.",
+          "text_en": "I stay with the old methods."
         },
         {
           "id": "o2",
-          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم.",
+          "text_en": "I get feedback, practice the new skill, and measure the result."
         },
         {
           "id": "o3",
-          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم.",
+          "text_en": "I try all methods at once."
         }
       ],
       "reverse": false,
@@ -5443,7 +5790,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For growth in Business Analysis and Product Management, which approach is more suitable?"
     },
     {
       "id": "HS-QUIZ-MARKETING_CONTENT_GROWTH-01",
@@ -5456,19 +5804,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم.",
+          "text_en": "I first clarify the conditions and goals, then start."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم.",
+          "text_en": "I carry out the fastest route without checking."
         },
         {
           "id": "o2",
-          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم.",
+          "text_en": "I clarify goals, scope, and success criteria with the team and lock in the first step."
         },
         {
           "id": "o3",
-          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند.",
+          "text_en": "I wait for others to decide."
         }
       ],
       "reverse": false,
@@ -5479,7 +5831,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "To start work on a Marketing, Content and Growth problem, which step is more logical?"
     },
     {
       "id": "HS-QUIZ-MARKETING_CONTENT_GROWTH-02",
@@ -5492,19 +5845,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم.",
+          "text_en": "I do the work by my previous habit."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بازبینی تحویل می‌دهم."
+          "text_fa": "بدون بازبینی تحویل می‌دهم.",
+          "text_en": "I deliver without review."
         },
         {
           "id": "o2",
-          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم.",
+          "text_en": "I set the quality criterion before starting and compare against it at the end."
         },
         {
           "id": "o3",
-          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم.",
+          "text_en": "I leave quality to the next stage."
         }
       ],
       "reverse": false,
@@ -5515,7 +5872,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For high-quality delivery in Marketing, Content and Growth, which action is more important?"
     },
     {
       "id": "HS-QUIZ-MARKETING_CONTENT_GROWTH-03",
@@ -5528,19 +5886,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم.",
+          "text_en": "I guess and continue."
         },
         {
           "id": "o1",
-          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد.",
+          "text_en": "I stop work until someone asks."
         },
         {
           "id": "o2",
-          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم.",
+          "text_en": "I ask clear questions, record assumptions, and clarify the path."
         },
         {
           "id": "o3",
-          "text_fa": "ابهام را نادیده می‌گیرم."
+          "text_fa": "ابهام را نادیده می‌گیرم.",
+          "text_en": "I ignore the ambiguity."
         }
       ],
       "reverse": false,
@@ -5551,7 +5913,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When ambiguity arises in a Marketing, Content and Growth project, what do you do?"
     },
     {
       "id": "HS-QUIZ-MARKETING_CONTENT_GROWTH-04",
@@ -5564,19 +5927,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم.",
+          "text_en": "I keep information to myself."
         },
         {
           "id": "o1",
-          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+          "text_fa": "فقط در پایان کار گزارش می‌دهم.",
+          "text_en": "I report only at the end of the work."
         },
         {
           "id": "o2",
-          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم.",
+          "text_en": "I regularly and transparently tell the team the status of the work."
         },
         {
           "id": "o3",
-          "text_fa": "بی‌هدف جلسه می‌گذارم."
+          "text_fa": "بی‌هدف جلسه می‌گذارم.",
+          "text_en": "I hold meetings without a purpose."
         }
       ],
       "reverse": false,
@@ -5587,7 +5954,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For better collaboration in Marketing, Content and Growth, which behavior is more effective?"
     },
     {
       "id": "HS-QUIZ-MARKETING_CONTENT_GROWTH-05",
@@ -5600,19 +5968,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید.",
+          "text_en": "I wait for a training opportunity to arise."
         },
         {
           "id": "o1",
-          "text_fa": "روی روش‌های قدیمی می‌مانم."
+          "text_fa": "روی روش‌های قدیمی می‌مانم.",
+          "text_en": "I stay with the old methods."
         },
         {
           "id": "o2",
-          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم.",
+          "text_en": "I get feedback, practice the new skill, and measure the result."
         },
         {
           "id": "o3",
-          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم.",
+          "text_en": "I try all methods at once."
         }
       ],
       "reverse": false,
@@ -5623,7 +5995,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For growth in Marketing, Content and Growth, which approach is more suitable?"
     },
     {
       "id": "HS-QUIZ-SALES_PARTNERSHIPS_CUSTOMER_SUCCESS-01",
@@ -5636,19 +6009,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم.",
+          "text_en": "I first clarify the conditions and goals, then start."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم.",
+          "text_en": "I carry out the fastest route without checking."
         },
         {
           "id": "o2",
-          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم.",
+          "text_en": "I clarify goals, scope, and success criteria with the team and lock in the first step."
         },
         {
           "id": "o3",
-          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند.",
+          "text_en": "I wait for others to decide."
         }
       ],
       "reverse": false,
@@ -5659,7 +6036,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "To start work on a Sales and Customer Success problem, which step is more logical?"
     },
     {
       "id": "HS-QUIZ-SALES_PARTNERSHIPS_CUSTOMER_SUCCESS-02",
@@ -5672,19 +6050,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم.",
+          "text_en": "I do the work by my previous habit."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بازبینی تحویل می‌دهم."
+          "text_fa": "بدون بازبینی تحویل می‌دهم.",
+          "text_en": "I deliver without review."
         },
         {
           "id": "o2",
-          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم.",
+          "text_en": "I set the quality criterion before starting and compare against it at the end."
         },
         {
           "id": "o3",
-          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم.",
+          "text_en": "I leave quality to the next stage."
         }
       ],
       "reverse": false,
@@ -5695,7 +6077,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For high-quality delivery in Sales and Customer Success, which action is more important?"
     },
     {
       "id": "HS-QUIZ-SALES_PARTNERSHIPS_CUSTOMER_SUCCESS-03",
@@ -5708,19 +6091,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم.",
+          "text_en": "I guess and continue."
         },
         {
           "id": "o1",
-          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد.",
+          "text_en": "I stop work until someone asks."
         },
         {
           "id": "o2",
-          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم.",
+          "text_en": "I ask clear questions, record assumptions, and clarify the path."
         },
         {
           "id": "o3",
-          "text_fa": "ابهام را نادیده می‌گیرم."
+          "text_fa": "ابهام را نادیده می‌گیرم.",
+          "text_en": "I ignore the ambiguity."
         }
       ],
       "reverse": false,
@@ -5731,7 +6118,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When ambiguity arises in a Sales and Customer Success project, what do you do?"
     },
     {
       "id": "HS-QUIZ-SALES_PARTNERSHIPS_CUSTOMER_SUCCESS-04",
@@ -5744,19 +6132,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم.",
+          "text_en": "I keep information to myself."
         },
         {
           "id": "o1",
-          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+          "text_fa": "فقط در پایان کار گزارش می‌دهم.",
+          "text_en": "I report only at the end of the work."
         },
         {
           "id": "o2",
-          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم.",
+          "text_en": "I regularly and transparently tell the team the status of the work."
         },
         {
           "id": "o3",
-          "text_fa": "بی‌هدف جلسه می‌گذارم."
+          "text_fa": "بی‌هدف جلسه می‌گذارم.",
+          "text_en": "I hold meetings without a purpose."
         }
       ],
       "reverse": false,
@@ -5767,7 +6159,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For better collaboration in Sales and Customer Success, which behavior is more effective?"
     },
     {
       "id": "HS-QUIZ-SALES_PARTNERSHIPS_CUSTOMER_SUCCESS-05",
@@ -5780,19 +6173,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید.",
+          "text_en": "I wait for a training opportunity to arise."
         },
         {
           "id": "o1",
-          "text_fa": "روی روش‌های قدیمی می‌مانم."
+          "text_fa": "روی روش‌های قدیمی می‌مانم.",
+          "text_en": "I stay with the old methods."
         },
         {
           "id": "o2",
-          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم.",
+          "text_en": "I get feedback, practice the new skill, and measure the result."
         },
         {
           "id": "o3",
-          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم.",
+          "text_en": "I try all methods at once."
         }
       ],
       "reverse": false,
@@ -5803,7 +6200,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For growth in Sales and Customer Success, which approach is more suitable?"
     },
     {
       "id": "HS-QUIZ-FINANCE_LEGAL_COMPLIANCE-01",
@@ -5816,19 +6214,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم.",
+          "text_en": "I first clarify the conditions and goals, then start."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم.",
+          "text_en": "I carry out the fastest route without checking."
         },
         {
           "id": "o2",
-          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم.",
+          "text_en": "I clarify goals, scope, and success criteria with the team and lock in the first step."
         },
         {
           "id": "o3",
-          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند.",
+          "text_en": "I wait for others to decide."
         }
       ],
       "reverse": false,
@@ -5839,7 +6241,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "To start work on a Finance and Legal problem, which step is more logical?"
     },
     {
       "id": "HS-QUIZ-FINANCE_LEGAL_COMPLIANCE-02",
@@ -5852,19 +6255,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم.",
+          "text_en": "I do the work by my previous habit."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بازبینی تحویل می‌دهم."
+          "text_fa": "بدون بازبینی تحویل می‌دهم.",
+          "text_en": "I deliver without review."
         },
         {
           "id": "o2",
-          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم.",
+          "text_en": "I set the quality criterion before starting and compare against it at the end."
         },
         {
           "id": "o3",
-          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم.",
+          "text_en": "I leave quality to the next stage."
         }
       ],
       "reverse": false,
@@ -5875,7 +6282,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For high-quality delivery in Finance and Legal, which action is more important?"
     },
     {
       "id": "HS-QUIZ-FINANCE_LEGAL_COMPLIANCE-03",
@@ -5888,19 +6296,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم.",
+          "text_en": "I guess and continue."
         },
         {
           "id": "o1",
-          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد.",
+          "text_en": "I stop work until someone asks."
         },
         {
           "id": "o2",
-          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم.",
+          "text_en": "I ask clear questions, record assumptions, and clarify the path."
         },
         {
           "id": "o3",
-          "text_fa": "ابهام را نادیده می‌گیرم."
+          "text_fa": "ابهام را نادیده می‌گیرم.",
+          "text_en": "I ignore the ambiguity."
         }
       ],
       "reverse": false,
@@ -5911,7 +6323,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When ambiguity arises in a Finance and Legal project, what do you do?"
     },
     {
       "id": "HS-QUIZ-FINANCE_LEGAL_COMPLIANCE-04",
@@ -5924,19 +6337,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم.",
+          "text_en": "I keep information to myself."
         },
         {
           "id": "o1",
-          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+          "text_fa": "فقط در پایان کار گزارش می‌دهم.",
+          "text_en": "I report only at the end of the work."
         },
         {
           "id": "o2",
-          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم.",
+          "text_en": "I regularly and transparently tell the team the status of the work."
         },
         {
           "id": "o3",
-          "text_fa": "بی‌هدف جلسه می‌گذارم."
+          "text_fa": "بی‌هدف جلسه می‌گذارم.",
+          "text_en": "I hold meetings without a purpose."
         }
       ],
       "reverse": false,
@@ -5947,7 +6364,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For better collaboration in Finance and Legal, which behavior is more effective?"
     },
     {
       "id": "HS-QUIZ-FINANCE_LEGAL_COMPLIANCE-05",
@@ -5960,19 +6378,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید.",
+          "text_en": "I wait for a training opportunity to arise."
         },
         {
           "id": "o1",
-          "text_fa": "روی روش‌های قدیمی می‌مانم."
+          "text_fa": "روی روش‌های قدیمی می‌مانم.",
+          "text_en": "I stay with the old methods."
         },
         {
           "id": "o2",
-          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم.",
+          "text_en": "I get feedback, practice the new skill, and measure the result."
         },
         {
           "id": "o3",
-          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم.",
+          "text_en": "I try all methods at once."
         }
       ],
       "reverse": false,
@@ -5983,7 +6405,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For growth in Finance and Legal, which approach is more suitable?"
     },
     {
       "id": "HS-QUIZ-HR_ADMIN_OPERATIONS-01",
@@ -5996,19 +6419,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم.",
+          "text_en": "I first clarify the conditions and goals, then start."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم.",
+          "text_en": "I carry out the fastest route without checking."
         },
         {
           "id": "o2",
-          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم.",
+          "text_en": "I clarify goals, scope, and success criteria with the team and lock in the first step."
         },
         {
           "id": "o3",
-          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند.",
+          "text_en": "I wait for others to decide."
         }
       ],
       "reverse": false,
@@ -6019,7 +6446,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "To start work on a People and Operations problem, which step is more logical?"
     },
     {
       "id": "HS-QUIZ-HR_ADMIN_OPERATIONS-02",
@@ -6032,19 +6460,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم.",
+          "text_en": "I do the work by my previous habit."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بازبینی تحویل می‌دهم."
+          "text_fa": "بدون بازبینی تحویل می‌دهم.",
+          "text_en": "I deliver without review."
         },
         {
           "id": "o2",
-          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم.",
+          "text_en": "I set the quality criterion before starting and compare against it at the end."
         },
         {
           "id": "o3",
-          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم.",
+          "text_en": "I leave quality to the next stage."
         }
       ],
       "reverse": false,
@@ -6055,7 +6487,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For high-quality delivery in People and Operations, which action is more important?"
     },
     {
       "id": "HS-QUIZ-HR_ADMIN_OPERATIONS-03",
@@ -6068,19 +6501,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم.",
+          "text_en": "I guess and continue."
         },
         {
           "id": "o1",
-          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد.",
+          "text_en": "I stop work until someone asks."
         },
         {
           "id": "o2",
-          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم.",
+          "text_en": "I ask clear questions, record assumptions, and clarify the path."
         },
         {
           "id": "o3",
-          "text_fa": "ابهام را نادیده می‌گیرم."
+          "text_fa": "ابهام را نادیده می‌گیرم.",
+          "text_en": "I ignore the ambiguity."
         }
       ],
       "reverse": false,
@@ -6091,7 +6528,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When ambiguity arises in a People and Operations project, what do you do?"
     },
     {
       "id": "HS-QUIZ-HR_ADMIN_OPERATIONS-04",
@@ -6104,19 +6542,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم.",
+          "text_en": "I keep information to myself."
         },
         {
           "id": "o1",
-          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+          "text_fa": "فقط در پایان کار گزارش می‌دهم.",
+          "text_en": "I report only at the end of the work."
         },
         {
           "id": "o2",
-          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم.",
+          "text_en": "I regularly and transparently tell the team the status of the work."
         },
         {
           "id": "o3",
-          "text_fa": "بی‌هدف جلسه می‌گذارم."
+          "text_fa": "بی‌هدف جلسه می‌گذارم.",
+          "text_en": "I hold meetings without a purpose."
         }
       ],
       "reverse": false,
@@ -6127,7 +6569,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For better collaboration in People and Operations, which behavior is more effective?"
     },
     {
       "id": "HS-QUIZ-HR_ADMIN_OPERATIONS-05",
@@ -6140,19 +6583,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید.",
+          "text_en": "I wait for a training opportunity to arise."
         },
         {
           "id": "o1",
-          "text_fa": "روی روش‌های قدیمی می‌مانم."
+          "text_fa": "روی روش‌های قدیمی می‌مانم.",
+          "text_en": "I stay with the old methods."
         },
         {
           "id": "o2",
-          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم.",
+          "text_en": "I get feedback, practice the new skill, and measure the result."
         },
         {
           "id": "o3",
-          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم.",
+          "text_en": "I try all methods at once."
         }
       ],
       "reverse": false,
@@ -6163,7 +6610,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For growth in People and Operations, which approach is more suitable?"
     },
     {
       "id": "HS-QUIZ-RESEARCH_EDUCATION_TRAINING-01",
@@ -6176,19 +6624,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم.",
+          "text_en": "I first clarify the conditions and goals, then start."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم.",
+          "text_en": "I carry out the fastest route without checking."
         },
         {
           "id": "o2",
-          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم.",
+          "text_en": "I clarify goals, scope, and success criteria with the team and lock in the first step."
         },
         {
           "id": "o3",
-          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند.",
+          "text_en": "I wait for others to decide."
         }
       ],
       "reverse": false,
@@ -6199,7 +6651,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "To start work on a Research and Learning problem, which step is more logical?"
     },
     {
       "id": "HS-QUIZ-RESEARCH_EDUCATION_TRAINING-02",
@@ -6212,19 +6665,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم.",
+          "text_en": "I do the work by my previous habit."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بازبینی تحویل می‌دهم."
+          "text_fa": "بدون بازبینی تحویل می‌دهم.",
+          "text_en": "I deliver without review."
         },
         {
           "id": "o2",
-          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم.",
+          "text_en": "I set the quality criterion before starting and compare against it at the end."
         },
         {
           "id": "o3",
-          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم.",
+          "text_en": "I leave quality to the next stage."
         }
       ],
       "reverse": false,
@@ -6235,7 +6692,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For high-quality delivery in Research and Learning, which action is more important?"
     },
     {
       "id": "HS-QUIZ-RESEARCH_EDUCATION_TRAINING-03",
@@ -6248,19 +6706,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم.",
+          "text_en": "I guess and continue."
         },
         {
           "id": "o1",
-          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد.",
+          "text_en": "I stop work until someone asks."
         },
         {
           "id": "o2",
-          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم.",
+          "text_en": "I ask clear questions, record assumptions, and clarify the path."
         },
         {
           "id": "o3",
-          "text_fa": "ابهام را نادیده می‌گیرم."
+          "text_fa": "ابهام را نادیده می‌گیرم.",
+          "text_en": "I ignore the ambiguity."
         }
       ],
       "reverse": false,
@@ -6271,7 +6733,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When ambiguity arises in a Research and Learning project, what do you do?"
     },
     {
       "id": "HS-QUIZ-RESEARCH_EDUCATION_TRAINING-04",
@@ -6284,19 +6747,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم.",
+          "text_en": "I keep information to myself."
         },
         {
           "id": "o1",
-          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+          "text_fa": "فقط در پایان کار گزارش می‌دهم.",
+          "text_en": "I report only at the end of the work."
         },
         {
           "id": "o2",
-          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم.",
+          "text_en": "I regularly and transparently tell the team the status of the work."
         },
         {
           "id": "o3",
-          "text_fa": "بی‌هدف جلسه می‌گذارم."
+          "text_fa": "بی‌هدف جلسه می‌گذارم.",
+          "text_en": "I hold meetings without a purpose."
         }
       ],
       "reverse": false,
@@ -6307,7 +6774,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For better collaboration in Research and Learning, which behavior is more effective?"
     },
     {
       "id": "HS-QUIZ-RESEARCH_EDUCATION_TRAINING-05",
@@ -6320,19 +6788,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید.",
+          "text_en": "I wait for a training opportunity to arise."
         },
         {
           "id": "o1",
-          "text_fa": "روی روش‌های قدیمی می‌مانم."
+          "text_fa": "روی روش‌های قدیمی می‌مانم.",
+          "text_en": "I stay with the old methods."
         },
         {
           "id": "o2",
-          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم.",
+          "text_en": "I get feedback, practice the new skill, and measure the result."
         },
         {
           "id": "o3",
-          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم.",
+          "text_en": "I try all methods at once."
         }
       ],
       "reverse": false,
@@ -6343,7 +6815,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For growth in Research and Learning, which approach is more suitable?"
     },
     {
       "id": "HS-QUIZ-CREATIVE_MEDIA-01",
@@ -6356,19 +6829,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم.",
+          "text_en": "I first clarify the conditions and goals, then start."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم.",
+          "text_en": "I carry out the fastest route without checking."
         },
         {
           "id": "o2",
-          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم.",
+          "text_en": "I clarify goals, scope, and success criteria with the team and lock in the first step."
         },
         {
           "id": "o3",
-          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند.",
+          "text_en": "I wait for others to decide."
         }
       ],
       "reverse": false,
@@ -6379,7 +6856,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "To start work on a Creative Media problem, which step is more logical?"
     },
     {
       "id": "HS-QUIZ-CREATIVE_MEDIA-02",
@@ -6392,19 +6870,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم.",
+          "text_en": "I do the work by my previous habit."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بازبینی تحویل می‌دهم."
+          "text_fa": "بدون بازبینی تحویل می‌دهم.",
+          "text_en": "I deliver without review."
         },
         {
           "id": "o2",
-          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم.",
+          "text_en": "I set the quality criterion before starting and compare against it at the end."
         },
         {
           "id": "o3",
-          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم.",
+          "text_en": "I leave quality to the next stage."
         }
       ],
       "reverse": false,
@@ -6415,7 +6897,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For high-quality delivery in Creative Media, which action is more important?"
     },
     {
       "id": "HS-QUIZ-CREATIVE_MEDIA-03",
@@ -6428,19 +6911,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم.",
+          "text_en": "I guess and continue."
         },
         {
           "id": "o1",
-          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد.",
+          "text_en": "I stop work until someone asks."
         },
         {
           "id": "o2",
-          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم.",
+          "text_en": "I ask clear questions, record assumptions, and clarify the path."
         },
         {
           "id": "o3",
-          "text_fa": "ابهام را نادیده می‌گیرم."
+          "text_fa": "ابهام را نادیده می‌گیرم.",
+          "text_en": "I ignore the ambiguity."
         }
       ],
       "reverse": false,
@@ -6451,7 +6938,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When ambiguity arises in a Creative Media project, what do you do?"
     },
     {
       "id": "HS-QUIZ-CREATIVE_MEDIA-04",
@@ -6464,19 +6952,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم.",
+          "text_en": "I keep information to myself."
         },
         {
           "id": "o1",
-          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+          "text_fa": "فقط در پایان کار گزارش می‌دهم.",
+          "text_en": "I report only at the end of the work."
         },
         {
           "id": "o2",
-          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم.",
+          "text_en": "I regularly and transparently tell the team the status of the work."
         },
         {
           "id": "o3",
-          "text_fa": "بی‌هدف جلسه می‌گذارم."
+          "text_fa": "بی‌هدف جلسه می‌گذارم.",
+          "text_en": "I hold meetings without a purpose."
         }
       ],
       "reverse": false,
@@ -6487,7 +6979,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For better collaboration in Creative Media, which behavior is more effective?"
     },
     {
       "id": "HS-QUIZ-CREATIVE_MEDIA-05",
@@ -6500,19 +6993,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید.",
+          "text_en": "I wait for a training opportunity to arise."
         },
         {
           "id": "o1",
-          "text_fa": "روی روش‌های قدیمی می‌مانم."
+          "text_fa": "روی روش‌های قدیمی می‌مانم.",
+          "text_en": "I stay with the old methods."
         },
         {
           "id": "o2",
-          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم.",
+          "text_en": "I get feedback, practice the new skill, and measure the result."
         },
         {
           "id": "o3",
-          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم.",
+          "text_en": "I try all methods at once."
         }
       ],
       "reverse": false,
@@ -6523,7 +7020,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For growth in Creative Media, which approach is more suitable?"
     },
     {
       "id": "HS-QUIZ-OTHER_NOT_SURE-01",
@@ -6536,19 +7034,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم."
+          "text_fa": "اول شرایط و اهداف را روشن می‌کنم و بعد شروع می‌کنم.",
+          "text_en": "I first clarify the conditions and goals, then start."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم."
+          "text_fa": "بدون بررسی، سریع‌ترین راه را اجرا می‌کنم.",
+          "text_en": "I carry out the fastest route without checking."
         },
         {
           "id": "o2",
-          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم."
+          "text_fa": "اهداف، محدوده و معیار موفقیت را با تیم روشن می‌کنم و گام اول را می‌بندم.",
+          "text_en": "I clarify goals, scope, and success criteria with the team and lock in the first step."
         },
         {
           "id": "o3",
-          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند."
+          "text_fa": "منتظر می‌مانم دیگران تصمیم بگیرند.",
+          "text_en": "I wait for others to decide."
         }
       ],
       "reverse": false,
@@ -6559,7 +7061,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "To start work on a Other / Not Sure problem, which step is more logical?"
     },
     {
       "id": "HS-QUIZ-OTHER_NOT_SURE-02",
@@ -6572,19 +7075,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم."
+          "text_fa": "کار را طبق عادت قبلی انجام می‌دهم.",
+          "text_en": "I do the work by my previous habit."
         },
         {
           "id": "o1",
-          "text_fa": "بدون بازبینی تحویل می‌دهم."
+          "text_fa": "بدون بازبینی تحویل می‌دهم.",
+          "text_en": "I deliver without review."
         },
         {
           "id": "o2",
-          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم."
+          "text_fa": "معیار کیفیت را پیش از شروع تعیین می‌کنم و در پایان با آن مقایسه می‌کنم.",
+          "text_en": "I set the quality criterion before starting and compare against it at the end."
         },
         {
           "id": "o3",
-          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم."
+          "text_fa": "کیفیت را به مرحله بعد واگذار می‌کنم.",
+          "text_en": "I leave quality to the next stage."
         }
       ],
       "reverse": false,
@@ -6595,7 +7102,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For high-quality delivery in Other / Not Sure, which action is more important?"
     },
     {
       "id": "HS-QUIZ-OTHER_NOT_SURE-03",
@@ -6608,19 +7116,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "حدس می‌زنم و ادامه می‌دهم."
+          "text_fa": "حدس می‌زنم و ادامه می‌دهم.",
+          "text_en": "I guess and continue."
         },
         {
           "id": "o1",
-          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد."
+          "text_fa": "کار را متوقف می‌کنم تا کسی بپرسد.",
+          "text_en": "I stop work until someone asks."
         },
         {
           "id": "o2",
-          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم."
+          "text_fa": "سؤال‌های روشن می‌پرسم، فرض‌ها را ثبت می‌کنم و مسیر را شفاف می‌کنم.",
+          "text_en": "I ask clear questions, record assumptions, and clarify the path."
         },
         {
           "id": "o3",
-          "text_fa": "ابهام را نادیده می‌گیرم."
+          "text_fa": "ابهام را نادیده می‌گیرم.",
+          "text_en": "I ignore the ambiguity."
         }
       ],
       "reverse": false,
@@ -6631,7 +7143,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When ambiguity arises in a Other / Not Sure project, what do you do?"
     },
     {
       "id": "HS-QUIZ-OTHER_NOT_SURE-04",
@@ -6644,19 +7157,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "اطلاعات را برای خودم نگه می‌دارم."
+          "text_fa": "اطلاعات را برای خودم نگه می‌دارم.",
+          "text_en": "I keep information to myself."
         },
         {
           "id": "o1",
-          "text_fa": "فقط در پایان کار گزارش می‌دهم."
+          "text_fa": "فقط در پایان کار گزارش می‌دهم.",
+          "text_en": "I report only at the end of the work."
         },
         {
           "id": "o2",
-          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم."
+          "text_fa": "وضعیت کار را به‌صورت منظم و شفاف به تیم می‌گویم.",
+          "text_en": "I regularly and transparently tell the team the status of the work."
         },
         {
           "id": "o3",
-          "text_fa": "بی‌هدف جلسه می‌گذارم."
+          "text_fa": "بی‌هدف جلسه می‌گذارم.",
+          "text_en": "I hold meetings without a purpose."
         }
       ],
       "reverse": false,
@@ -6667,7 +7184,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For better collaboration in Other / Not Sure, which behavior is more effective?"
     },
     {
       "id": "HS-QUIZ-OTHER_NOT_SURE-05",
@@ -6680,19 +7198,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید."
+          "text_fa": "منتظر می‌مانم فرصت آموزش پیش بیاید.",
+          "text_en": "I wait for a training opportunity to arise."
         },
         {
           "id": "o1",
-          "text_fa": "روی روش‌های قدیمی می‌مانم."
+          "text_fa": "روی روش‌های قدیمی می‌مانم.",
+          "text_en": "I stay with the old methods."
         },
         {
           "id": "o2",
-          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم."
+          "text_fa": "بازخورد می‌گیرم، مهارت تازه را تمرین می‌کنم و نتیجه را می‌سنجم.",
+          "text_en": "I get feedback, practice the new skill, and measure the result."
         },
         {
           "id": "o3",
-          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم."
+          "text_fa": "همه روش‌ها را همزمان امتحان می‌کنم.",
+          "text_en": "I try all methods at once."
         }
       ],
       "reverse": false,
@@ -6703,7 +7225,8 @@
         "o3": 0
       },
       "required": false,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For growth in Other / Not Sure, which approach is more suitable?"
     }
   ]
 }

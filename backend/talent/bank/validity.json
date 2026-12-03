@@ -11,30 +11,36 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
       "version": "1.0.0",
-      "validity_kind": "impression_management"
+      "validity_kind": "impression_management",
+      "text_en": "I have never done anything wrong that I later regretted."
     },
     {
       "id": "VA-02",
@@ -46,30 +52,36 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
       "version": "1.0.0",
-      "validity_kind": "impression_management"
+      "validity_kind": "impression_management",
+      "text_en": "In all situations and with everyone, I behave with respect and kindness."
     },
     {
       "id": "VA-03",
@@ -81,30 +93,36 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
       "version": "1.0.0",
-      "validity_kind": "impression_management"
+      "validity_kind": "impression_management",
+      "text_en": "I have never lied to anyone in my life."
     },
     {
       "id": "VA-04",
@@ -116,30 +134,36 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
       "version": "1.0.0",
-      "validity_kind": "impression_management"
+      "validity_kind": "impression_management",
+      "text_en": "I have never been even one minute late to a meeting."
     },
     {
       "id": "VA-05",
@@ -151,30 +175,36 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
       "version": "1.0.0",
-      "validity_kind": "impression_management"
+      "validity_kind": "impression_management",
+      "text_en": "I have never been angry, even for a moment, in any situation."
     },
     {
       "id": "VA-06",
@@ -186,30 +216,36 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
       "version": "1.0.0",
-      "validity_kind": "impression_management"
+      "validity_kind": "impression_management",
+      "text_en": "I always follow all rules without exception."
     },
     {
       "id": "VA-07",
@@ -221,30 +257,36 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
       "version": "1.0.0",
-      "validity_kind": "impression_management"
+      "validity_kind": "impression_management",
+      "text_en": "I have never felt tired in my life."
     },
     {
       "id": "VA-08",
@@ -256,30 +298,36 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
       "version": "1.0.0",
-      "validity_kind": "infrequency"
+      "validity_kind": "infrequency",
+      "text_en": "I never eat during the day."
     },
     {
       "id": "VA-09",
@@ -291,30 +339,36 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
       "version": "1.0.0",
-      "validity_kind": "infrequency"
+      "validity_kind": "infrequency",
+      "text_en": "All people agree with me on every topic."
     },
     {
       "id": "VA-10",
@@ -326,30 +380,36 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
       "version": "1.0.0",
-      "validity_kind": "infrequency"
+      "validity_kind": "infrequency",
+      "text_en": "I never forget anything."
     },
     {
       "id": "VA-11",
@@ -361,23 +421,28 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
@@ -385,7 +450,8 @@
       "required": true,
       "version": "1.0.0",
       "validity_kind": "consistency",
-      "pair": "VA-12"
+      "pair": "VA-12",
+      "text_en": "Before important decisions, I gather more information."
     },
     {
       "id": "VA-12",
@@ -397,23 +463,28 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
@@ -421,7 +492,8 @@
       "required": true,
       "version": "1.0.0",
       "validity_kind": "consistency",
-      "pair": "VA-11"
+      "pair": "VA-11",
+      "text_en": "I decide quickly without gathering information."
     },
     {
       "id": "VA-13",
@@ -433,23 +505,28 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
@@ -457,7 +534,8 @@
       "required": true,
       "version": "1.0.0",
       "validity_kind": "consistency",
-      "pair": "VA-14"
+      "pair": "VA-14",
+      "text_en": "I put the team's interests ahead of my own wishes."
     },
     {
       "id": "VA-14",
@@ -469,23 +547,28 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
@@ -493,7 +576,8 @@
       "required": true,
       "version": "1.0.0",
       "validity_kind": "consistency",
-      "pair": "VA-13"
+      "pair": "VA-13",
+      "text_en": "When I'm tired, I only attend to my own wishes."
     },
     {
       "id": "VA-15",
@@ -505,23 +589,28 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
@@ -529,7 +618,8 @@
       "required": true,
       "version": "1.0.0",
       "validity_kind": "consistency",
-      "pair": "VA-16"
+      "pair": "VA-16",
+      "text_en": "I keep my promises, even when it gets hard."
     },
     {
       "id": "VA-16",
@@ -541,23 +631,28 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
@@ -565,7 +660,8 @@
       "required": true,
       "version": "1.0.0",
       "validity_kind": "consistency",
-      "pair": "VA-15"
+      "pair": "VA-15",
+      "text_en": "If conditions get tough, I withdraw from my commitments."
     }
   ]
 }

@@ -93,7 +93,7 @@ export function AssessmentPage() {
     }
     if (isRoleStep) {
       void talentApi
-        .config()
+        .config(lang)
         .then(setConfig)
         .catch(() => setError(en ? "The role catalog could not be loaded." : "فهرست نقش‌ها بارگذاری نشد."));
       return;
@@ -103,7 +103,7 @@ export function AssessmentPage() {
     setItems([]);
     setError("");
     void talentApi
-      .stage(stage - 1, token)
+      .stage(stage - 1, token, lang)
       .then((data) => {
         if (cancelled) return;
         setItems(data.items);

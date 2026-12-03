@@ -1,4 +1,4 @@
-import hashlib
+﻿import hashlib
 import hmac
 import json
 import random
@@ -110,7 +110,14 @@ class ApplySerializer(serializers.Serializer):
         return candidate
 
 
-def public_items_for_stage(stage, token):
+def _localize_item(payload):
+    if payload.get("text_en"):
+        payload["text_fa"] = payload["text_en"]
+    payload["options"] = [{**option, "text_fa": option.get("text_en") or option.get("text_fa")} for option in payload.get("options") or []]
+    return payload
+
+
+def public_items_for_stage(stage, token, lang="fa"):
     candidate = _candidate(token)
     if candidate.status != Candidate.Status.DRAFT or stage not in range(1, 7):
         raise ValidationError("این مرحله در دسترس نیست.")
@@ -127,6 +134,8 @@ def public_items_for_stage(stage, token):
             options = list(payload["options"])
             random.Random(f"{candidate.resume_token}:{item['id']}").shuffle(options)
             payload["options"] = options
+        if lang == "en":
+            payload = _localize_item(payload)
         safe_items.append(payload)
     progress, _ = StageProgress.objects.get_or_create(candidate=candidate, stage=stage, defaults={"started_at": timezone.now()})
     if progress.started_at is None:
@@ -297,3 +306,4 @@ class ResumeUploadSerializer(serializers.Serializer):
         candidate.resume = validated_data["file"]
         candidate.save(update_fields=["resume", "updated_at"])
         return candidate
+

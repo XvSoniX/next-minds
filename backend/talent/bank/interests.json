@@ -11,29 +11,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I like fixing something that is broken."
     },
     {
       "id": "IN-R-02",
@@ -45,29 +51,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Learning to work with machines or technical tools appeals to me."
     },
     {
       "id": "IN-R-03",
@@ -79,29 +91,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I prefer solving a problem hands-on rather than just reading about it."
     },
     {
       "id": "IN-R-04",
@@ -113,29 +131,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Fieldwork, even in tough conditions, appeals to me more than desk work."
     },
     {
       "id": "IN-R-05",
@@ -147,29 +171,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I examine raw data to find a pattern."
     },
     {
       "id": "IN-R-06",
@@ -181,29 +211,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "To answer a question, I'm willing to design and run an experiment."
     },
     {
       "id": "IN-R-07",
@@ -215,29 +251,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I read a scientific paper or report and critique its findings."
     },
     {
       "id": "IN-R-08",
@@ -249,29 +291,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I work for hours on a hard logical problem until I solve it."
     },
     {
       "id": "IN-R-09",
@@ -283,29 +331,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I create creative visual or written content."
     },
     {
       "id": "IN-R-10",
@@ -317,29 +371,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I design color, form, and visual composition."
     },
     {
       "id": "IN-R-11",
@@ -351,29 +411,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I create a new story or narrative about a topic."
     },
     {
       "id": "IN-R-12",
@@ -385,29 +451,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I take part in artistic work such as music or theater."
     },
     {
       "id": "IN-R-13",
@@ -419,29 +491,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I teach something to someone until they truly learn it."
     },
     {
       "id": "IN-R-14",
@@ -453,29 +531,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I help someone facing a problem, even if it takes time."
     },
     {
       "id": "IN-R-15",
@@ -487,29 +571,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I work in a team and give energy to teammates."
     },
     {
       "id": "IN-R-16",
@@ -521,29 +611,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I take part in volunteer and community activities."
     },
     {
       "id": "IN-R-17",
@@ -555,29 +651,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I persuade others of an idea."
     },
     {
       "id": "IN-R-18",
@@ -589,29 +691,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I take on leading a team or project."
     },
     {
       "id": "IN-R-19",
@@ -623,29 +731,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I present in a meeting and bring the group along."
     },
     {
       "id": "IN-R-20",
@@ -657,29 +771,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I start a new venture or build a business."
     },
     {
       "id": "IN-R-21",
@@ -691,29 +811,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I organize information and files in order."
     },
     {
       "id": "IN-R-22",
@@ -725,29 +851,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I prepare accurate reports and tables."
     },
     {
       "id": "IN-R-23",
@@ -759,29 +891,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I work according to clear, step-by-step procedures."
     },
     {
       "id": "IN-R-24",
@@ -793,29 +931,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً علاقه‌ای ندارم"
+          "text_fa": "اصلاً علاقه‌ای ندارم",
+          "text_en": "I'm not interested at all"
         },
         {
           "id": 2,
-          "text_fa": "بی‌تفاوت"
+          "text_fa": "بی‌تفاوت",
+          "text_en": "Indifferent"
         },
         {
           "id": 3,
-          "text_fa": "تا حدودی علاقه دارم"
+          "text_fa": "تا حدودی علاقه دارم",
+          "text_en": "Somewhat interested"
         },
         {
           "id": 4,
-          "text_fa": "زیاد"
+          "text_fa": "زیاد",
+          "text_en": "Very interested"
         },
         {
           "id": 5,
-          "text_fa": "بسیار زیاد"
+          "text_fa": "بسیار زیاد",
+          "text_en": "Extremely interested"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I manage data with tools or software."
     },
     {
       "id": "IN-M-01",
@@ -827,29 +971,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً مهم نیست"
+          "text_fa": "اصلاً مهم نیست",
+          "text_en": "Not important at all"
         },
         {
           "id": 2,
-          "text_fa": "کم‌اهمیت است"
+          "text_fa": "کم‌اهمیت است",
+          "text_en": "Of little importance"
         },
         {
           "id": 3,
-          "text_fa": "متوسط است"
+          "text_fa": "متوسط است",
+          "text_en": "Moderate"
         },
         {
           "id": 4,
-          "text_fa": "مهم است"
+          "text_fa": "مهم است",
+          "text_en": "Important"
         },
         {
           "id": 5,
-          "text_fa": "بسیار مهم است"
+          "text_fa": "بسیار مهم است",
+          "text_en": "Very important"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "How important is autonomy in decision-making to you?"
     },
     {
       "id": "IN-M-02",
@@ -861,29 +1011,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً مهم نیست"
+          "text_fa": "اصلاً مهم نیست",
+          "text_en": "Not important at all"
         },
         {
           "id": 2,
-          "text_fa": "کم‌اهمیت است"
+          "text_fa": "کم‌اهمیت است",
+          "text_en": "Of little importance"
         },
         {
           "id": 3,
-          "text_fa": "متوسط است"
+          "text_fa": "متوسط است",
+          "text_en": "Moderate"
         },
         {
           "id": 4,
-          "text_fa": "مهم است"
+          "text_fa": "مهم است",
+          "text_en": "Important"
         },
         {
           "id": 5,
-          "text_fa": "بسیار مهم است"
+          "text_fa": "بسیار مهم است",
+          "text_en": "Very important"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "How important is the opportunity to learn and master new skills to you?"
     },
     {
       "id": "IN-M-03",
@@ -895,29 +1051,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً مهم نیست"
+          "text_fa": "اصلاً مهم نیست",
+          "text_en": "Not important at all"
         },
         {
           "id": 2,
-          "text_fa": "کم‌اهمیت است"
+          "text_fa": "کم‌اهمیت است",
+          "text_en": "Of little importance"
         },
         {
           "id": 3,
-          "text_fa": "متوسط است"
+          "text_fa": "متوسط است",
+          "text_en": "Moderate"
         },
         {
           "id": 4,
-          "text_fa": "مهم است"
+          "text_fa": "مهم است",
+          "text_en": "Important"
         },
         {
           "id": 5,
-          "text_fa": "بسیار مهم است"
+          "text_fa": "بسیار مهم است",
+          "text_en": "Very important"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "How important is a sense of purpose in work to you?"
     },
     {
       "id": "IN-M-04",
@@ -929,29 +1091,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً مهم نیست"
+          "text_fa": "اصلاً مهم نیست",
+          "text_en": "Not important at all"
         },
         {
           "id": 2,
-          "text_fa": "کم‌اهمیت است"
+          "text_fa": "کم‌اهمیت است",
+          "text_en": "Of little importance"
         },
         {
           "id": 3,
-          "text_fa": "متوسط است"
+          "text_fa": "متوسط است",
+          "text_en": "Moderate"
         },
         {
           "id": 4,
-          "text_fa": "مهم است"
+          "text_fa": "مهم است",
+          "text_en": "Important"
         },
         {
           "id": 5,
-          "text_fa": "بسیار مهم است"
+          "text_fa": "بسیار مهم است",
+          "text_en": "Very important"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "How important is fair and adequate income to you?"
     },
     {
       "id": "IN-M-05",
@@ -963,29 +1131,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً مهم نیست"
+          "text_fa": "اصلاً مهم نیست",
+          "text_en": "Not important at all"
         },
         {
           "id": 2,
-          "text_fa": "کم‌اهمیت است"
+          "text_fa": "کم‌اهمیت است",
+          "text_en": "Of little importance"
         },
         {
           "id": 3,
-          "text_fa": "متوسط است"
+          "text_fa": "متوسط است",
+          "text_en": "Moderate"
         },
         {
           "id": 4,
-          "text_fa": "مهم است"
+          "text_fa": "مهم است",
+          "text_en": "Important"
         },
         {
           "id": 5,
-          "text_fa": "بسیار مهم است"
+          "text_fa": "بسیار مهم است",
+          "text_en": "Very important"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "How important is being seen and appreciated for your effort to you?"
     },
     {
       "id": "IN-M-06",
@@ -997,29 +1171,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً مهم نیست"
+          "text_fa": "اصلاً مهم نیست",
+          "text_en": "Not important at all"
         },
         {
           "id": 2,
-          "text_fa": "کم‌اهمیت است"
+          "text_fa": "کم‌اهمیت است",
+          "text_en": "Of little importance"
         },
         {
           "id": 3,
-          "text_fa": "متوسط است"
+          "text_fa": "متوسط است",
+          "text_en": "Moderate"
         },
         {
           "id": 4,
-          "text_fa": "مهم است"
+          "text_fa": "مهم است",
+          "text_en": "Important"
         },
         {
           "id": 5,
-          "text_fa": "بسیار مهم است"
+          "text_fa": "بسیار مهم است",
+          "text_en": "Very important"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "How important is job stability and security to you?"
     },
     {
       "id": "IN-M-07",
@@ -1031,29 +1211,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً مهم نیست"
+          "text_fa": "اصلاً مهم نیست",
+          "text_en": "Not important at all"
         },
         {
           "id": 2,
-          "text_fa": "کم‌اهمیت است"
+          "text_fa": "کم‌اهمیت است",
+          "text_en": "Of little importance"
         },
         {
           "id": 3,
-          "text_fa": "متوسط است"
+          "text_fa": "متوسط است",
+          "text_en": "Moderate"
         },
         {
           "id": 4,
-          "text_fa": "مهم است"
+          "text_fa": "مهم است",
+          "text_en": "Important"
         },
         {
           "id": 5,
-          "text_fa": "بسیار مهم است"
+          "text_fa": "بسیار مهم است",
+          "text_en": "Very important"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "How important is the opportunity for creativity and new experiences to you?"
     },
     {
       "id": "IN-M-08",
@@ -1065,29 +1251,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "اصلاً مهم نیست"
+          "text_fa": "اصلاً مهم نیست",
+          "text_en": "Not important at all"
         },
         {
           "id": 2,
-          "text_fa": "کم‌اهمیت است"
+          "text_fa": "کم‌اهمیت است",
+          "text_en": "Of little importance"
         },
         {
           "id": 3,
-          "text_fa": "متوسط است"
+          "text_fa": "متوسط است",
+          "text_en": "Moderate"
         },
         {
           "id": 4,
-          "text_fa": "مهم است"
+          "text_fa": "مهم است",
+          "text_en": "Important"
         },
         {
           "id": 5,
-          "text_fa": "بسیار مهم است"
+          "text_fa": "بسیار مهم است",
+          "text_en": "Very important"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "How important is the positive, tangible impact of your work on others to you?"
     }
   ]
 }

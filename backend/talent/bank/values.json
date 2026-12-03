@@ -11,29 +11,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "If a team result goes badly, I accept my share of it, even when no one asks me."
     },
     {
       "id": "VL-L-02",
@@ -45,29 +51,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": true,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "It's hard for me to work in ambiguous conditions without clear details."
     },
     {
       "id": "VL-L-03",
@@ -79,29 +91,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I'm willing to set aside an immediate reward to get a bigger result in the coming months."
     },
     {
       "id": "VL-L-04",
@@ -113,29 +131,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I state the real status of the work even when it's unpleasant."
     },
     {
       "id": "VL-L-05",
@@ -147,29 +171,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I like to set my own way of working and accept responsibility for it."
     },
     {
       "id": "VL-L-06",
@@ -181,29 +211,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": true,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "If conditions get tough, I easily back away from my commitments."
     },
     {
       "id": "VL-L-07",
@@ -215,29 +251,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Without anyone asking me, I take steps to make the work better."
     },
     {
       "id": "VL-L-08",
@@ -249,29 +291,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I put the team's interests ahead of my individual wishes, even when I'm dissatisfied."
     },
     {
       "id": "VL-L-09",
@@ -283,29 +331,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Continuous learning is part of my work, not something that only needs free time."
     },
     {
       "id": "VL-L-10",
@@ -317,29 +371,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I prefer frank and early feedback, even if it's uncomfortable."
     },
     {
       "id": "VL-F-01",
@@ -351,17 +411,20 @@
       "options": [
         {
           "id": "a",
-          "text_fa": "با فرض‌های روشن شروع می‌کنم و در مسیر اصلاح می‌کنم."
+          "text_fa": "با فرض‌های روشن شروع می‌کنم و در مسیر اصلاح می‌کنم.",
+          "text_en": "I start with clear assumptions and correct along the way."
         },
         {
           "id": "b",
-          "text_fa": "صبر می‌کنم اطلاعات کامل شود و بعد شروع می‌کنم."
+          "text_fa": "صبر می‌کنم اطلاعات کامل شود و بعد شروع می‌کنم.",
+          "text_en": "I wait until the information is complete and then start."
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When starting a project with incomplete information, which option is closer to you?"
     },
     {
       "id": "VL-F-02",
@@ -373,17 +436,20 @@
       "options": [
         {
           "id": "a",
-          "text_fa": "نتیجه بزرگ‌تر در آینده، حتی با صبر طولانی."
+          "text_fa": "نتیجه بزرگ‌تر در آینده، حتی با صبر طولانی.",
+          "text_en": "A bigger result in the future, even with a long wait."
         },
         {
           "id": "b",
-          "text_fa": "نتیجه کوچک اما فوری."
+          "text_fa": "نتیجه کوچک اما فوری.",
+          "text_en": "A smaller but immediate result."
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Which option do you prefer?"
     },
     {
       "id": "VL-F-03",
@@ -395,17 +461,20 @@
       "options": [
         {
           "id": "a",
-          "text_fa": "شفاف گفتن وضعیت واقعی پروژه، حتی وقتی خوشایند نیست."
+          "text_fa": "شفاف گفتن وضعیت واقعی پروژه، حتی وقتی خوشایند نیست.",
+          "text_en": "Clearly stating the project's real status, even when it's unpleasant."
         },
         {
           "id": "b",
-          "text_fa": "نگه‌داشتن مشکل‌ها تا زمان حل شدن."
+          "text_fa": "نگه‌داشتن مشکل‌ها تا زمان حل شدن.",
+          "text_en": "Holding problems back until they are solved."
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Which behavior do you consider more professional?"
     },
     {
       "id": "VL-F-04",
@@ -417,17 +486,20 @@
       "options": [
         {
           "id": "a",
-          "text_fa": "خودم روش کار را تعیین کنم و مسئولیتش را بپذیرم."
+          "text_fa": "خودم روش کار را تعیین کنم و مسئولیتش را بپذیرم.",
+          "text_en": "I set the way of working myself and accept responsibility for it."
         },
         {
           "id": "b",
-          "text_fa": "مسیر کار از قبل روشن و دقیق مشخص باشد."
+          "text_fa": "مسیر کار از قبل روشن و دقیق مشخص باشد.",
+          "text_en": "The path of work is clearly and precisely defined in advance."
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "In the workplace, which condition do you prefer?"
     },
     {
       "id": "VL-F-05",
@@ -439,17 +511,20 @@
       "options": [
         {
           "id": "a",
-          "text_fa": "تا پایان می‌مانم و برای جبران تلاش می‌کنم."
+          "text_fa": "تا پایان می‌مانم و برای جبران تلاش می‌کنم.",
+          "text_en": "I stay until the end and work to make up for it."
         },
         {
           "id": "b",
-          "text_fa": "اگر نتیجه‌اش ارزش نداشته باشد، کنار می‌کشم."
+          "text_fa": "اگر نتیجه‌اش ارزش نداشته باشد، کنار می‌کشم.",
+          "text_en": "If the result isn't worth it, I step aside."
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "If a project gets hard, which option is closer to you?"
     },
     {
       "id": "VL-F-06",
@@ -461,17 +536,20 @@
       "options": [
         {
           "id": "a",
-          "text_fa": "خودم بررسی می‌کنم و راه‌حل پیشنهاد می‌دهم."
+          "text_fa": "خودم بررسی می‌کنم و راه‌حل پیشنهاد می‌دهم.",
+          "text_en": "I look into it myself and propose a solution."
         },
         {
           "id": "b",
-          "text_fa": "به مسئول مربوطه اطلاع می‌دهم و منتظر می‌مانم."
+          "text_fa": "به مسئول مربوطه اطلاع می‌دهم و منتظر می‌مانم.",
+          "text_en": "I inform the relevant owner and wait."
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When you see a problem with no clear owner, what do you do?"
     },
     {
       "id": "VL-F-07",
@@ -483,17 +561,20 @@
       "options": [
         {
           "id": "a",
-          "text_fa": "تصمیمی که به نفع تیم است، حتی اگر منفعت شخصی‌ام کمتر شود."
+          "text_fa": "تصمیمی که به نفع تیم است، حتی اگر منفعت شخصی‌ام کمتر شود.",
+          "text_en": "A decision that benefits the team, even if my personal gain is lower."
         },
         {
           "id": "b",
-          "text_fa": "تصمیمی که به رشد و منفعت خودم کمک بیشتری کند."
+          "text_fa": "تصمیمی که به رشد و منفعت خودم کمک بیشتری کند.",
+          "text_en": "A decision that helps my own growth and benefit more."
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Which option do you choose?"
     },
     {
       "id": "VL-F-08",
@@ -505,17 +586,20 @@
       "options": [
         {
           "id": "a",
-          "text_fa": "سهم خودم را بازبینی می‌کنم و برای اصلاح قدم برمی‌دارم."
+          "text_fa": "سهم خودم را بازبینی می‌کنم و برای اصلاح قدم برمی‌دارم.",
+          "text_en": "I review my own share and take steps to correct it."
         },
         {
           "id": "b",
-          "text_fa": "منتظر می‌مانم مسئول پروژه تصمیم بگیرد."
+          "text_fa": "منتظر می‌مانم مسئول پروژه تصمیم بگیرد.",
+          "text_en": "I wait for the project lead to decide."
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When the team doesn't reach the desired result, which option is closer to you?"
     },
     {
       "id": "VL-F-09",
@@ -527,17 +611,20 @@
       "options": [
         {
           "id": "a",
-          "text_fa": "زود تصمیم می‌گیرم و با بازخورد تنظیم می‌کنم."
+          "text_fa": "زود تصمیم می‌گیرم و با بازخورد تنظیم می‌کنم.",
+          "text_en": "I decide quickly and adjust with feedback."
         },
         {
           "id": "b",
-          "text_fa": "تا روشن شدن همه ابهام‌ها تصمیم را عقب می‌اندازم."
+          "text_fa": "تا روشن شدن همه ابهام‌ها تصمیم را عقب می‌اندازم.",
+          "text_en": "I postpone the decision until all ambiguities are cleared."
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "In uncertain conditions, which do you prefer?"
     },
     {
       "id": "VL-F-10",
@@ -549,17 +636,20 @@
       "options": [
         {
           "id": "a",
-          "text_fa": "شش ماه روی مهارتی سخت کار کنم تا در آینده اثرش را ببینم."
+          "text_fa": "شش ماه روی مهارتی سخت کار کنم تا در آینده اثرش را ببینم.",
+          "text_en": "Work on a hard skill for six months to see its impact in the future."
         },
         {
           "id": "b",
-          "text_fa": "روی کاری تمرکز کنم که نتیجه‌اش را زود می‌بینم."
+          "text_fa": "روی کاری تمرکز کنم که نتیجه‌اش را زود می‌بینم.",
+          "text_en": "Focus on work whose result I see quickly."
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Which option do you choose?"
     },
     {
       "id": "VL-F-11",
@@ -571,17 +661,20 @@
       "options": [
         {
           "id": "a",
-          "text_fa": "وضعیت واقعی را می‌گویم، حتی اگر بخشی از کار عقب است."
+          "text_fa": "وضعیت واقعی را می‌گویم، حتی اگر بخشی از کار عقب است.",
+          "text_en": "I state the real situation, even if part of the work is behind."
         },
         {
           "id": "b",
-          "text_fa": "بیشتر روی پیشرفت‌ها تمرکز می‌کنم تا تیم روحیه بگیرد."
+          "text_fa": "بیشتر روی پیشرفت‌ها تمرکز می‌کنم تا تیم روحیه بگیرد.",
+          "text_en": "I focus more on progress so the team keeps up morale."
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "In a status reporting meeting, which option do you say?"
     },
     {
       "id": "VL-F-12",
@@ -593,17 +686,20 @@
       "options": [
         {
           "id": "a",
-          "text_fa": "آزادی عمل در انتخاب روش‌ها، همراه با مسئولیت روشن."
+          "text_fa": "آزادی عمل در انتخاب روش‌ها، همراه با مسئولیت روشن.",
+          "text_en": "Freedom to choose methods, with clear responsibility."
         },
         {
           "id": "b",
-          "text_fa": "دستورالعمل‌های دقیق که احتمال خطا را کم می‌کند."
+          "text_fa": "دستورالعمل‌های دقیق که احتمال خطا را کم می‌کند.",
+          "text_en": "Precise instructions that reduce the chance of error."
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Which condition do you prefer?"
     },
     {
       "id": "VL-E-01",
@@ -616,7 +712,8 @@
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "What do you expect from a good collaboration?"
     },
     {
       "id": "VL-E-02",
@@ -629,7 +726,8 @@
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "What is the most important thing you want to learn in the next six months?"
     },
     {
       "id": "VL-E-03",
@@ -642,7 +740,8 @@
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Under what conditions do you perform best?"
     },
     {
       "id": "VL-E-04",
@@ -655,7 +754,8 @@
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "What makes you satisfied with your work?"
     }
   ]
 }

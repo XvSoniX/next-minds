@@ -1,10 +1,14 @@
 from django.contrib import admin, messages
+import json
+
+from django.http import HttpResponse
 from django.shortcuts import get_object_or_404, redirect
 from django.template.response import TemplateResponse
 from django.urls import path, reverse
 from django.utils.html import format_html
 
 from .models import Answer, Candidate, InterviewResult, Result, RoleChoice, StageProgress
+from .exports import candidate_dossier, cohort_analytics, export_payload, export_queryset
 from .ranking import update_interview_ranks
 
 
@@ -150,8 +154,46 @@ class CandidateAdmin(admin.ModelAdmin):
         return format_html('<a href="{}" target="_blank" rel="noopener">دانلود</a>', obj.resume.url)
 
     def get_urls(self):
-        custom = [path("<uuid:candidate_id>/report/", self.admin_site.admin_view(self.report_view), name="talent_candidate_report")]
+        custom = [
+            path("<uuid:candidate_id>/report/", self.admin_site.admin_view(self.report_view), name="talent_candidate_report"),
+            path("<uuid:candidate_id>/export.json", self.admin_site.admin_view(self.export_one_view), name="talent_candidate_export"),
+            path("export-all.json", self.admin_site.admin_view(self.export_all_view), name="talent_export_all"),
+            path("special-reports/", self.admin_site.admin_view(self.special_reports_view), name="talent_special_reports"),
+        ]
         return custom + super().get_urls()
+
+    def _json_download(self, payload, filename):
+        response = HttpResponse(json.dumps(payload, ensure_ascii=False, indent=2, default=str), content_type="application/json; charset=utf-8")
+        response["Content-Disposition"] = f'attachment; filename="{filename}"'
+        return response
+
+    def export_one_view(self, request, candidate_id):
+        candidate = get_object_or_404(export_queryset(), pk=candidate_id)
+        return self._json_download(export_payload([candidate]), f"mindcompass-{candidate_id}.json")
+
+    def export_all_view(self, request):
+        return self._json_download(export_payload(export_queryset()), "mindcompass-all.json")
+
+    def special_reports_view(self, request):
+        candidates = list(export_queryset())
+        selected = request.GET.get("candidate")
+        dossier = None
+        if selected:
+            candidate = next((c for c in candidates if str(c.id) == selected), None)
+            if candidate:
+                dossier = candidate_dossier(candidate)
+        return TemplateResponse(
+            request,
+            "admin/talent/special_reports.html",
+            {
+                **self.admin_site.each_context(request),
+                "opts": self.model._meta,
+                "title": "گزارشات ویژه MindCompass",
+                "cohort": cohort_analytics(candidates),
+                "dossier": dossier,
+                "candidates": candidates,
+            },
+        )
 
     def report_view(self, request, candidate_id):
         candidate = get_object_or_404(Candidate.objects.select_related("result", "interview_result").prefetch_related("role_choices"), pk=candidate_id)

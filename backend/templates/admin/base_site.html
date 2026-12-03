@@ -13,4 +13,4 @@
 {% endif %}
 {% endblock %}
 
-{% block nav-global %}{% endblock %}
+{% block nav-global %}{% if user.is_staff %}<a href="{% url 'admin:talent_special_reports' %}">گزارشات ویژه MindCompass</a>{% endif %}{% endblock %}

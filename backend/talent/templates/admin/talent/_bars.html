@@ -1,0 +1,7 @@
+{% for row in rows %}
+<div style="display:grid;grid-template-columns:150px 1fr 40px;gap:8px;align-items:center;margin:4px 0;font-size:13px">
+  <span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap" title="{{ row.label }}">{{ row.label }}</span>
+  <span style="background:#e2e8f0;border-radius:6px;height:12px;display:block"><span style="display:block;height:12px;border-radius:6px;background:{{ color|default:'#0ea5e9' }};width:{{ row.pct }}%"></span></span>
+  <b>{{ row.count }}</b>
+</div>
+{% empty %}<p style="color:#64748b">داده‌ای ثبت نشده است.</p>{% endfor %}

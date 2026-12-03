@@ -46,7 +46,7 @@ export function JoinPage() {
       localStorage.removeItem("mindcompass_notice");
     }
     void talentApi
-      .config()
+      .config(lang)
       .then(setConfig)
       .catch(() =>
         setError(

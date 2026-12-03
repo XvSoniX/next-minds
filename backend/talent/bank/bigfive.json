@@ -11,29 +11,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When an idea doesn't match my experience, I test it before rejecting it."
     },
     {
       "id": "BF-O-02",
@@ -45,29 +51,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I'm willing to look like a slow beginner in a new group in order to learn something new."
     },
     {
       "id": "BF-O-03",
@@ -79,29 +91,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I learn more from problems with no obvious solution than from repetitive ones."
     },
     {
       "id": "BF-O-04",
@@ -113,29 +131,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "In a debate, I take opposing views seriously even when I'm sure I'm right."
     },
     {
       "id": "BF-O-05",
@@ -147,29 +171,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When a new tool or method is introduced at work, I take the initiative to learn it."
     },
     {
       "id": "BF-O-06",
@@ -181,29 +211,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": true,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When a plan I've worked on for months changes, I find it hard to adapt."
     },
     {
       "id": "BF-C-01",
@@ -215,29 +251,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I finish important tasks before the deadline, even if nobody follows up."
     },
     {
       "id": "BF-C-02",
@@ -249,29 +291,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "If I realize I can't keep a promise, I say so early rather than at the last moment."
     },
     {
       "id": "BF-C-03",
@@ -283,29 +331,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I carry out boring, repetitive tasks to the end with the same care."
     },
     {
       "id": "BF-C-04",
@@ -317,29 +371,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Before delivering work, I review it once through the eyes of the person who will use it."
     },
     {
       "id": "BF-C-05",
@@ -351,29 +411,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "For long-term tasks, I write a plan and review it along the way."
     },
     {
       "id": "BF-C-06",
@@ -385,29 +451,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": true,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When tasks pile up, I usually skip the details just to get things done."
     },
     {
       "id": "BF-E-01",
@@ -419,29 +491,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "In a group where I don't know anyone, I'm the one who starts the conversation."
     },
     {
       "id": "BF-E-02",
@@ -453,29 +531,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "In a meeting where the discussion is stuck, I'm willing to take charge of steering it."
     },
     {
       "id": "BF-E-03",
@@ -487,29 +571,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When I raise my concerns in a group, we reach a conclusion more easily."
     },
     {
       "id": "BF-E-04",
@@ -521,29 +611,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": true,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "In meetings, I prefer to listen rather than give my opinion."
     },
     {
       "id": "BF-E-05",
@@ -555,29 +651,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "In busy, highly interactive environments, I get energized and work better."
     },
     {
       "id": "BF-E-06",
@@ -589,29 +691,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I easily share my excitement and enthusiasm with teammates."
     },
     {
       "id": "BF-A-01",
@@ -623,29 +731,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When a teammate makes a mistake, I look for the reason behind it before judging."
     },
     {
       "id": "BF-A-02",
@@ -657,29 +771,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I'm willing to spend part of my time solving a problem that isn't mine."
     },
     {
       "id": "BF-A-03",
@@ -691,29 +811,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I can cooperate respectfully even with someone I seriously disagree with."
     },
     {
       "id": "BF-A-04",
@@ -725,29 +851,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "In a team, I make sure everyone has spoken before proposing a solution."
     },
     {
       "id": "BF-A-05",
@@ -759,29 +891,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "If it's needed to reach the team's goal, I give up what I want."
     },
     {
       "id": "BF-A-06",
@@ -793,29 +931,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": true,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When someone criticizes me, my first thought is to defend myself."
     },
     {
       "id": "BF-N-01",
@@ -827,29 +971,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": true,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I often feel anxious without a clear reason."
     },
     {
       "id": "BF-N-02",
@@ -861,29 +1011,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "In tense situations, I make decisions calmly and step by step."
     },
     {
       "id": "BF-N-03",
@@ -895,29 +1051,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": true,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When work isn't going well, I get angry quickly."
     },
     {
       "id": "BF-N-04",
@@ -929,29 +1091,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "After a serious setback, I can get back to work the same day."
     },
     {
       "id": "BF-N-05",
@@ -963,29 +1131,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": true,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I find it hard to put work worries aside after working hours."
     },
     {
       "id": "BF-N-06",
@@ -997,29 +1171,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Even when everything falls apart, I can focus on my most important task."
     }
   ]
 }

@@ -11,29 +11,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I do the right thing even when no one is watching."
     },
     {
       "id": "ET-H-02",
@@ -45,29 +51,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I report my own mistake before anyone else discovers it."
     },
     {
       "id": "ET-H-03",
@@ -79,29 +91,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I treat people fairly even when I don't like them."
     },
     {
       "id": "ET-H-04",
@@ -113,29 +131,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": true,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I enjoy excessive praise."
     },
     {
       "id": "ET-H-05",
@@ -147,29 +171,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I follow the rules even when they don't serve my interest."
     },
     {
       "id": "ET-H-06",
@@ -181,29 +211,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I sincerely praise a colleague's achievement, even when it doesn't benefit me."
     },
     {
       "id": "ET-H-07",
@@ -215,29 +251,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "If I realize I've done something wrong, I fix it without anyone asking."
     },
     {
       "id": "ET-H-08",
@@ -249,29 +291,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I tell the bitter truth, even if a lie would be easier."
     },
     {
       "id": "ET-H-09",
@@ -283,29 +331,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I don't give up my principles for money or status."
     },
     {
       "id": "ET-H-10",
@@ -317,29 +371,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I honor the trust someone has placed in me, even in hard circumstances."
     },
     {
       "id": "ET-S-01",
@@ -351,19 +411,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "همان روز به مدیر می‌گویم برنامه واقع‌بینانه نیست و راه‌حل جایگزین پیشنهاد می‌دهم."
+          "text_fa": "همان روز به مدیر می‌گویم برنامه واقع‌بینانه نیست و راه‌حل جایگزین پیشنهاد می‌دهم.",
+          "text_en": "The same day, I tell the manager the plan isn't realistic and propose an alternative."
         },
         {
           "id": "o1",
-          "text_fa": "بعد از جلسه در پیام خصوصی به او هشدار می‌دهم."
+          "text_fa": "بعد از جلسه در پیام خصوصی به او هشدار می‌دهم.",
+          "text_en": "After the meeting, I warn them in a private message."
         },
         {
           "id": "o2",
-          "text_fa": "چیزی نمی‌گویم؛ شاید در روزهای آینده جبران شود."
+          "text_fa": "چیزی نمی‌گویم؛ شاید در روزهای آینده جبران شود.",
+          "text_en": "I say nothing; maybe it will be made up in the coming days."
         },
         {
           "id": "o3",
-          "text_fa": "در جلسه سکوت می‌کنم و بعد به همکارانم می‌گویم برنامه اشتباه است."
+          "text_fa": "در جلسه سکوت می‌کنم و بعد به همکارانم می‌گویم برنامه اشتباه است.",
+          "text_en": "I stay silent in the meeting and later tell my colleagues the plan is wrong."
         }
       ],
       "reverse": false,
@@ -374,7 +438,8 @@
         "o3": 0
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "At the end of a meeting you realize the project's schedule estimate doesn't match reality and delivery will be late, but the project manager reports that everything is on plan."
     },
     {
       "id": "ET-S-02",
@@ -386,19 +451,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "موضوع را با مستندات به منابع انسانی می‌گویم تا معیارها برای همه یکسان شود."
+          "text_fa": "موضوع را با مستندات به منابع انسانی می‌گویم تا معیارها برای همه یکسان شود.",
+          "text_en": "I raise it with HR, with documentation, so the criteria are the same for everyone."
         },
         {
           "id": "o1",
-          "text_fa": "به‌صورت خصوصی به مدیر گروه تذکر می‌دهم."
+          "text_fa": "به‌صورت خصوصی به مدیر گروه تذکر می‌دهم.",
+          "text_en": "I privately raise it with the group manager."
         },
         {
           "id": "o2",
-          "text_fa": "چون به من مربوط نیست، دخالت نمی‌کنم."
+          "text_fa": "چون به من مربوط نیست، دخالت نمی‌کنم.",
+          "text_en": "Since it's not my business, I don't get involved."
         },
         {
           "id": "o3",
-          "text_fa": "درباره بی‌عدالتی شرکت در شبکه‌های اجتماعی می‌نویسم."
+          "text_fa": "درباره بی‌عدالتی شرکت در شبکه‌های اجتماعی می‌نویسم.",
+          "text_en": "I write about the company's unfairness on social media."
         }
       ],
       "reverse": false,
@@ -409,7 +478,8 @@
         "o3": 0
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "You find out that promotion criteria have been applied strictly to only some people."
     },
     {
       "id": "ET-S-03",
@@ -421,19 +491,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "خیر؛ حتی درباره کلیات پروژه هم با او صحبت نمی‌کنم."
+          "text_fa": "خیر؛ حتی درباره کلیات پروژه هم با او صحبت نمی‌کنم.",
+          "text_en": "No; I won't discuss even the general outline of the project with them."
         },
         {
           "id": "o1",
-          "text_fa": "فقط می‌گویم روی یک محصول جدید کار می‌کنم، بدون هیچ جزئیاتی."
+          "text_fa": "فقط می‌گویم روی یک محصول جدید کار می‌کنم، بدون هیچ جزئیاتی.",
+          "text_en": "I only say I'm working on a new product, without any details."
         },
         {
           "id": "o2",
-          "text_fa": "خلاصه‌ای کلی می‌گویم؛ مشکلی پیش نمی‌آید."
+          "text_fa": "خلاصه‌ای کلی می‌گویم؛ مشکلی پیش نمی‌آید.",
+          "text_en": "I give a general summary; it won't cause any problem."
         },
         {
           "id": "o3",
-          "text_fa": "فایل را نشانش می‌دهم، چون به او اعتماد دارم."
+          "text_fa": "فایل را نشانش می‌دهم، چون به او اعتماد دارم.",
+          "text_en": "I show them the file because I trust them."
         }
       ],
       "reverse": false,
@@ -444,7 +518,8 @@
         "o3": 0
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "A friend who works at a competitor asks you to review the output of a confidential project with them."
     },
     {
       "id": "ET-S-04",
@@ -456,19 +531,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "سهامم را اعلام می‌کنم و از تصمیم‌گیری کنار می‌کشم."
+          "text_fa": "سهامم را اعلام می‌کنم و از تصمیم‌گیری کنار می‌کشم.",
+          "text_en": "I disclose my shares and step away from the decision."
         },
         {
           "id": "o1",
-          "text_fa": "اعلام می‌کنم اما در جلسه تصمیم‌گیری می‌مانم."
+          "text_fa": "اعلام می‌کنم اما در جلسه تصمیم‌گیری می‌مانم.",
+          "text_en": "I disclose it but stay in the decision meeting."
         },
         {
           "id": "o2",
-          "text_fa": "چون سهمم کم است، نیازی به گفتن نمی‌بینم."
+          "text_fa": "چون سهمم کم است، نیازی به گفتن نمی‌بینم.",
+          "text_en": "Since my share is small, I see no need to mention it."
         },
         {
           "id": "o3",
-          "text_fa": "تلاش می‌کنم شرکت خودم برنده شود."
+          "text_fa": "تلاش می‌کنم شرکت خودم برنده شود.",
+          "text_en": "I try to make my own company win."
         }
       ],
       "reverse": false,
@@ -479,7 +558,8 @@
         "o3": 0
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "A company in which you hold a small share is bidding in a tender that you are responsible for deciding."
     },
     {
       "id": "ET-S-05",
@@ -491,19 +571,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "در ارائه رسمی، نام او را به‌عنوان صاحب ایده ذکر می‌کنم."
+          "text_fa": "در ارائه رسمی، نام او را به‌عنوان صاحب ایده ذکر می‌کنم.",
+          "text_en": "In the formal presentation, I credit them as the owner of the idea."
         },
         {
           "id": "o1",
-          "text_fa": "بعد از جلسه نامش را به تیم اطلاع می‌دهم."
+          "text_fa": "بعد از جلسه نامش را به تیم اطلاع می‌دهم.",
+          "text_en": "After the meeting, I tell the team their name."
         },
         {
           "id": "o2",
-          "text_fa": "چون او کارآموز است، مطرح کردن نامش مسیر را کند می‌کند."
+          "text_fa": "چون او کارآموز است، مطرح کردن نامش مسیر را کند می‌کند.",
+          "text_en": "Since they're an intern, mentioning their name would slow things down."
         },
         {
           "id": "o3",
-          "text_fa": "ارائه را خودم پیش می‌برم و نامی از او نمی‌آورم."
+          "text_fa": "ارائه را خودم پیش می‌برم و نامی از او نمی‌آورم.",
+          "text_en": "I run the presentation myself and don't mention them."
         }
       ],
       "reverse": false,
@@ -514,7 +598,8 @@
         "o3": 0
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "The key analysis that contributed to the project's result was the idea of an intern on your team."
     },
     {
       "id": "ET-S-06",
@@ -526,19 +611,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "با احترام رد می‌کنم و اعداد واقعی را ارائه می‌دهم."
+          "text_fa": "با احترام رد می‌کنم و اعداد واقعی را ارائه می‌دهم.",
+          "text_en": "I politely decline and present the real numbers."
         },
         {
           "id": "o1",
-          "text_fa": "متن را کمی نرم می‌کنم تا قابل قبول باشد."
+          "text_fa": "متن را کمی نرم می‌کنم تا قابل قبول باشد.",
+          "text_en": "I soften the text a little so it's acceptable."
         },
         {
           "id": "o2",
-          "text_fa": "متن را امضا می‌کنم؛ کار من اجرا است نه نوشتن."
+          "text_fa": "متن را امضا می‌کنم؛ کار من اجرا است نه نوشتن.",
+          "text_en": "I sign the text; my job is execution, not writing."
         },
         {
           "id": "o3",
-          "text_fa": "عدد درشت‌تری می‌نویسم تا برنده شویم."
+          "text_fa": "عدد درشت‌تری می‌نویسم تا برنده شویم.",
+          "text_en": "I write a bigger number so we win."
         }
       ],
       "reverse": false,
@@ -549,7 +638,8 @@
         "o3": 0
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "You're asked to present the team's experience in a business contract as greater than it really is."
     },
     {
       "id": "ET-S-07",
@@ -561,19 +651,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "هیچ استفاده‌ای نمی‌کنم و دسترسی‌های غیرضروری را گزارش می‌دهم."
+          "text_fa": "هیچ استفاده‌ای نمی‌کنم و دسترسی‌های غیرضروری را گزارش می‌دهم.",
+          "text_en": "I make no use of it and report unnecessary access."
         },
         {
           "id": "o1",
-          "text_fa": "فقط داده‌های بی‌نام را برای یادگیری خودم بررسی می‌کنم."
+          "text_fa": "فقط داده‌های بی‌نام را برای یادگیری خودم بررسی می‌کنم.",
+          "text_en": "I only review anonymized data to learn for myself."
         },
         {
           "id": "o2",
-          "text_fa": "یک فایل کوچک برمی‌دارم؛ کسی نمی‌فهمد."
+          "text_fa": "یک فایل کوچک برمی‌دارم؛ کسی نمی‌فهمد.",
+          "text_en": "I take one small file; no one will notice."
         },
         {
           "id": "o3",
-          "text_fa": "برای نفع شخصی از داده‌ها استفاده می‌کنم."
+          "text_fa": "برای نفع شخصی از داده‌ها استفاده می‌کنم.",
+          "text_en": "I use the data for personal gain."
         }
       ],
       "reverse": false,
@@ -584,7 +678,8 @@
         "o3": 0
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "You have access to user data and could use it for your own personal project."
     },
     {
       "id": "ET-S-08",
@@ -596,19 +691,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "فوراً گزارش می‌دهم، عذرخواهی می‌کنم و راه جبران پیشنهاد می‌دهم."
+          "text_fa": "فوراً گزارش می‌دهم، عذرخواهی می‌کنم و راه جبران پیشنهاد می‌دهم.",
+          "text_en": "I report it immediately, apologize, and propose a way to make it right."
         },
         {
           "id": "o1",
-          "text_fa": "ابتدا خودم جبران می‌کنم و بعد اطلاع می‌دهم."
+          "text_fa": "ابتدا خودم جبران می‌کنم و بعد اطلاع می‌دهم.",
+          "text_en": "I first make it right myself and then let them know."
         },
         {
           "id": "o2",
-          "text_fa": "چون کسی متوجه نشده، چیزی نمی‌گویم."
+          "text_fa": "چون کسی متوجه نشده، چیزی نمی‌گویم.",
+          "text_en": "Since no one noticed, I say nothing."
         },
         {
           "id": "o3",
-          "text_fa": "تقصیر را به هم‌تیمی که فایل را فرستاده نسبت می‌دهم."
+          "text_fa": "تقصیر را به هم‌تیمی که فایل را فرستاده نسبت می‌دهم.",
+          "text_en": "I blame the teammate who sent the file."
         }
       ],
       "reverse": false,
@@ -619,7 +718,8 @@
         "o3": 0
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "You made a mistake that caused a small loss to a customer, and no one has noticed yet."
     }
   ]
 }

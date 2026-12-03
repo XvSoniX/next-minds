@@ -11,19 +11,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "چاقو : بریدن"
+          "text_fa": "چاقو : بریدن",
+          "text_en": "Knife : cutting"
         },
         {
           "id": "o1",
-          "text_fa": "میز : چوب"
+          "text_fa": "میز : چوب",
+          "text_en": "Table : wood"
         },
         {
           "id": "o2",
-          "text_fa": "کتاب : قفسه"
+          "text_fa": "کتاب : قفسه",
+          "text_en": "Book : shelf"
         },
         {
           "id": "o3",
-          "text_fa": "چراغ : روشنایی"
+          "text_fa": "چراغ : روشنایی",
+          "text_en": "Lamp : light"
         }
       ],
       "reverse": false,
@@ -35,7 +39,8 @@
       },
       "time_limit_s": 60,
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Which option completes a relationship like \"pen : writing\"?"
     },
     {
       "id": "RS-02",
@@ -47,19 +52,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "۲۴ متر"
+          "text_fa": "۲۴ متر",
+          "text_en": "24 meters"
         },
         {
           "id": "o1",
-          "text_fa": "۳۶ متر"
+          "text_fa": "۳۶ متر",
+          "text_en": "36 meters"
         },
         {
           "id": "o2",
-          "text_fa": "۴۸ متر"
+          "text_fa": "۴۸ متر",
+          "text_en": "48 meters"
         },
         {
           "id": "o3",
-          "text_fa": "۷۲ متر"
+          "text_fa": "۷۲ متر",
+          "text_en": "72 meters"
         }
       ],
       "reverse": false,
@@ -71,7 +80,8 @@
       },
       "time_limit_s": 60,
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "If 3 workers build 24 meters of wall in 4 days, how many meters do 6 workers build in the same time?"
     },
     {
       "id": "RS-03",
@@ -83,19 +93,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "۲۴"
+          "text_fa": "۲۴",
+          "text_en": "24"
         },
         {
           "id": "o1",
-          "text_fa": "۲۸"
+          "text_fa": "۲۸",
+          "text_en": "28"
         },
         {
           "id": "o2",
-          "text_fa": "۳۰"
+          "text_fa": "۳۰",
+          "text_en": "30"
         },
         {
           "id": "o3",
-          "text_fa": "۳۲"
+          "text_fa": "۳۲",
+          "text_en": "32"
         }
       ],
       "reverse": false,
@@ -107,7 +121,8 @@
       },
       "time_limit_s": 60,
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "In the sequence 2, 6, 12, 20, ... what is the next number?"
     },
     {
       "id": "RS-04",
@@ -119,19 +134,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "گزارش مشتری را شروع می‌کنم و به همکار پیام می‌دهم که تا فردا پاسخ می‌دهم."
+          "text_fa": "گزارش مشتری را شروع می‌کنم و به همکار پیام می‌دهم که تا فردا پاسخ می‌دهم.",
+          "text_en": "I start the customer report and message my colleague that I'll reply by tomorrow."
         },
         {
           "id": "o1",
-          "text_fa": "اول به ایمیل همکار پاسخ می‌دهم تا بی‌پاسخ نماند."
+          "text_fa": "اول به ایمیل همکار پاسخ می‌دهم تا بی‌پاسخ نماند.",
+          "text_en": "I reply to my colleague's email first so it doesn't stay unanswered."
         },
         {
           "id": "o2",
-          "text_fa": "بررسی فایل داده را جلو می‌اندازم و تا پایان امروز کاری را تمام نمی‌کنم."
+          "text_fa": "بررسی فایل داده را جلو می‌اندازم و تا پایان امروز کاری را تمام نمی‌کنم.",
+          "text_en": "I move the data file review ahead and don't finish any work today."
         },
         {
           "id": "o3",
-          "text_fa": "هر سه کار را با هم شروع می‌کنم تا همه در جریان باشند."
+          "text_fa": "هر سه کار را با هم شروع می‌کنم تا همه در جریان باشند.",
+          "text_en": "I start all three together so everyone is in the loop."
         }
       ],
       "reverse": false,
@@ -143,7 +162,8 @@
       },
       "time_limit_s": 60,
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "There are two hours left in the workday and you have three tasks: a customer report due tomorrow morning, a reply to a colleague's email on a topic that has been waiting two days, and a data file review needed tomorrow noon. What is your priority?"
     },
     {
       "id": "RS-05",
@@ -155,19 +175,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "هیچ‌کدام قطعاً نتیجه نمی‌شود."
+          "text_fa": "هیچ‌کدام قطعاً نتیجه نمی‌شود.",
+          "text_en": "None of them necessarily follows."
         },
         {
           "id": "o1",
-          "text_fa": "همه تحلیلگران داده مدیر پروژه‌اند."
+          "text_fa": "همه تحلیلگران داده مدیر پروژه‌اند.",
+          "text_en": "All data analysts are project managers."
         },
         {
           "id": "o2",
-          "text_fa": "بعضی مدیران پروژه تحلیلگر داده‌اند."
+          "text_fa": "بعضی مدیران پروژه تحلیلگر داده‌اند.",
+          "text_en": "Some project managers are data analysts."
         },
         {
           "id": "o3",
-          "text_fa": "هیچ گزارش‌خوانی تحلیلگر داده نیست."
+          "text_fa": "هیچ گزارش‌خوانی تحلیلگر داده نیست.",
+          "text_en": "No report reader is a data analyst."
         }
       ],
       "reverse": false,
@@ -179,7 +203,8 @@
       },
       "time_limit_s": 60,
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "\"All project managers are report readers. Some report readers are data analysts.\" Which conclusion is definitely true?"
     },
     {
       "id": "RS-06",
@@ -191,19 +216,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "۸٪ کاهش"
+          "text_fa": "۸٪ کاهش",
+          "text_en": "8% decrease"
         },
         {
           "id": "o1",
-          "text_fa": "۱۰٪ افزایش"
+          "text_fa": "۱۰٪ افزایش",
+          "text_en": "10% increase"
         },
         {
           "id": "o2",
-          "text_fa": "۸٪ افزایش"
+          "text_fa": "۸٪ افزایش",
+          "text_en": "8% increase"
         },
         {
           "id": "o3",
-          "text_fa": "۳۰٪ افزایش"
+          "text_fa": "۳۰٪ افزایش",
+          "text_en": "30% increase"
         }
       ],
       "reverse": false,
@@ -215,7 +244,8 @@
       },
       "time_limit_s": 60,
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "A product's price increased by 20%, then a 10% discount was applied to the new price. How much has the final price changed relative to the original?"
     },
     {
       "id": "RS-07",
@@ -227,19 +257,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "۱۱"
+          "text_fa": "۱۱",
+          "text_en": "11"
         },
         {
           "id": "o1",
-          "text_fa": "۱۲"
+          "text_fa": "۱۲",
+          "text_en": "12"
         },
         {
           "id": "o2",
-          "text_fa": "۱۳"
+          "text_fa": "۱۳",
+          "text_en": "13"
         },
         {
           "id": "o3",
-          "text_fa": "۱۰"
+          "text_fa": "۱۰",
+          "text_en": "10"
         }
       ],
       "reverse": false,
@@ -251,7 +285,8 @@
       },
       "time_limit_s": 60,
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "In the sequence 1, 1, 2, 3, 5, 8, ... what is the next number?"
     },
     {
       "id": "RS-08",
@@ -263,19 +298,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "رفع خطای ثبت‌نام را انجام می‌دهم و بقیه را برای فردا برنامه‌ریزی می‌کنم."
+          "text_fa": "رفع خطای ثبت‌نام را انجام می‌دهم و بقیه را برای فردا برنامه‌ریزی می‌کنم.",
+          "text_en": "I fix the sign-up bug and plan the rest for tomorrow."
         },
         {
           "id": "o1",
-          "text_fa": "به‌روزرسانی قیمت‌ها را انجام می‌دهم چون سریع‌تر است."
+          "text_fa": "به‌روزرسانی قیمت‌ها را انجام می‌دهم چون سریع‌تر است.",
+          "text_en": "I do the price update because it's quicker."
         },
         {
           "id": "o2",
-          "text_fa": "متن صفحه اصلی را شروع می‌کنم و بخشی از هر سه کار را پیش می‌برم."
+          "text_fa": "متن صفحه اصلی را شروع می‌کنم و بخشی از هر سه کار را پیش می‌برم.",
+          "text_en": "I start the homepage copy and move part of all three forward."
         },
         {
           "id": "o3",
-          "text_fa": "از مدیر می‌خواهم تصمیم بگیرد و تا آن زمان کاری شروع نمی‌کنم."
+          "text_fa": "از مدیر می‌خواهم تصمیم بگیرد و تا آن زمان کاری شروع نمی‌کنم.",
+          "text_en": "I ask the manager to decide and start nothing until then."
         }
       ],
       "reverse": false,
@@ -287,7 +326,8 @@
       },
       "time_limit_s": 60,
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Your team has three tasks ready to release: homepage copy, a price update, and a sign-up bug fix. Today's resources are enough for only one. Which choice is more logical?"
     },
     {
       "id": "RS-L-01",
@@ -299,29 +339,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "When I don't know something, I quickly go and learn it."
     },
     {
       "id": "RS-L-02",
@@ -333,29 +379,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I use critical feedback to get better at my work."
     },
     {
       "id": "RS-L-03",
@@ -367,29 +419,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I like trying new skills on real work."
     },
     {
       "id": "RS-L-04",
@@ -401,29 +459,35 @@
       "options": [
         {
           "id": 1,
-          "text_fa": "کاملاً مخالفم"
+          "text_fa": "کاملاً مخالفم",
+          "text_en": "Strongly disagree"
         },
         {
           "id": 2,
-          "text_fa": "مخالفم"
+          "text_fa": "مخالفم",
+          "text_en": "Disagree"
         },
         {
           "id": 3,
-          "text_fa": "نه موافقم نه مخالفم"
+          "text_fa": "نه موافقم نه مخالفم",
+          "text_en": "Neither agree nor disagree"
         },
         {
           "id": 4,
-          "text_fa": "موافقم"
+          "text_fa": "موافقم",
+          "text_en": "Agree"
         },
         {
           "id": 5,
-          "text_fa": "کاملاً موافقم"
+          "text_fa": "کاملاً موافقم",
+          "text_en": "Strongly agree"
         }
       ],
       "reverse": false,
       "keys": {},
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "I see mistakes as a learning opportunity, not a failure."
     }
   ]
 }

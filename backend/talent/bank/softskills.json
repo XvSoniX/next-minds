@@ -11,19 +11,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "آرام می‌پرسم کدام بخش را مشکل می‌بیند و با مثال پاسخ می‌دهم."
+          "text_fa": "آرام می‌پرسم کدام بخش را مشکل می‌بیند و با مثال پاسخ می‌دهم.",
+          "text_en": "I calmly ask which part they see as a problem and respond with an example."
         },
         {
           "id": "o1",
-          "text_fa": "در جلسه سکوت می‌کنم و بعداً جداگانه توضیح می‌دهم."
+          "text_fa": "در جلسه سکوت می‌کنم و بعداً جداگانه توضیح می‌دهم.",
+          "text_en": "I stay silent in the meeting and explain separately later."
         },
         {
           "id": "o2",
-          "text_fa": "با تندی جواب می‌دهم تا موضعم روشن شود."
+          "text_fa": "با تندی جواب می‌دهم تا موضعم روشن شود.",
+          "text_en": "I respond sharply to make my position clear."
         },
         {
           "id": "o3",
-          "text_fa": "می‌گویم نگرانی‌اش را می‌فهمم و پیشنهاد می‌کنم با هم بررسی کنیم."
+          "text_fa": "می‌گویم نگرانی‌اش را می‌فهمم و پیشنهاد می‌کنم با هم بررسی کنیم.",
+          "text_en": "I say I understand their concern and suggest we look into it together."
         }
       ],
       "reverse": false,
@@ -34,7 +38,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "In a meeting, a colleague says in front of everyone that your idea is not feasible, and you disagree."
     },
     {
       "id": "SS-02",
@@ -46,19 +51,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "در فرصتی مناسب و خصوصی می‌پرسم حالش چطور است و کمک پیشنهاد می‌دهم."
+          "text_fa": "در فرصتی مناسب و خصوصی می‌پرسم حالش چطور است و کمک پیشنهاد می‌دهم.",
+          "text_en": "At a suitable private moment, I ask how they are and offer help."
         },
         {
           "id": "o1",
-          "text_fa": "چیزی نمی‌گویم و منتظر می‌مانم خودش حل کند."
+          "text_fa": "چیزی نمی‌گویم و منتظر می‌مانم خودش حل کند.",
+          "text_en": "I say nothing and wait for them to sort it out themselves."
         },
         {
           "id": "o2",
-          "text_fa": "موضوع را در جمع مطرح می‌کنم تا شفاف شود."
+          "text_fa": "موضوع را در جمع مطرح می‌کنم تا شفاف شود.",
+          "text_en": "I raise it in front of the group so it becomes transparent."
         },
         {
           "id": "o3",
-          "text_fa": "از او می‌خواهم در صورت نیاز کارهایش را با هم تقسیم کنیم."
+          "text_fa": "از او می‌خواهم در صورت نیاز کارهایش را با هم تقسیم کنیم.",
+          "text_en": "I ask whether we should split their tasks if needed."
         }
       ],
       "reverse": false,
@@ -69,7 +78,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Your teammate has been listless and underperforming for several days."
     },
     {
       "id": "SS-03",
@@ -81,19 +91,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "کمک می‌کنم کار عقب‌مانده جبران شود و با هم علتش را بررسی می‌کنیم."
+          "text_fa": "کمک می‌کنم کار عقب‌مانده جبران شود و با هم علتش را بررسی می‌کنیم.",
+          "text_en": "I help make up the delay and we investigate the cause together."
         },
         {
           "id": "o1",
-          "text_fa": "فقط تأخیر را به مدیر اطلاع می‌دهم."
+          "text_fa": "فقط تأخیر را به مدیر اطلاع می‌دهم.",
+          "text_en": "I only report the delay to the manager."
         },
         {
           "id": "o2",
-          "text_fa": "می‌گویم به من مربوط نیست."
+          "text_fa": "می‌گویم به من مربوط نیست.",
+          "text_en": "I say it's not my concern."
         },
         {
           "id": "o3",
-          "text_fa": "به تیم پیشنهاد می‌کنم وضعیت را مرور کنیم و مسیر جبران تعیین شود."
+          "text_fa": "به تیم پیشنهاد می‌کنم وضعیت را مرور کنیم و مسیر جبران تعیین شود.",
+          "text_en": "I suggest the team review the situation and set a recovery path."
         }
       ],
       "reverse": false,
@@ -104,7 +118,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "In a project where you're responsible for one part, another part has fallen behind."
     },
     {
       "id": "SS-04",
@@ -116,19 +131,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "کارها را اولویت‌بندی می‌کنم و تیم را برای پوشش دوباره سازمان می‌دهم."
+          "text_fa": "کارها را اولویت‌بندی می‌کنم و تیم را برای پوشش دوباره سازمان می‌دهم.",
+          "text_en": "I prioritize tasks and reorganize the team to cover."
         },
         {
           "id": "o1",
-          "text_fa": "منتظر می‌مانم مدیر تصمیم بگیرد."
+          "text_fa": "منتظر می‌مانم مدیر تصمیم بگیرد.",
+          "text_en": "I wait for the manager to decide."
         },
         {
           "id": "o2",
-          "text_fa": "به مشتری می‌گویم بدون او کار شکست می‌خورد."
+          "text_fa": "به مشتری می‌گویم بدون او کار شکست می‌خورد.",
+          "text_en": "I tell the customer the work fails without them."
         },
         {
           "id": "o3",
-          "text_fa": "با اعضای تیم تقسیم وظیفه می‌کنم تا با هم از پسش بربیاییم."
+          "text_fa": "با اعضای تیم تقسیم وظیفه می‌کنم تا با هم از پسش بربیاییم.",
+          "text_en": "I split tasks among team members so we can manage together."
         }
       ],
       "reverse": false,
@@ -139,7 +158,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Two days before delivery, a key team member falls ill."
     },
     {
       "id": "SS-05",
@@ -151,19 +171,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "به‌سرعت منابع را می‌خوانم، آزمایش می‌کنم و از همکار آگاه کمک می‌گیرم."
+          "text_fa": "به‌سرعت منابع را می‌خوانم، آزمایش می‌کنم و از همکار آگاه کمک می‌گیرم.",
+          "text_en": "I quickly read the resources, experiment, and get help from a knowledgeable colleague."
         },
         {
           "id": "o1",
-          "text_fa": "صبر می‌کنم آموزش رسمی برگزار شود."
+          "text_fa": "صبر می‌کنم آموزش رسمی برگزار شود.",
+          "text_en": "I wait for formal training to be held."
         },
         {
           "id": "o2",
-          "text_fa": "از استفاده از آن خودداری می‌کنم تا ابزار قبلی بماند."
+          "text_fa": "از استفاده از آن خودداری می‌کنم تا ابزار قبلی بماند.",
+          "text_en": "I refuse to use it so the previous tool stays."
         },
         {
           "id": "o3",
-          "text_fa": "از فردی که ابزار را می‌شناسد راهنمایی می‌گیرم و کنارش تمرین می‌کنم."
+          "text_fa": "از فردی که ابزار را می‌شناسد راهنمایی می‌گیرم و کنارش تمرین می‌کنم.",
+          "text_en": "I get guidance from someone who knows the tool and practice alongside them."
         }
       ],
       "reverse": false,
@@ -174,7 +198,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "A new tool is introduced for work that you have no experience with."
     },
     {
       "id": "SS-06",
@@ -186,19 +211,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "جلسه کوتاهی می‌گذارم تا هر دو طرف حرفشان را بزنند و به توافق برسند."
+          "text_fa": "جلسه کوتاهی می‌گذارم تا هر دو طرف حرفشان را بزنند و به توافق برسند.",
+          "text_en": "I hold a short meeting so both sides can speak and reach agreement."
         },
         {
           "id": "o1",
-          "text_fa": "بی‌طرف می‌مانم تا خودشان حل کنند."
+          "text_fa": "بی‌طرف می‌مانم تا خودشان حل کنند.",
+          "text_en": "I stay neutral so they solve it themselves."
         },
         {
           "id": "o2",
-          "text_fa": "از یکی از آن‌ها می‌خواهم کوتاه بیاید تا کار جلو برود."
+          "text_fa": "از یکی از آن‌ها می‌خواهم کوتاه بیاید تا کار جلو برود.",
+          "text_en": "I ask one of them to give in so work can move forward."
         },
         {
           "id": "o3",
-          "text_fa": "پیشنهاد می‌کنم اختلاف را با معیارهای روشن و مکتوب بررسی کنیم."
+          "text_fa": "پیشنهاد می‌کنم اختلاف را با معیارهای روشن و مکتوب بررسی کنیم.",
+          "text_en": "I suggest we examine the dispute with clear, written criteria."
         }
       ],
       "reverse": false,
@@ -209,7 +238,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "Two colleagues in the team are in a dispute and have slowed the group's work."
     },
     {
       "id": "SS-07",
@@ -221,19 +251,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "پیشنهاد بهبود را با داده و راه‌حل عملی مطرح می‌کنم."
+          "text_fa": "پیشنهاد بهبود را با داده و راه‌حل عملی مطرح می‌کنم.",
+          "text_en": "I raise an improvement proposal with data and a practical solution."
         },
         {
           "id": "o1",
-          "text_fa": "منتظر می‌مانم کسی دیگر متوجه شود."
+          "text_fa": "منتظر می‌مانم کسی دیگر متوجه شود.",
+          "text_en": "I wait for someone else to notice."
         },
         {
           "id": "o2",
-          "text_fa": "در گفت‌وگوهای غیررسمی گلایه می‌کنم."
+          "text_fa": "در گفت‌وگوهای غیررسمی گلایه می‌کنم.",
+          "text_en": "I complain in informal conversations."
         },
         {
           "id": "o3",
-          "text_fa": "نظر هم‌تیمی‌ها را می‌پرسم و اگر موافق بودند، اجرای آزمایشی را پیشنهاد می‌کنم."
+          "text_fa": "نظر هم‌تیمی‌ها را می‌پرسم و اگر موافق بودند، اجرای آزمایشی را پیشنهاد می‌کنم.",
+          "text_en": "I ask teammates' opinions and, if they agree, propose a pilot run."
         }
       ],
       "reverse": false,
@@ -244,7 +278,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "You see a process in the team wasting a lot of time every week."
     },
     {
       "id": "SS-08",
@@ -256,19 +291,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "بر اساس تأثیر و مهلت اولویت‌گذاری می‌کنم و انتظارها را مدیریت می‌کنم."
+          "text_fa": "بر اساس تأثیر و مهلت اولویت‌گذاری می‌کنم و انتظارها را مدیریت می‌کنم.",
+          "text_en": "I prioritize by impact and deadline and manage expectations."
         },
         {
           "id": "o1",
-          "text_fa": "همه را همزمان شروع می‌کنم."
+          "text_fa": "همه را همزمان شروع می‌کنم.",
+          "text_en": "I start them all at once."
         },
         {
           "id": "o2",
-          "text_fa": "فقط درخواست کسی که بلندتر صدایش می‌کند را انجام می‌دهم."
+          "text_fa": "فقط درخواست کسی که بلندتر صدایش می‌کند را انجام می‌دهم.",
+          "text_en": "I only do the request of whoever calls out the loudest."
         },
         {
           "id": "o3",
-          "text_fa": "فهرست کارها را شفاف می‌کنم و با ذی‌نفعان زمان‌بندی می‌چینم."
+          "text_fa": "فهرست کارها را شفاف می‌کنم و با ذی‌نفعان زمان‌بندی می‌چینم.",
+          "text_en": "I make the task list transparent and set a schedule with stakeholders."
         }
       ],
       "reverse": false,
@@ -279,7 +318,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "You must choose between several urgent requests and there isn't enough time for all."
     },
     {
       "id": "SS-09",
@@ -291,19 +331,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "منبع و محاسبه را بررسی می‌کنم و سپس نتیجه‌گیری می‌کنم."
+          "text_fa": "منبع و محاسبه را بررسی می‌کنم و سپس نتیجه‌گیری می‌کنم.",
+          "text_en": "I check the source and calculation, then draw a conclusion."
         },
         {
           "id": "o1",
-          "text_fa": "عدد را همان‌طور که هست می‌پذیرم."
+          "text_fa": "عدد را همان‌طور که هست می‌پذیرم.",
+          "text_en": "I accept the number as it is."
         },
         {
           "id": "o2",
-          "text_fa": "کل گزارش را بی‌درنگ رد می‌کنم."
+          "text_fa": "کل گزارش را بی‌درنگ رد می‌کنم.",
+          "text_en": "I immediately reject the whole report."
         },
         {
           "id": "o3",
-          "text_fa": "از تهیه‌کننده گزارش سؤال می‌پرسم و تفاوت را با هم بررسی می‌کنیم."
+          "text_fa": "از تهیه‌کننده گزارش سؤال می‌پرسم و تفاوت را با هم بررسی می‌کنیم.",
+          "text_en": "I ask the report's author questions and we examine the difference together."
         }
       ],
       "reverse": false,
@@ -314,7 +358,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "A number in a report doesn't match the raw data."
     },
     {
       "id": "SS-10",
@@ -326,19 +371,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "نیاز واقعی‌اش را می‌پرسم و گزینه‌های جایگزین را بررسی می‌کنیم."
+          "text_fa": "نیاز واقعی‌اش را می‌پرسم و گزینه‌های جایگزین را بررسی می‌کنیم.",
+          "text_en": "I ask about their real need and we explore alternative options."
         },
         {
           "id": "o1",
-          "text_fa": "توضیح می‌دهم چرا راه‌حل ما درست است."
+          "text_fa": "توضیح می‌دهم چرا راه‌حل ما درست است.",
+          "text_en": "I explain why our solution is right."
         },
         {
           "id": "o2",
-          "text_fa": "بدون بررسی، خواسته‌اش را می‌پذیرم و ادامه می‌دهم."
+          "text_fa": "بدون بررسی، خواسته‌اش را می‌پذیرم و ادامه می‌دهم.",
+          "text_en": "Without checking, I accept their request and continue."
         },
         {
           "id": "o3",
-          "text_fa": "از او می‌خواهم دقیق بگوید کدام بخش با انتظارش فاصله دارد و سپس پاسخ می‌دهم."
+          "text_fa": "از او می‌خواهم دقیق بگوید کدام بخش با انتظارش فاصله دارد و سپس پاسخ می‌دهم.",
+          "text_en": "I ask them to say exactly which part falls short of their expectation, then I respond."
         }
       ],
       "reverse": false,
@@ -349,7 +398,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "A customer is unhappy with the solution you proposed."
     },
     {
       "id": "SS-11",
@@ -361,19 +411,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "پیش از اعلام، تصویر روشنی از علت و برنامه جبران تهیه می‌کنم."
+          "text_fa": "پیش از اعلام، تصویر روشنی از علت و برنامه جبران تهیه می‌کنم.",
+          "text_en": "Before announcing, I prepare a clear picture of the cause and a recovery plan."
         },
         {
           "id": "o1",
-          "text_fa": "منتظر می‌مانم ذی‌نفع خودش بپرسد."
+          "text_fa": "منتظر می‌مانم ذی‌نفع خودش بپرسد.",
+          "text_en": "I wait for the stakeholder to ask on their own."
         },
         {
           "id": "o2",
-          "text_fa": "فقط می‌نویسم کار تأخیر دارد و باقی را نمی‌گویم."
+          "text_fa": "فقط می‌نویسم کار تأخیر دارد و باقی را نمی‌گویم.",
+          "text_en": "I only write that the work is delayed and say nothing more."
         },
         {
           "id": "o3",
-          "text_fa": "علت، زمان جدید و اقدام جبرانی را صریح و محترمانه می‌گویم."
+          "text_fa": "علت، زمان جدید و اقدام جبرانی را صریح و محترمانه می‌گویم.",
+          "text_en": "I state the cause, the new timeline, and the corrective action frankly and respectfully."
         }
       ],
       "reverse": false,
@@ -384,7 +438,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "You need to announce news of a delivery delay to a stakeholder."
     },
     {
       "id": "SS-12",
@@ -396,19 +451,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "با سؤال باز او را دعوت می‌کنم نظر بدهد و به ایده‌اش احترام می‌گذارم."
+          "text_fa": "با سؤال باز او را دعوت می‌کنم نظر بدهد و به ایده‌اش احترام می‌گذارم.",
+          "text_en": "I invite them to share with an open question and respect their idea."
         },
         {
           "id": "o1",
-          "text_fa": "بی‌طرف می‌مانم؛ شاید او خجالتی است."
+          "text_fa": "بی‌طرف می‌مانم؛ شاید او خجالتی است.",
+          "text_en": "I stay neutral; maybe they're shy."
         },
         {
           "id": "o2",
-          "text_fa": "از او می‌خواهم زودتر خودش را با تیم هماهنگ کند."
+          "text_fa": "از او می‌خواهم زودتر خودش را با تیم هماهنگ کند.",
+          "text_en": "I ask them to adapt to the team sooner on their own."
         },
         {
           "id": "o3",
-          "text_fa": "جداگانه می‌پرسم چه چیزی کمک می‌کند راحت‌تر مشارکت کند."
+          "text_fa": "جداگانه می‌پرسم چه چیزی کمک می‌کند راحت‌تر مشارکت کند.",
+          "text_en": "I ask them separately what would help them participate more comfortably."
         }
       ],
       "reverse": false,
@@ -419,7 +478,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "A new team member doesn't speak in meetings."
     },
     {
       "id": "SS-13",
@@ -431,19 +491,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "زودتر اطلاع می‌دهم، زمان جدید تعیین می‌کنم و کار را در اولویت می‌گذارم."
+          "text_fa": "زودتر اطلاع می‌دهم، زمان جدید تعیین می‌کنم و کار را در اولویت می‌گذارم.",
+          "text_en": "I inform early, set a new date, and make the work a priority."
         },
         {
           "id": "o1",
-          "text_fa": "تا شب آخر امیدوارم تمامش کنم و چیزی نمی‌گویم."
+          "text_fa": "تا شب آخر امیدوارم تمامش کنم و چیزی نمی‌گویم.",
+          "text_en": "I hope to finish it by the last night and say nothing."
         },
         {
           "id": "o2",
-          "text_fa": "تقصیر مشغله‌های دیگر را می‌آورم."
+          "text_fa": "تقصیر مشغله‌های دیگر را می‌آورم.",
+          "text_en": "I blame my other commitments."
         },
         {
           "id": "o3",
-          "text_fa": "به ذی‌نفع خبر می‌دهم و پیشنهاد می‌کنم محدوده کار کمی سبک‌تر شود."
+          "text_fa": "به ذی‌نفع خبر می‌دهم و پیشنهاد می‌کنم محدوده کار کمی سبک‌تر شود.",
+          "text_en": "I tell the stakeholder and propose making the scope a bit lighter."
         }
       ],
       "reverse": false,
@@ -454,7 +518,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "You promised to deliver something this week but it hasn't progressed."
     },
     {
       "id": "SS-14",
@@ -466,19 +531,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "آرام می‌مانم، سؤال می‌کنم و بعد از فهمیدن نکته پاسخم را می‌گویم."
+          "text_fa": "آرام می‌مانم، سؤال می‌کنم و بعد از فهمیدن نکته پاسخم را می‌گویم.",
+          "text_en": "I stay calm, ask questions, and answer after understanding the point."
         },
         {
           "id": "o1",
-          "text_fa": "در همان لحظه با عصبانیت جواب می‌دهم."
+          "text_fa": "در همان لحظه با عصبانیت جواب می‌دهم.",
+          "text_en": "I respond angrily on the spot."
         },
         {
           "id": "o2",
-          "text_fa": "روزها با ناراحتی فکر می‌کنم و چیزی نمی‌گویم."
+          "text_fa": "روزها با ناراحتی فکر می‌کنم و چیزی نمی‌گویم.",
+          "text_en": "I brood for days and say nothing."
         },
         {
           "id": "o3",
-          "text_fa": "می‌خواهم در فرصتی دیگر درباره این بازخورد گفت‌وگو کنیم."
+          "text_fa": "می‌خواهم در فرصتی دیگر درباره این بازخورد گفت‌وگو کنیم.",
+          "text_en": "I ask that we discuss this feedback at another time."
         }
       ],
       "reverse": false,
@@ -489,7 +558,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "You received harsh feedback from your manager that seems unfair."
     },
     {
       "id": "SS-15",
@@ -501,19 +571,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "سریع تغییر را می‌پذیرم، سؤال‌هایم را می‌پرسم و روش جدید را تمرین می‌کنم."
+          "text_fa": "سریع تغییر را می‌پذیرم، سؤال‌هایم را می‌پرسم و روش جدید را تمرین می‌کنم.",
+          "text_en": "I quickly accept the change, ask my questions, and practice the new method."
         },
         {
           "id": "o1",
-          "text_fa": "مقاومت می‌کنم تا ثابت شود روش قبلی بهتر است."
+          "text_fa": "مقاومت می‌کنم تا ثابت شود روش قبلی بهتر است.",
+          "text_en": "I resist until it's proven the old method was better."
         },
         {
           "id": "o2",
-          "text_fa": "بی‌صدا اجرا می‌کنم حتی اگر نفهمم."
+          "text_fa": "بی‌صدا اجرا می‌کنم حتی اگر نفهمم.",
+          "text_en": "I silently carry it out even if I don't understand."
         },
         {
           "id": "o3",
-          "text_fa": "می‌پرسم منطق تغییر چیست و تجربه‌های قبلی را با تیم به اشتراک می‌گذارم."
+          "text_fa": "می‌پرسم منطق تغییر چیست و تجربه‌های قبلی را با تیم به اشتراک می‌گذارم.",
+          "text_en": "I ask what the logic of the change is and share past experiences with the team."
         }
       ],
       "reverse": false,
@@ -524,7 +598,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "The team's way of working suddenly changes."
     },
     {
       "id": "SS-16",
@@ -536,19 +611,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "خصوصی با او صحبت می‌کنم و توافق می‌کنیم از این پس نام‌ها ذکر شود."
+          "text_fa": "خصوصی با او صحبت می‌کنم و توافق می‌کنیم از این پس نام‌ها ذکر شود.",
+          "text_en": "I talk with them privately and we agree to credit names from now on."
         },
         {
           "id": "o1",
-          "text_fa": "در جمع مقابل او را تصحیح می‌کنم."
+          "text_fa": "در جمع مقابل او را تصحیح می‌کنم.",
+          "text_en": "I correct them in front of everyone."
         },
         {
           "id": "o2",
-          "text_fa": "بی‌خیال می‌شوم تا رابطه خراب نشود."
+          "text_fa": "بی‌خیال می‌شوم تا رابطه خراب نشود.",
+          "text_en": "I let it go so the relationship doesn't suffer."
         },
         {
           "id": "o3",
-          "text_fa": "به او می‌گویم باید با هم صحبت کنیم و پیشنهاد می‌کنم رویه روشنی داشته باشیم."
+          "text_fa": "به او می‌گویم باید با هم صحبت کنیم و پیشنهاد می‌کنم رویه روشنی داشته باشیم.",
+          "text_en": "I tell them we need to talk and propose a clear practice."
         }
       ],
       "reverse": false,
@@ -559,7 +638,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "A colleague presented your work under their own name without coordination."
     },
     {
       "id": "SS-17",
@@ -571,19 +651,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "جمع‌بندی می‌کنم، گزینه‌ها را دسته‌بندی می‌کنم و گام بعدی را پیشنهاد می‌دهم."
+          "text_fa": "جمع‌بندی می‌کنم، گزینه‌ها را دسته‌بندی می‌کنم و گام بعدی را پیشنهاد می‌دهم.",
+          "text_en": "I summarize, categorize the options, and suggest the next step."
         },
         {
           "id": "o1",
-          "text_fa": "منتظر می‌مانم مسئول جلسه مداخله کند."
+          "text_fa": "منتظر می‌مانم مسئول جلسه مداخله کند.",
+          "text_en": "I wait for the meeting owner to step in."
         },
         {
           "id": "o2",
-          "text_fa": "جلسه را ترک می‌کنم."
+          "text_fa": "جلسه را ترک می‌کنم.",
+          "text_en": "I leave the meeting."
         },
         {
           "id": "o3",
-          "text_fa": "از حاضران می‌خواهم ابتدا نظرشان را بگویند و سپس تصمیم بگیریم."
+          "text_fa": "از حاضران می‌خواهم ابتدا نظرشان را بگویند و سپس تصمیم بگیریم.",
+          "text_en": "I ask attendees to share their views first and then we decide."
         }
       ],
       "reverse": false,
@@ -594,7 +678,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "In a meeting where no one is leading, the discussion is stuck on one point."
     },
     {
       "id": "SS-18",
@@ -606,19 +691,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "بلافاصله هماهنگ می‌کنم، جایگزین پیشنهاد می‌دهم و مرزها را روشن می‌کنم."
+          "text_fa": "بلافاصله هماهنگ می‌کنم، جایگزین پیشنهاد می‌دهم و مرزها را روشن می‌کنم.",
+          "text_en": "I coordinate immediately, propose an alternative, and clarify boundaries."
         },
         {
           "id": "o1",
-          "text_fa": "به کار شخصی نمی‌رسم و در پروژه می‌مانم."
+          "text_fa": "به کار شخصی نمی‌رسم و در پروژه می‌مانم.",
+          "text_en": "I skip the personal matter and stay on the project."
         },
         {
           "id": "o2",
-          "text_fa": "کار را رها می‌کنم و بدون اطلاع می‌روم."
+          "text_fa": "کار را رها می‌کنم و بدون اطلاع می‌روم.",
+          "text_en": "I drop the work and leave without notice."
         },
         {
           "id": "o3",
-          "text_fa": "به تیم اطلاع می‌دهم و با هم اولویت‌ها را بازبینی می‌کنیم."
+          "text_fa": "به تیم اطلاع می‌دهم و با هم اولویت‌ها را بازبینی می‌کنیم.",
+          "text_en": "I inform the team and we review priorities together."
         }
       ],
       "reverse": false,
@@ -629,7 +718,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "An important personal matter coincides with an urgent company task."
     },
     {
       "id": "SS-19",
@@ -641,19 +731,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "سؤال‌های روشن می‌پرسم و پیش از تصمیم شواهد را بررسی می‌کنم."
+          "text_fa": "سؤال‌های روشن می‌پرسم و پیش از تصمیم شواهد را بررسی می‌کنم.",
+          "text_en": "I ask clear questions and examine evidence before deciding."
         },
         {
           "id": "o1",
-          "text_fa": "چون جذاب است، فوراً قبول می‌کنم."
+          "text_fa": "چون جذاب است، فوراً قبول می‌کنم.",
+          "text_en": "Since it's attractive, I accept immediately."
         },
         {
           "id": "o2",
-          "text_fa": "بدون بررسی رد می‌کنم."
+          "text_fa": "بدون بررسی رد می‌کنم.",
+          "text_en": "I reject it without examining."
         },
         {
           "id": "o3",
-          "text_fa": "پیشنهاد می‌کنم آزمایش کوچکی برای سنجش فرض‌ها انجام شود."
+          "text_fa": "پیشنهاد می‌کنم آزمایش کوچکی برای سنجش فرض‌ها انجام شود.",
+          "text_en": "I suggest running a small experiment to test the assumptions."
         }
       ],
       "reverse": false,
@@ -664,7 +758,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "An attractive but data-free proposal is on the table."
     },
     {
       "id": "SS-20",
@@ -676,19 +771,23 @@
       "options": [
         {
           "id": "o0",
-          "text_fa": "نیاز تازه را مستند می‌کنم و با هم اولویت‌های قابل اجرا را می‌بندیم."
+          "text_fa": "نیاز تازه را مستند می‌کنم و با هم اولویت‌های قابل اجرا را می‌بندیم.",
+          "text_en": "I document the new need and together we lock in the feasible priorities."
         },
         {
           "id": "o1",
-          "text_fa": "به قرار قبلی می‌چسبم."
+          "text_fa": "به قرار قبلی می‌چسبم.",
+          "text_en": "I stick to the previous agreement."
         },
         {
           "id": "o2",
-          "text_fa": "می‌گویم امکان تغییر نیست."
+          "text_fa": "می‌گویم امکان تغییر نیست.",
+          "text_en": "I say there's no room for change."
         },
         {
           "id": "o3",
-          "text_fa": "پیام را درست منتقل می‌کنم و پیشنهاد می‌کنم بخشی از کار را بازچینی کنیم."
+          "text_fa": "پیام را درست منتقل می‌کنم و پیشنهاد می‌کنم بخشی از کار را بازچینی کنیم.",
+          "text_en": "I convey the message correctly and suggest we reshuffle part of the work."
         }
       ],
       "reverse": false,
@@ -699,7 +798,8 @@
         "o3": 2
       },
       "required": true,
-      "version": "1.0.0"
+      "version": "1.0.0",
+      "text_en": "A customer says their need has changed and the deadline is close."
     }
   ]
 }

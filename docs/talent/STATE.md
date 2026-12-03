@@ -16,3 +16,8 @@
 - Follow-up: completed end-to-end test exposed and fixed role-choice persistence and system-rank result lookup; text-answer rendering and phone/self-rating validation were corrected. Backend Talent suite now has 11 passing tests and frontend production build passes.
 - Production check: `GET https://nextminds.ir/api/v1/talent/config/` returns HTTP 404. SSH to configured host `185.243.48.93:22` times out; no deployment workflow or production environment file is present.
 - Release blocker: generated Persian text in candidate UI/question-bank JSON contains literal replacement question marks; these files must be reconstructed and reviewed before publishing. No commit, push, or deployment has been performed.
+
+## 2026-12-03
+- English serving: ?lang=en on /talent/config and /talent/stage/N uses text_en/title_en (banks carry *_en for all items).
+- Admin: nextminds-admin/talent/candidate/special-reports/ (cohort dashboard + per-person dossier), export-all.json and <uuid>/export.json (questions + answers JSON).
+- Release note: no per-person English hard-skill review yet; JSON diff of banks is large (re-serialized).

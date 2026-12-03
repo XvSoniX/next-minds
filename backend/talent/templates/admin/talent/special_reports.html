@@ -1,0 +1,162 @@
+{% extends "admin/base_site.html" %}
+{% block extrastyle %}{{ block.super }}
+<style>
+.sr{direction:rtl;text-align:right}
+.sr .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.sr .card{background:var(--body-bg,#fff);border:1px solid var(--hairline-color,#e2e8f0);border-radius:12px;padding:16px;margin-bottom:16px}
+.sr .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.sr .kpi{border-radius:12px;padding:14px;background:linear-gradient(135deg,#0ea5e9,#6366f1);color:#fff}
+.sr .kpi b{display:block;font-size:26px}
+.sr h2{margin:0 0 10px;font-size:16px}
+.sr .note{color:#64748b;font-size:12px;line-height:1.9;margin:0 0 8px}
+.sr table{width:100%}
+.sr .tag{display:inline-block;padding:2px 8px;border-radius:999px;background:#e0f2fe;color:#075985;font-size:12px;margin:2px}
+.sr .bad{background:#fee2e2;color:#991b1b}
+.sr .scroll{max-height:520px;overflow:auto}
+.sr .col{display:inline-flex;flex-direction:column;align-items:center;margin:0 8px}
+</style>
+{% endblock %}
+{% block breadcrumbs %}<div class="breadcrumbs"><a href="{% url 'admin:index' %}">خانه</a> › <a href="{% url 'admin:talent_candidate_changelist' %}">متقاضیان</a> › {{ title }}</div>{% endblock %}
+{% block content %}
+<div class="sr" id="content-main">
+<p class="note">این صفحه تحلیل تجمیعی همهٔ متقاضیان MindCompass و پروندهٔ عمیق هر فرد را نشان می‌دهد. شاخص‌ها از موتور امتیازدهی داخلی محاسبه شده‌اند و ابزار تصمیم‌یار هستند، نه حکم نهایی؛ تصمیم استخدام باید با مصاحبهٔ انسانی تکمیل شود.
+ <a href="{% url 'admin:talent_export_all' %}"><b>⬇ دانلود JSON همهٔ سؤال‌ها و پاسخ‌ها</b></a></p>
+
+<form method="get" class="card">
+  <label for="cand"><b>پروندهٔ عمیق فرد:</b></label>
+  <select name="candidate" id="cand" onchange="this.form.submit()">
+    <option value="">— انتخاب متقاضی —</option>
+    {% for c in candidates %}<option value="{{ c.id }}" {% if dossier and dossier.document.candidate.id == c.id|stringformat:'s' %}selected{% endif %}>{{ c.first_name }} {{ c.last_name }} ({{ c.get_status_display }})</option>{% endfor %}
+  </select>
+  <noscript><button>نمایش</button></noscript>
+</form>
+
+{% if dossier %}
+{% with p=dossier.document.candidate s=dossier.scores b=dossier.behavior %}
+<div class="card">
+  <h2>شناسنامهٔ کامل: {{ p.first_name }} {{ p.last_name }}</h2>
+  <p>
+    <a href="{% url 'admin:talent_candidate_report' p.id %}">گزارش و مصاحبه</a> ·
+    <a href="{% url 'admin:talent_candidate_export' p.id %}">⬇ JSON این فرد</a>
+  </p>
+  <table>
+    <tr><th>ایمیل</th><td dir="ltr">{{ p.email }}</td><th>تلفن</th><td dir="ltr">{{ p.phone }}</td></tr>
+    <tr><th>شهر</th><td>{{ p.city|default:"—" }}</td><th>بازهٔ سنی</th><td>{{ p.age_range|default:"—" }}</td></tr>
+    <tr><th>تحصیلات</th><td>{{ p.education_level|default:"—" }} / {{ p.field_of_study|default:"—" }}</td><th>تجربه</th><td>{{ p.experience_level|default:"—" }}</td></tr>
+    <tr><th>ساعت هفتگی</th><td>{{ p.weekly_hours|default:"—" }}</td><th>وضعیت</th><td>{{ p.status }}</td></tr>
+    <tr><th>ایجاد</th><td dir="ltr">{{ p.created_at }}</td><th>ثبت نهایی</th><td dir="ltr">{{ p.submitted_at|default:"—" }}</td></tr>
+    <tr><th>رتبهٔ سیستم</th><td>{{ p.system_rank|default:"—" }}</td><th>رتبهٔ مصاحبه</th><td>{{ p.interview_rank|default:"—" }}</td></tr>
+  </table>
+  {% if p.links %}<p>{% for key, url in p.links.items %}<a class="tag" href="{{ url }}" rel="noopener noreferrer" target="_blank">{{ key }}</a>{% endfor %}</p>{% endif %}
+  {% if p.motivation_text %}<p><b>انگیزه (به نقل از خود فرد):</b> {{ p.motivation_text }}</p>{% endif %}
+  <p><b>نقش‌های انتخابی:</b> {% for r in dossier.chosen_roles %}<span class="tag">{{ r.rank }}. {{ r.title }}{% if r.free_text %} ({{ r.free_text }}){% endif %}</span>{% empty %}—{% endfor %}</p>
+</div>
+
+{% if s %}
+<div class="kpis">
+  <div class="kpi">شاخص تناسب<b>{{ s.fit_index }}</b></div>
+  <div class="kpi">شاخص اعتبار پاسخ<b>{{ s.validity_index }}</b></div>
+  <div class="kpi">ریسک<b>{{ s.risk_level }} ({{ s.risk_score }})</b></div>
+  <div class="kpi">بازبینی ویژه<b>{% if s.needs_special_review %}بله{% else %}خیر{% endif %}</b></div>
+</div>
+<div class="grid">
+  <div class="card"><h2>رادار دسته‌های شایستگی</h2>
+    <p class="note">هر محور یکی از دسته‌های اصلی (۰ تا ۱۰۰) است؛ سطح بزرگ‌تر یعنی توان بیشتر. شکل نامتقارن نشان می‌دهد فرد در کجا قوی و در کجا نیازمند رشد است.</p>
+    {% if dossier.radar %}{% with r=dossier.radar %}
+    <svg viewBox="0 0 {{ r.size }} {{ r.size }}" width="100%" style="max-width:380px;direction:ltr">
+      {% for ring in r.rings %}<polygon points="{{ ring }}" fill="none" stroke="#cbd5e1"/>{% endfor %}
+      {% for a in r.axes %}<line x1="{{ r.center }}" y1="{{ r.center }}" x2="{{ a.x }}" y2="{{ a.y }}" stroke="#cbd5e1"/><text x="{{ a.lx }}" y="{{ a.ly }}" font-size="9" text-anchor="middle" fill="#334155">{{ a.label }}</text>{% endfor %}
+      <polygon points="{{ r.polygon }}" fill="rgba(99,102,241,.35)" stroke="#6366f1" stroke-width="2"/>
+    </svg>{% endwith %}{% endif %}
+  </div>
+  <div class="card"><h2>دسته‌های شایستگی</h2>{% include "admin/talent/_meters.html" with rows=dossier.categories %}</div>
+</div>
+<div class="card"><h2>ابعاد دقیق شخصیتی، اخلاقی و مهارتی</h2>
+  <p class="note">امتیازها بین ۰ و ۱۰۰ هستند. ابعاد بالا نقاط قوت پایدار و ابعاد پایین حوزه‌های نیازمند پرسش در مصاحبه‌اند.</p>
+  {% include "admin/talent/_meters.html" with rows=dossier.dimensions color="#10b981" %}
+</div>
+{% endif %}
+
+<div class="grid">
+  <div class="card"><h2>نقاط قوت و رشد</h2>
+    <p>{% for x in dossier.report.strengths %}<span class="tag">{{ x }}</span>{% endfor %}</p>
+    <p>{% for x in dossier.report.growth_areas %}<span class="tag bad">{{ x }}</span>{% endfor %}</p>
+    <p>{{ dossier.report.work_style }}</p>
+  </div>
+  <div class="card"><h2>پرچم‌های ریسک و اعتبار</h2>
+    {% for f in dossier.flags %}<p><span class="tag bad">{{ f.severity_fa|default:f.severity }}</span> {{ f.label_fa|default:f.id }}</p>{% empty %}<p>پرچمی ثبت نشده است.</p>{% endfor %}
+  </div>
+</div>
+
+<div class="grid">
+  <div class="card"><h2>تناسب نقشی</h2>
+    <p class="note">بهترین نقش در هر خانوادهٔ شغلی. «تناسب پنهان» نقش‌هایی است که فرد انتخاب نکرده ولی با پروفایلش سازگار است.</p>
+    <table>{% for r in dossier.role_top %}<tr><td>{{ r.title_fa|default:r.role_id }}</td><td><b>{{ r.match }}</b></td></tr>{% endfor %}</table>
+    {% if dossier.hidden_fits %}<p><b>تناسب‌های پنهان:</b> {% for r in dossier.hidden_fits %}<span class="tag">{{ r.title_fa|default:r.role_id }} ({{ r.match }})</span>{% endfor %}</p>{% endif %}
+  </div>
+  <div class="card"><h2>شکاف‌ها و سؤال‌های پیشنهادی مصاحبه</h2>
+    {% for g in dossier.gaps %}<p>• {{ g.title_fa|default:g.id }}</p>{% empty %}<p>—</p>{% endfor %}
+    {% for q in dossier.report.interview_questions %}<p>؟ {{ q.question_fa|default:q.text_fa|default:q.id }}</p>{% endfor %}
+  </div>
+</div>
+
+<div class="grid">
+  <div class="card"><h2>رفتار پاسخ‌دهی</h2>
+    <p class="note">این معیارها کیفیت و صداقت پاسخ‌دهی را می‌سنجند: پاسخ‌های بسیار سریع، رشتهٔ پاسخ‌های یکسان و تمایل به گزینه‌های افراطی می‌توانند نشانهٔ بی‌دقتی یا سوگیری باشند.</p>
+    <table>
+      <tr><th>تعداد پاسخ</th><td>{{ b.answers }}</td><th>میانهٔ زمان (ث)</th><td>{{ b.median_time_s }}</td></tr>
+      <tr><th>پاسخ زیر ۱ ثانیه</th><td>{{ b.very_fast }}</td><th>پاسخ بالای ۶۰ ثانیه</th><td>{{ b.very_slow }}</td></tr>
+      <tr><th>بلندترین رشتهٔ یکسان</th><td>{{ b.longest_identical_run }}</td><th>سهم گزینه‌های افراطی</th><td>{{ b.extreme_share }}٪</td></tr>
+    </table>
+  </div>
+  <div class="card"><h2>توزیع پاسخ‌های لیکرت (۱ تا ۵)</h2>
+    {% for row in b.likert_distribution %}<div class="col"><span>{{ row.count }}</span><span style="width:28px;background:#0ea5e9;height:{{ row.count }}px;max-height:120px;min-height:2px"></span><b>{{ row.value }}</b></div>{% endfor %}
+    <h2 style="margin-top:14px">میانگین زمان هر ابزار (ثانیه)</h2>
+    {% for st in b.instruments %}<div style="display:grid;grid-template-columns:110px 1fr 50px;gap:8px;font-size:13px"><span>{{ st.instrument }}</span><span style="background:#e2e8f0;height:10px;border-radius:5px;margin-top:4px"><span style="display:block;height:10px;border-radius:5px;background:#f59e0b;width:{{ st.pct }}%"></span></span><b>{{ st.avg_s }}</b></div>{% endfor %}
+  </div>
+</div>
+
+<div class="card"><h2>تمام پرسش‌ها و پاسخ‌های این فرد</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>#</th><th>ابزار / بُعد</th><th>پرسش</th><th>پاسخ</th><th>زمان (میلی‌ثانیه)</th></tr></thead>
+    {% for a in dossier.answers %}<tr><td>{{ forloop.counter }}</td><td>{{ a.instrument }}<br><small>{{ a.dimension }}</small></td><td>{{ a.question_fa }}<br><small dir="ltr">{{ a.question_en }}</small></td><td>{% if a.answer_label %}{{ a.answer_label.fa }}{% else %}{{ a.answer_value }}{% endif %}</td><td>{{ a.time_ms }}</td></tr>{% endfor %}
+  </table></div>
+</div>
+{% endwith %}
+{% endif %}
+
+{% with c=cohort %}
+<h2 style="margin-top:10px">داشبورد جمعی</h2>
+<div class="kpis">
+  <div class="kpi">کل متقاضیان<b>{{ c.total }}</b></div>
+  <div class="kpi">ثبت نهایی<b>{{ c.submitted }}</b></div>
+  <div class="kpi">پیش‌نویس<b>{{ c.drafts }}</b></div>
+  <div class="kpi">میانگین تناسب<b>{{ c.avg_fit }}</b></div>
+  <div class="kpi">میانگین اعتبار<b>{{ c.avg_validity }}</b></div>
+  <div class="kpi">نیازمند بازبینی<b>{{ c.needs_review }}</b></div>
+  <div class="kpi">میانهٔ مدت (دقیقه)<b>{{ c.median_duration_min }}</b></div>
+</div>
+<div class="grid">
+  <div class="card"><h2>وضعیت پرونده‌ها</h2>{% include "admin/talent/_bars.html" with rows=c.status %}</div>
+  <div class="card"><h2>سطح تجربه</h2>{% include "admin/talent/_bars.html" with rows=c.experience color="#10b981" %}</div>
+  <div class="card"><h2>سطح ریسک</h2>{% include "admin/talent/_bars.html" with rows=c.risk color="#ef4444" %}</div>
+  <div class="card"><h2>توزیع شاخص تناسب</h2>{% include "admin/talent/_bars.html" with rows=c.fit_hist color="#6366f1" %}</div>
+  <div class="card"><h2>توزیع اعتبار پاسخ</h2>{% include "admin/talent/_bars.html" with rows=c.validity_hist color="#f59e0b" %}</div>
+  <div class="card"><h2>پرچم‌های پرتکرار</h2>{% include "admin/talent/_bars.html" with rows=c.flags color="#ef4444" %}</div>
+  <div class="card"><h2>نقش‌های محبوب</h2>{% include "admin/talent/_bars.html" with rows=c.roles %}</div>
+  <div class="card"><h2>خانوادهٔ شغلی</h2>{% include "admin/talent/_bars.html" with rows=c.families color="#8b5cf6" %}</div>
+  <div class="card"><h2>شهرها</h2>{% include "admin/talent/_bars.html" with rows=c.city color="#14b8a6" %}</div>
+  <div class="card"><h2>تحصیلات</h2>{% include "admin/talent/_bars.html" with rows=c.education color="#14b8a6" %}</div>
+  <div class="card"><h2>ثبت‌نام در ۳۰ روز اخیر</h2>{% include "admin/talent/_bars.html" with rows=c.timeline %}</div>
+  <div class="card"><h2>میانگین دسته‌های شایستگی</h2>{% include "admin/talent/_meters.html" with rows=c.category_avg %}</div>
+</div>
+<div class="card"><h2>میانگین ابعاد در کل گروه</h2>{% include "admin/talent/_meters.html" with rows=c.dimension_avg color="#10b981" %}</div>
+<div class="card"><h2>رتبه‌بندی متقاضیان</h2>
+  <div class="scroll"><table>
+    <thead><tr><th>#</th><th>نام</th><th>تناسب</th><th>اعتبار</th><th>ریسک</th><th>وضعیت</th><th></th></tr></thead>
+    {% for r in c.ranking %}<tr><td>{{ forloop.counter }}</td><td>{{ r.name }}</td><td>{{ r.fit }}</td><td>{{ r.validity }}</td><td>{{ r.risk }}</td><td>{{ r.status }}</td><td><a href="?candidate={{ r.id }}">پروندهٔ عمیق</a></td></tr>{% endfor %}
+  </table></div>
+</div>
+{% endwith %}
+</div>
+{% endblock %}
