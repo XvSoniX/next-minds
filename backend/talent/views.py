@@ -41,6 +41,30 @@ class StageView(APIView):
         return response
 
 
+class StatusView(APIView):
+    """Lightweight token check used by the frontend before resuming an assessment."""
+
+    permission_classes = [AllowAny]
+
+    def get(self, request):
+        from rest_framework import serializers
+        from .serializers import _candidate
+
+        token = serializers.UUIDField().run_validation(request.query_params.get("token"))
+        candidate = _candidate(token)
+        next_stage = candidate.stage_progress.filter(completed_at__isnull=True).values_list("stage", flat=True).first() or 1
+        return Response(
+            {
+                "valid": True,
+                "status": candidate.status,
+                "first_name": candidate.first_name,
+                "last_name": candidate.last_name,
+                "next_stage": min(next_stage, 6),
+                "has_roles": candidate.role_choices.exists(),
+            }
+        )
+
+
 class AnswersView(APIView):
     permission_classes = [AllowAny]
 

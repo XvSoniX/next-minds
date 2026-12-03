@@ -44,6 +44,33 @@ class CandidateApiTests(TestCase):
         response = self.client.post(reverse("talent:apply"), {"first_name": "A", "last_name": "B", "phone": "1234567", "email": "a@example.com"}, format="json")
         self.assertEqual(response.status_code, 400)
 
+    def test_apply_records_ip_and_form_duration(self):
+        response = self.client.post(
+            reverse("talent:apply"),
+            {
+                "first_name": "Candidate",
+                "last_name": "Timing",
+                "phone": "+989121234567",
+                "email": "timing@example.com",
+                "info_notice_accepted": True,
+                "form_duration_s": 95,
+            },
+            format="json",
+            REMOTE_ADDR="203.0.113.7",
+        )
+        self.assertEqual(response.status_code, 201)
+        candidate = Candidate.objects.get(email="timing@example.com")
+        self.assertEqual(candidate.form_duration_s, 95)
+        self.assertEqual(candidate.ip_address, "203.0.113.7")
+
+    def test_status_endpoint_validates_token(self):
+        token = self.apply()
+        response = self.client.get(reverse("talent:status"), {"token": token})
+        self.assertEqual(response.status_code, 200)
+        self.assertTrue(response.json()["valid"])
+        response = self.client.get(reverse("talent:status"), {"token": "11111111-1111-1111-1111-111111111111"})
+        self.assertEqual(response.status_code, 404)
+
     def test_resume_upload_accepts_pdf_and_rejects_other_files(self):
         from django.core.files.uploadedfile import SimpleUploadedFile
 

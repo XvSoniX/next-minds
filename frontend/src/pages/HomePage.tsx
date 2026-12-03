@@ -6,7 +6,6 @@ import {
   Code2,
   ArrowUpRight,
   Workflow,
-  Users,
   Compass,
   CheckCircle2,
   ExternalLink,
@@ -14,8 +13,8 @@ import {
   GraduationCap,
   Building2
 } from 'lucide-react';
-import { teamApi, projectsApi } from '../api';
-import type { TeamMember, Project } from '../api/types';
+import { projectsApi } from '../api';
+import type { Project } from '../api/types';
 import { AnimatedHeroVisual } from '../components/AnimatedHeroVisual';
 import { SectionHeading } from '../components/SectionHeading';
 import { ApproachSection } from '../components/ApproachSection';
@@ -26,22 +25,13 @@ export const HomePage: React.FC = () => {
   const { lang = 'fa' } = useParams();
   const isFa = lang === 'fa';
 
-  const [teamMembers, setTeamMembers] = useState<TeamMember[]>([]);
   const [projectsList, setProjectsList] = useState<Project[]>([]);
 
   useEffect(() => {
-    teamApi.list().then(setTeamMembers);
     projectsApi.list({ featured: true }).then(setProjectsList);
   }, []);
 
-  const getPhotoSrc = (person: TeamMember) => {
-    if (person.photo) {
-      if (person.photo.startsWith('http')) return person.photo;
-      const base = import.meta.env.VITE_API_BASE_URL || '';
-      return `${base}${person.photo.startsWith('/') ? '' : '/'}${person.photo}`;
-    }
-    return `/team/${person.slug}.jpg`;
-  };
+
 
   return (
     <div className="space-y-24 md:space-y-32 pb-24">
@@ -356,106 +346,6 @@ export const HomePage: React.FC = () => {
       <ApproachSection isFa={isFa} />
 
       {/* ========================================================
-          TEAM SECTION: معرفی تیم با کارت‌های ۳ نفره و لودر هوشمند
-          ======================================================== */}
-      <section id="team" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 text-start">
-          <SectionHeading
-            badge={isFa ? 'معرفی تیم' : 'Our Team'}
-            badgeIcon={<Users className="w-4 h-4 text-purple-600 dark:text-purple-400" />}
-            title={isFa ? 'معرفی تیم راهبری و مهندسی NextMinds' : 'NextMinds Leadership & Engineering Team'}
-            description={isFa
-              ? 'تیم شرکت تکاپوگران سپهر مانا با ترکیب نگاه مدیریتی و تخصص مهندسی نرم‌افزار و معماری داده.'
-              : 'Our leadership bridges executive management with software engineering rigor.'}
-          />
-
-          <Link
-            to={`/${lang}/team`}
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-100 dark:bg-[rgba(26,17,55,0.8)] hover:bg-slate-200 dark:hover:bg-purple-900/60 text-slate-800 dark:text-white text-xs font-semibold border border-slate-200 dark:border-purple-500/30 shrink-0 font-brand transition-all shadow-sm"
-          >
-            <span>{isFa ? 'مشاهده کامل معرفی تیم' : 'View Full Team'}</span>
-            <ArrowUpRight className="w-4 h-4 rtl:rotate-270" />
-          </Link>
-        </div>
-
-        {/* 3 Leadership & Engineering Team Cards */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {teamMembers.map((person) => (
-            <div
-              key={person.slug}
-              className="p-7 rounded-3xl glass-panel glass-panel-hover flex flex-col justify-between group relative overflow-hidden text-start"
-            >
-              <div>
-                {/* Executive Avatar with Logo Orbit Ring & Auto-image Loader */}
-                <div className="flex items-center justify-between mb-6">
-                  <div className="relative">
-                    <div className="w-16 h-16 rounded-2xl bg-gradient-to-br from-slate-100 to-slate-200 dark:from-purple-900/50 dark:to-slate-900 border border-slate-300 dark:border-purple-500/30 flex items-center justify-center text-xl font-bold font-brand text-slate-900 dark:text-white shadow-inner overflow-hidden">
-                      <img
-                        src={getPhotoSrc(person)}
-                        alt={person.name_fa}
-                        className="w-full h-full object-cover rounded-2xl"
-                        onError={(e) => {
-                          (e.currentTarget as HTMLElement).style.display = 'none';
-                          const fallback = (e.currentTarget as HTMLElement).nextElementSibling;
-                          if (fallback) (fallback as HTMLElement).classList.remove('hidden');
-                        }}
-                      />
-                      <span className="hidden w-full h-full flex items-center justify-center font-brand font-bold text-slate-900 dark:text-white">
-                        {person.initials}
-                      </span>
-                    </div>
-                    {/* Orbit Ring Accent in Gold */}
-                    <div className="absolute -bottom-1 -end-1 w-5 h-5 rounded-full bg-white dark:bg-[#0B0719] flex items-center justify-center shadow">
-                      <span className="w-3 h-3 rounded-full bg-[#F59E0B]" />
-                    </div>
-                  </div>
-
-                  <span className="text-[11px] font-mono font-bold px-2.5 py-1 rounded-full bg-sky-50 dark:bg-purple-950/80 text-sky-700 dark:text-cyan-300 border border-sky-200 dark:border-cyan-500/25">
-                    TEAM
-                  </span>
-                </div>
-
-                {/* Name & Role */}
-                <Link to={`/${lang}/team/${person.slug}`}>
-                  <h3 className="text-xl font-bold text-slate-900 dark:text-white hover:text-sky-600 dark:hover:text-cyan-400 transition-colors font-brand">
-                    {isFa ? person.name_fa : person.name_en}
-                  </h3>
-                </Link>
-
-                <p className="text-xs font-semibold text-sky-600 dark:text-cyan-400 mt-1 mb-3 font-brand">
-                  {isFa ? person.role_fa : person.role_en}
-                </p>
-
-                <p className="text-xs text-slate-600 dark:text-slate-300 leading-relaxed font-body mb-5">
-                  {isFa ? person.bio_fa : person.bio_en}
-                </p>
-
-                {/* Academic Credentials Box */}
-                {person.education_fa_list && person.education_fa_list.length > 0 && (
-                  <div className="p-3 rounded-xl bg-slate-50 dark:bg-[rgba(15,10,35,0.7)] border border-slate-200 dark:border-purple-500/20 space-y-1 mb-4 text-slate-700 dark:text-slate-300">
-                    {person.education_fa_list.map((edu, eIdx) => (
-                      <div key={eIdx} className="flex items-start gap-1.5 text-[11px] text-slate-700 dark:text-slate-300 font-body">
-                        <GraduationCap className="w-3.5 h-3.5 text-amber-500 dark:text-amber-400 shrink-0 mt-0.5" />
-                        <span>{edu}</span>
-                      </div>
-                    ))}
-                  </div>
-                )}
-              </div>
-
-              <Link
-                to={`/${lang}/team/${person.slug}`}
-                className="inline-flex items-center justify-between text-xs font-semibold text-slate-700 dark:text-slate-300 hover:text-sky-600 dark:hover:text-cyan-400 pt-3 border-t border-slate-200 dark:border-purple-500/20 font-brand"
-              >
-                <span>{isFa ? 'پروفایل و حوزه‌های مسئولیت' : 'View Full Profile'}</span>
-                <ArrowUpRight className="w-3.5 h-3.5 rtl:rotate-270" />
-              </Link>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* ========================================================
           ABOUT & LEGAL CORPORATE IDENTITY
           ======================================================== */}
       <section id="about" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-24">
@@ -488,7 +378,7 @@ export const HomePage: React.FC = () => {
               </div>
               <div className="flex justify-between py-1.5 border-b border-slate-200 dark:border-purple-500/20">
                 <span className="text-slate-500 dark:text-slate-400">{isFa ? 'ارتباط رسمی:' : 'Official Contact:'}</span>
-                <span className="font-bold text-slate-900 dark:text-white font-mono">tgsepma@gmail.com</span>
+                <span className="font-bold text-slate-900 dark:text-white font-mono">Info@nextMinds.ir</span>
               </div>
               <div className="flex justify-between py-1.5">
                 <span className="text-slate-500 dark:text-slate-400">{isFa ? 'مرکز نوآوری:' : 'Innovation Hub:'}</span>

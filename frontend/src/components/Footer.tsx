@@ -17,7 +17,7 @@ export const Footer: React.FC = () => {
     siteConfigApi.get().then(setSiteConfig);
   }, []);
 
-  const phoneHref = siteConfig?.phone || '+989912272691';
+  const phoneHref = siteConfig?.phone || '+989912772691';
   const phoneDisplay = siteConfig
     ? (lang === 'fa' ? siteConfig.phone_display_fa : siteConfig.phone_display_en)
     : t('contact.phone');
@@ -96,16 +96,6 @@ export const Footer: React.FC = () => {
               <li>
                 <Link to={`/${lang}/dashboards`} className="hover:text-sky-600 dark:hover:text-cyan-400 text-slate-600 dark:text-slate-300 transition-colors inline-flex items-center gap-1">
                   <span>{t('nav.dashboards')}</span>
-                </Link>
-              </li>
-              <li>
-                <Link to={`/${lang}/team`} className="hover:text-sky-600 dark:hover:text-cyan-400 text-slate-600 dark:text-slate-300 transition-colors inline-flex items-center gap-1">
-                  <span>{t('nav.team')}</span>
-                </Link>
-              </li>
-              <li>
-                <Link to={`/${lang}/hackathon`} className="hover:text-sky-600 dark:hover:text-cyan-400 text-slate-600 dark:text-slate-300 transition-colors inline-flex items-center gap-1">
-                  <span>{t('nav.hackathon')}</span>
                 </Link>
               </li>
               <li>

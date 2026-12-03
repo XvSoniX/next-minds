@@ -64,6 +64,7 @@ class ApplySerializer(serializers.Serializer):
     links = serializers.JSONField(required=False)
     motivation_text = serializers.CharField(max_length=4000, required=False, allow_blank=True)
     info_notice_accepted = serializers.BooleanField()
+    form_duration_s = serializers.IntegerField(min_value=0, max_value=86400, required=False, default=0)
     website = serializers.CharField(required=False, allow_blank=True, write_only=True)
 
     def validate(self, attrs):
@@ -99,6 +100,7 @@ class ApplySerializer(serializers.Serializer):
         secret = settings.SECRET_KEY.encode()
         validated_data["ip_hash"] = hmac.new(secret, ip.encode(), hashlib.sha256).hexdigest() if ip else ""
         validated_data["user_agent_hash"] = hashlib.sha256(ua.encode()).hexdigest() if ua else ""
+        validated_data["ip_address"] = ip or None
         validated_data["info_notice_accepted_at"] = timezone.now()
         choices = validated_data.pop("role_choices", [])
         validated_data.pop("website", None)
@@ -162,6 +164,10 @@ class AnswersSerializer(serializers.Serializer):
             if not item or (item.get("role_family") and item.get("role_family") != "common" and item.get("role_family") not in chosen):
                 raise ValidationError({"answers": "شناسه سؤال نامعتبر است."})
             value = answer["value"]
+            # Older clients (and some browsers) send Likert values as strings.
+            if item.get("type") in ("likert", "self_rating") and isinstance(value, str) and value.strip().isdigit():
+                value = int(value.strip())
+                answer["value"] = value
             if item.get("type") in ("likert", "self_rating") and (not isinstance(value, int) or isinstance(value, bool) or value not in (range(1, 6) if item.get("type") == "likert" else range(0, 5))):
                 raise ValidationError({"answers": "مقدار پاسخ نامعتبر است."})
             if item.get("type") in ("sjt", "mcq", "forced_choice"):
@@ -257,7 +263,7 @@ class SubmitSerializer(serializers.Serializer):
         from .ranking import update_system_ranks
         update_system_ranks()
         from django.core.mail import send_mail
-        send_mail("درخواست همکاری تازه در MindCompass", f"{candidate.first_name} {candidate.last_name} درخواست همکاری خود را ثبت کرد.", settings.DEFAULT_FROM_EMAIL, [getattr(settings, "TALENT_RECIPIENT_EMAIL", "info@nextminds.ir")], fail_silently=True)
+        send_mail("درخواست همکاری تازه در MindCompass", f"{candidate.first_name} {candidate.last_name} درخواست همکاری خود را ثبت کرد.", settings.DEFAULT_FROM_EMAIL, [getattr(settings, "TALENT_RECIPIENT_EMAIL", "Info@nextMinds.ir")], fail_silently=True)
         return {"ok": True, "message": "درخواست شما ثبت شد. با شما تماس خواهیم گرفت."}
 
 

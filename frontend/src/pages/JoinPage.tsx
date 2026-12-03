@@ -33,10 +33,17 @@ export function JoinPage() {
   });
   const [resume, setResume] = useState<File | null>(null);
   const [error, setError] = useState("");
+  const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({});
   const [loading, setLoading] = useState(false);
   const fileRef = useRef<HTMLInputElement | null>(null);
+  const formStartedAt = useRef(Date.now());
 
   useEffect(() => {
+    const notice = localStorage.getItem("mindcompass_notice");
+    if (notice) {
+      setError(notice);
+      localStorage.removeItem("mindcompass_notice");
+    }
     void talentApi
       .config()
       .then(setConfig)
@@ -49,8 +56,15 @@ export function JoinPage() {
       );
   }, [en]);
 
-  const update = (key: keyof CandidateApplication, value: string | boolean) =>
+  const update = (key: keyof CandidateApplication, value: string | boolean) => {
+    setFieldErrors((current) => {
+      if (!current[key]) return current;
+      const next = { ...current };
+      delete next[key];
+      return next;
+    });
     setForm((current) => ({ ...current, [key]: value }));
+  };
 
   function pickResume(file: File | null) {
     setError("");
@@ -73,14 +87,39 @@ export function JoinPage() {
   async function submit(event: React.FormEvent) {
     event.preventDefault();
     setError("");
+    setFieldErrors({});
     setLoading(true);
     try {
       let token = localStorage.getItem("mindcompass_pending_token") || "";
+      let storedProfile = "";
+      try {
+        storedProfile = localStorage.getItem("mindcompass_profile") || "";
+      } catch {
+        storedProfile = "";
+      }
+      const currentProfile = JSON.stringify(form);
+      if (token) {
+        // A stale token from an earlier attempt is the most common cause of a
+        // confusing "could not save" error. Verify it before reusing it, and
+        // start a fresh application when the details have changed.
+        try {
+          const state = await talentApi.status(token);
+          if (state.status !== "draft" || storedProfile !== currentProfile) token = "";
+        } catch {
+          token = "";
+        }
+      }
       if (!token) {
-        const { resume_token } = await talentApi.apply(form);
+        const { resume_token } = await talentApi.apply({
+          ...form,
+          form_duration_s: Math.max(0, Math.round((Date.now() - formStartedAt.current) / 1000)),
+        });
         token = resume_token;
         localStorage.setItem("mindcompass_pending_token", token);
         localStorage.setItem("mindcompass_profile", JSON.stringify(form));
+        localStorage.removeItem("mindcompass_answers");
+        localStorage.removeItem("mindcompass_roles");
+        localStorage.removeItem("mindcompass_feedback");
       }
       if (resume) {
         try {
@@ -97,11 +136,32 @@ export function JoinPage() {
       localStorage.setItem("mindcompass_token", token);
       localStorage.removeItem("mindcompass_pending_token");
       navigate(`/${lang}/join/assessment`);
-    } catch {
+    } catch (cause) {
+      const data = (cause as { response?: { data?: unknown } })?.response?.data;
+      const labels: Record<string, string> = {
+        first_name: en ? "First name" : "نام",
+        last_name: en ? "Last name" : "نام خانوادگی",
+        phone: en ? "Phone number" : "شماره تماس",
+        email: en ? "Email" : "ایمیل",
+        info_notice_accepted: en ? "Information notice" : "متن اطلاع‌رسانی",
+        non_field_errors: en ? "Form" : "فرم",
+        detail: en ? "Form" : "فرم",
+      };
+      const nextFieldErrors: Record<string, string> = {};
+      const general: string[] = [];
+      if (data && typeof data === "object") {
+        for (const [key, value] of Object.entries(data as Record<string, unknown>)) {
+          const text = Array.isArray(value) ? value.join(" ") : String(value);
+          if (labels[key]) nextFieldErrors[key] = text;
+          else general.push(text);
+        }
+      }
+      setFieldErrors(nextFieldErrors);
       setError(
-        en
-          ? "We could not save your details. Please check the fields and try again."
-          : "ثبت اطلاعات انجام نشد. لطفاً فیلدها را بررسی و دوباره تلاش کنید.",
+        general.join(" ") ||
+          (en
+            ? "We could not save your details. Please check the highlighted fields and try again."
+            : "ثبت اطلاعات انجام نشد. لطفاً فیلدهای مشخص‌شده را بررسی و دوباره تلاش کنید."),
       );
     } finally {
       setLoading(false);
@@ -116,8 +176,16 @@ export function JoinPage() {
         type={type}
         value={String(form[key] ?? "")}
         onChange={(event) => update(key, event.target.value)}
-        className="w-full rounded-xl border border-slate-300 bg-white px-3 py-2.5 text-slate-900 outline-none transition focus:border-sky-500 focus:ring-2 focus:ring-sky-200 dark:border-slate-600 dark:bg-slate-900 dark:text-white dark:focus:border-cyan-400 dark:focus:ring-cyan-900/40"
+        aria-invalid={fieldErrors[key] ? true : undefined}
+        className={`w-full rounded-xl border bg-white px-3 py-2.5 text-slate-900 outline-none transition focus:ring-2 dark:bg-slate-900 dark:text-white ${
+          fieldErrors[key]
+            ? "border-red-400 focus:border-red-500 focus:ring-red-200 dark:border-red-500"
+            : "border-slate-300 focus:border-sky-500 focus:ring-sky-200 dark:border-slate-600 dark:focus:border-cyan-400 dark:focus:ring-cyan-900/40"
+        }`}
       />
+      {fieldErrors[key] && (
+        <span className="block text-xs text-red-700 dark:text-red-300">{fieldErrors[key]}</span>
+      )}
     </label>
   );
 
@@ -131,7 +199,11 @@ export function JoinPage() {
           </span>
         </div>
         <h1 className="mt-6 text-3xl font-bold">{en ? "Join NextMinds" : "همکاری با NextMinds"}</h1>
-        <p className="mt-4 leading-8 text-slate-700 dark:text-slate-300">{config?.intro_fa}</p>
+        <p className="mt-4 leading-8 text-slate-700 dark:text-slate-300">
+          {en
+            ? "MindCompass helps us understand how you think, what motivates you, and where you can grow. Answer honestly and at your own pace; there are no trick questions."
+            : config?.intro_fa}
+        </p>
 
         <form onSubmit={submit} className="mt-8 grid gap-5 sm:grid-cols-2">
           {field("first_name", en ? "First name" : "نام", "text", true)}
@@ -202,10 +274,10 @@ export function JoinPage() {
           </div>
 
           <div className="sm:col-span-2 rounded-xl border border-sky-200 bg-sky-50 p-4 text-sm leading-7 text-slate-800 dark:border-cyan-800 dark:bg-slate-900 dark:text-slate-200">
-            {config?.info_notice_fa ||
-              (en
-                ? "Your details will be used to review your application and contact you."
-                : "اطلاعات شما فقط برای بررسی درخواست و تماس دربارهٔ همکاری استفاده می‌شود.")}
+            {en
+              ? "Your details will be used to review your application and contact you."
+              : config?.info_notice_fa ||
+                "اطلاعات شما فقط برای بررسی درخواست و تماس دربارهٔ همکاری استفاده می‌شود."}
           </div>
 
           <label className="flex items-start gap-2 text-sm leading-6 sm:col-span-2">
@@ -218,6 +290,9 @@ export function JoinPage() {
             />
             <span>{en ? "I have read the information notice above." : "متن اطلاع‌رسانی بالا را خوانده‌ام."}</span>
           </label>
+          {fieldErrors.info_notice_accepted && (
+            <p className="text-xs text-red-700 dark:text-red-300 sm:col-span-2">{fieldErrors.info_notice_accepted}</p>
+          )}
 
           <label aria-hidden="true" className="absolute -left-[10000px] h-px w-px overflow-hidden">
             Website

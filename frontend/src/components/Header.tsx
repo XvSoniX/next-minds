@@ -5,7 +5,6 @@ import { ArrowUpRight, Menu, X } from 'lucide-react';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import { ThemeToggle } from './ThemeToggle';
 import { BrandMark } from './BrandMark';
-import { MindCompassMark } from './MindCompassMark';
 
 export const Header: React.FC = () => {
   const { t } = useTranslation();
@@ -16,8 +15,6 @@ export const Header: React.FC = () => {
     { key: 'services', label: t('nav.services'), href: `/${lang}#services` },
     { key: 'projects', label: t('nav.projects'), href: `/${lang}/projects` },
     { key: 'dashboards', label: t('nav.dashboards'), href: `/${lang}/dashboards` },
-    { key: 'team', label: t('nav.team'), href: `/${lang}/team` },
-    { key: 'hackathon', label: t('nav.hackathon'), href: `/${lang}/hackathon` },
     { key: 'surveys', label: t('nav.surveys'), href: `/${lang}/surveys` },
     { key: 'join', label: lang === 'fa' ? 'همکاری با ما' : 'Join NextMinds', href: `/${lang}/join` },
     { key: 'about', label: t('nav.about'), href: `/${lang}#about` },
@@ -44,21 +41,6 @@ export const Header: React.FC = () => {
           </div>
         </Link>
 
-        <Link
-          to={`/${lang}/join`}
-          className="hidden md:inline-flex items-center gap-2 rounded-full border border-purple-200/80 dark:border-purple-500/30 bg-white/70 dark:bg-slate-900/60 px-3 py-1.5 hover:border-purple-400 dark:hover:border-violet-400 transition-colors"
-          aria-label={lang === 'fa' ? 'ارزیابی MindCompass' : 'MindCompass assessment'}
-        >
-          <MindCompassMark size={30} />
-          <span className="flex flex-col leading-tight text-start">
-            <span className="text-xs font-bold text-slate-900 dark:text-white">
-              Mind<span className="text-purple-600 dark:text-violet-300">Compass</span>
-            </span>
-            <span className="text-[10px] text-slate-500 dark:text-slate-400 font-body">
-              {lang === 'fa' ? 'ارزیابی استعداد' : 'Talent assessment'}
-            </span>
-          </span>
-        </Link>
         </div>
 
         {/* Center: Navigation Links with Cyan/Sky Hover */}

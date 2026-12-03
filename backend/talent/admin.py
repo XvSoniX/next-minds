@@ -39,6 +39,7 @@ class CandidateAdmin(admin.ModelAdmin):
         "risk_badge",
         "system_rank",
         "interview_rank",
+        "duration_display",
         "submitted_at",
         "resume_link",
         "report_link",
@@ -49,7 +50,7 @@ class CandidateAdmin(admin.ModelAdmin):
     ordering = ["system_rank", "-submitted_at"]
     list_per_page = 50
     date_hierarchy = "submitted_at"
-    readonly_fields = ["id", "resume_token", "created_at", "updated_at", "submitted_at", "system_rank", "interview_rank", "ip_hash", "user_agent_hash", "final_feedback"]
+    readonly_fields = ["id", "resume_token", "created_at", "updated_at", "submitted_at", "system_rank", "interview_rank", "ip_address", "form_duration_s", "ip_hash", "user_agent_hash", "final_feedback"]
     inlines = [RoleChoiceInline, ResultInline, InterviewInline]
     fieldsets = (
         (
@@ -89,7 +90,7 @@ class CandidateAdmin(admin.ModelAdmin):
             "اطلاعات فنی",
             {
                 "classes": ("collapse",),
-                "fields": ("id", "resume_token", "created_at", "updated_at", "info_notice_accepted_at", "ip_hash", "user_agent_hash"),
+                "fields": ("id", "resume_token", "created_at", "updated_at", "info_notice_accepted_at", "ip_address", "form_duration_s", "ip_hash", "user_agent_hash"),
             },
         ),
     )
@@ -98,7 +99,15 @@ class CandidateAdmin(admin.ModelAdmin):
         css = {"all": ("talent/admin_candidate.css",)}
 
     def get_queryset(self, request):
-        return super().get_queryset(request).select_related("result", "interview_result").prefetch_related("role_choices")
+        return super().get_queryset(request).select_related("result", "interview_result").prefetch_related("role_choices", "stage_progress")
+
+    @admin.display(description="زمان کل")
+    def duration_display(self, obj):
+        total = obj.total_duration_s
+        if total is None:
+            return "—"
+        minutes, seconds = divmod(total, 60)
+        return format_html('<span class="mc-pill">{}</span>', f"{minutes}:{seconds:02d}")
 
     @admin.display(description="گزارش")
     def report_link(self, obj):
@@ -141,7 +150,7 @@ class CandidateAdmin(admin.ModelAdmin):
         return format_html('<a href="{}" target="_blank" rel="noopener">دانلود</a>', obj.resume.url)
 
     def get_urls(self):
-        custom = [path("candidate/<uuid:candidate_id>/report/", self.admin_site.admin_view(self.report_view), name="talent_candidate_report")]
+        custom = [path("<uuid:candidate_id>/report/", self.admin_site.admin_view(self.report_view), name="talent_candidate_report")]
         return custom + super().get_urls()
 
     def report_view(self, request, candidate_id):
@@ -182,7 +191,23 @@ class CandidateAdmin(admin.ModelAdmin):
             except (ValueError, TypeError):
                 self.message_user(request, "ورودی‌ها نامعتبر است؛ لطفاً مقادیر را بررسی کنید.", messages.ERROR)
         result = getattr(candidate, "result", None)
-        return TemplateResponse(request, "admin/talent/candidate/report.html", {**self.admin_site.each_context(request), "opts": self.model._meta, "title": f"گزارش {candidate}", "candidate": candidate, "report": result, "interview": getattr(candidate, "interview_result", None), "gaps": result.gaps if result else [], "role_matches": result.role_matches if result else {}, "recommendation_choices": InterviewResult.Recommendation.choices, "report_blocks": result.report if result else {}})
+        return TemplateResponse(
+            request,
+            "admin/talent/candidate/report.html",
+            {
+                **self.admin_site.each_context(request),
+                "opts": self.model._meta,
+                "title": f"گزارش {candidate}",
+                "candidate": candidate,
+                "report": result,
+                "interview": getattr(candidate, "interview_result", None),
+                "gaps": result.gaps if result else [],
+                "role_matches": result.role_matches if result else {},
+                "recommendation_choices": InterviewResult.Recommendation.choices,
+                "report_blocks": result.report if result else {},
+                "stage_progress": list(candidate.stage_progress.all().order_by("stage")),
+            },
+        )
 
 
 @admin.register(InterviewResult)

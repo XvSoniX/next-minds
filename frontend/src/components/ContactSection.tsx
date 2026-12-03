@@ -19,11 +19,11 @@ export const ContactSection: React.FC<{ isFa?: boolean }> = ({ isFa: propIsFa })
     siteConfigApi.get().then(setSiteConfig);
   }, []);
 
-  const phoneHref = siteConfig?.phone || '+989912272691';
+  const phoneHref = siteConfig?.phone || '+989912772691';
   const phoneDisplay = siteConfig
     ? (isFa ? siteConfig.phone_display_fa : siteConfig.phone_display_en)
-    : (isFa ? '۰۹۹۱ ۲۲۷ ۲۶۹۱' : '0991 227 2691');
-  const contactEmail = siteConfig?.contact_email || 'tgsepma@gmail.com';
+    : (isFa ? '۰۹۹۱ ۲۷۷ ۲۶۹۱' : '0991 277 2691');
+  const contactEmail = siteConfig?.contact_email || 'Info@nextMinds.ir';
 
   const [formData, setFormData] = useState({
     name: '',

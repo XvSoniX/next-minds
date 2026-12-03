@@ -19,9 +19,18 @@ function readableError(error: unknown, fallback: string): string {
   if (typeof data === "string") return data;
   if (typeof data === "object") {
     const entries = Object.entries(data as Record<string, unknown>);
+    const labels: Record<string, string> = {
+      token: "نشست ارزیابی",
+      answers: "پاسخ‌ها",
+      detail: "",
+      non_field_errors: "",
+      item_id: "شناسه سؤال",
+      value: "مقدار پاسخ",
+    };
     const messages = entries.flatMap(([key, value]) => {
       const text = Array.isArray(value) ? value.join(" ") : String(value);
-      return key === "detail" || key === "non_field_errors" ? [text] : [`${key}: ${text}`];
+      const label = labels[key];
+      return label === "" ? [text] : [`${label ?? key}: ${text}`];
     });
     if (messages.length) return messages.join(" | ");
   }
@@ -69,6 +78,7 @@ export function AssessmentPage() {
   const [done, setDone] = useState(false);
   const [candidateName, setCandidateName] = useState("");
   const [missing, setMissing] = useState<string[]>([]);
+  const [tokenState, setTokenState] = useState<"checking" | "ok" | "bad">("checking");
   const topRef = useRef<HTMLDivElement | null>(null);
 
   const isRoleStep = stage === 1;
@@ -80,6 +90,38 @@ export function AssessmentPage() {
       navigate(`/${lang}/join`, { replace: true });
       return;
     }
+    talentApi
+      .status(token)
+      .then((state) => {
+        if (state.status !== "draft") {
+          localStorage.removeItem("mindcompass_token");
+          localStorage.removeItem("mindcompass_answers");
+          localStorage.removeItem("mindcompass_roles");
+          localStorage.setItem(
+            "mindcompass_notice",
+            en ? "Your previous application is already submitted." : "درخواست قبلی شما قبلاً ثبت شده است.",
+          );
+          navigate(`/${lang}/join`, { replace: true });
+          return;
+        }
+        setTokenState("ok");
+      })
+      .catch(() => {
+        localStorage.removeItem("mindcompass_token");
+        localStorage.removeItem("mindcompass_answers");
+        localStorage.removeItem("mindcompass_roles");
+        localStorage.setItem(
+          "mindcompass_notice",
+          en
+            ? "Your session expired. Please enter your details again to continue."
+            : "نشست ارزیابی منقضی شده است. لطفاً برای ادامه، مشخصات خود را دوباره وارد کنید.",
+        );
+        navigate(`/${lang}/join`, { replace: true });
+      });
+  }, [token, lang, navigate, en, done]);
+
+  useEffect(() => {
+    if (done || tokenState !== "ok") return;
     if (isRoleStep) {
       void talentApi
         .config()
@@ -97,7 +139,7 @@ export function AssessmentPage() {
         setError(readableError(cause, en ? "This assessment stage is unavailable." : "این مرحله ارزیابی در دسترس نیست.")),
       );
     sessionStorage.setItem("mc_stage_started", String(Date.now()));
-  }, [stage, token, lang, navigate, en, isRoleStep, done]);
+  }, [stage, token, lang, navigate, en, isRoleStep, done, tokenState]);
 
   const setAnswer = useCallback((id: string, value: unknown) => {
     setAnswers((previous) => {
@@ -168,10 +210,13 @@ export function AssessmentPage() {
       if (unanswered.length) {
         const ids = unanswered.map((item) => item.id);
         setMissing(ids);
+        const firstIndex = items.findIndex((item) => item.id === ids[0]);
+        const firstPage = Math.floor(firstIndex / PAGE_SIZE) + 1;
+        const firstNumber = firstIndex + 1;
         setError(
           en
-            ? `${ids.length} question(s) are still unanswered. We moved you to the first one.`
-            : `${toFa(ids.length)} پرسش بی‌پاسخ مانده است. به نخستین پرسش بی‌پاسخ منتقل شدید.`,
+            ? `${ids.length} question(s) are still unanswered. The first one is question ${firstNumber} on page ${firstPage}; we moved you there.`
+            : `${toFa(ids.length)} پرسش بی‌پاسخ مانده است. نخستین پرسش بی‌پاسخ، پرسش ${toFa(firstNumber)} در صفحهٔ ${toFa(firstPage)} است و به همان‌جا منتقل شدید.`,
         );
         jumpToItem(ids[0]);
         return;

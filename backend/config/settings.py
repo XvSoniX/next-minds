@@ -133,6 +133,6 @@ REST_FRAMEWORK = {
 }
 
 EMAIL_BACKEND = os.getenv('EMAIL_BACKEND', 'django.core.mail.backends.console.EmailBackend')
-DEFAULT_FROM_EMAIL = 'NextMinds <noreply@nextminds.ir>'
-CONTACT_RECIPIENT_EMAIL = os.getenv('CONTACT_RECIPIENT_EMAIL', 'tgsepma@gmail.com')
-COLLABORATION_RECIPIENT_EMAIL = os.getenv('COLLABORATION_RECIPIENT_EMAIL', 'tgsepma@gmail.com')
+DEFAULT_FROM_EMAIL = 'NextMinds <Info@nextMinds.ir>'
+CONTACT_RECIPIENT_EMAIL = os.getenv('CONTACT_RECIPIENT_EMAIL', 'Info@nextMinds.ir')
+COLLABORATION_RECIPIENT_EMAIL = os.getenv('COLLABORATION_RECIPIENT_EMAIL', 'Info@nextMinds.ir')

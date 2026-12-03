@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { Send, ArrowLeft, ArrowRight, CheckCircle2, MessageSquare, ShieldCheck } from 'lucide-react';
 import { contactApi } from '../api';
+import { MindCompassMark } from '../components/MindCompassMark';
 
 export const CollaborationPage: React.FC = () => {
   const { lang = 'fa' } = useParams();
@@ -54,6 +55,29 @@ export const CollaborationPage: React.FC = () => {
             : 'If you are planning an enterprise software initiative, data engineering project, or BI dashboard, connect with us below.'}
         </p>
       </div>
+
+      <Link
+        to={`/${lang}/join`}
+        className="flex flex-col gap-4 rounded-3xl border border-purple-200 bg-gradient-to-br from-purple-50 via-white to-sky-50 p-6 text-start shadow-sm transition hover:border-purple-400 dark:border-purple-500/30 dark:from-purple-950/40 dark:via-slate-900 dark:to-slate-900 sm:flex-row sm:items-center sm:justify-between"
+      >
+        <div className="flex items-center gap-4">
+          <MindCompassMark size={52} />
+          <div>
+            <p className="text-base font-bold text-slate-950 dark:text-white font-brand">
+              {isFa ? 'MindCompass — ارزیابی استعداد و علاقه‌مندی' : 'MindCompass — Talent & interest assessment'}
+            </p>
+            <p className="mt-1 text-xs leading-6 text-slate-600 dark:text-slate-300 font-body">
+              {isFa
+                ? 'اگر می‌خواهید به‌عنوان عضو تیم با ما همکاری کنید، ابتدا ارزیابی MindCompass را تکمیل کنید.'
+                : 'If you would like to join our team, start by completing the MindCompass assessment.'}
+            </p>
+          </div>
+        </div>
+        <span className="inline-flex shrink-0 items-center gap-1.5 rounded-xl bg-purple-600 px-4 py-2.5 text-xs font-bold text-white font-brand">
+          {isFa ? 'شروع ارزیابی' : 'Start assessment'}
+          {isFa ? <ArrowLeft className="w-3.5 h-3.5" /> : <ArrowRight className="w-3.5 h-3.5" />}
+        </span>
+      </Link>
 
       <div className="rounded-3xl border border-slate-200 dark:border-white/10 bg-white dark:bg-slate-900 p-8 sm:p-12 shadow-sm">
         {submitted ? (

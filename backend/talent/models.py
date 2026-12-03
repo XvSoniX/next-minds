@@ -42,6 +42,8 @@ class Candidate(models.Model):
     submitted_at = models.DateTimeField(null=True, blank=True, db_index=True, verbose_name="زمان ثبت نهایی")
     user_agent_hash = models.CharField(max_length=64, blank=True, verbose_name="اثر انگشت مرورگر")
     ip_hash = models.CharField(max_length=64, blank=True, verbose_name="اثر انگشت نشانی شبکه")
+    ip_address = models.GenericIPAddressField(null=True, blank=True, verbose_name="نشانی IP")
+    form_duration_s = models.PositiveIntegerField(null=True, blank=True, verbose_name="زمان تکمیل فرم (ثانیه)")
     system_rank = models.PositiveIntegerField(null=True, blank=True, db_index=True, verbose_name="رتبه سیستمی")
     interview_rank = models.PositiveSmallIntegerField(null=True, blank=True, db_index=True, verbose_name="رتبه مصاحبه")
     final_feedback = models.TextField(blank=True, verbose_name="بازخورد پایانی متقاضی")
@@ -55,6 +57,42 @@ class Candidate(models.Model):
 
     def __str__(self):
         return f"{self.first_name} {self.last_name}"
+
+    @property
+    def total_duration_s(self):
+        """Seconds from opening the form to final submission."""
+        if not self.submitted_at:
+            return None
+        assessment = self.assessment_duration_s or max(0, int((self.submitted_at - self.created_at).total_seconds()))
+        return assessment + (self.form_duration_s or 0)
+
+    @property
+    def assessment_duration_s(self):
+        """Seconds spent answering the assessment (sum of stage durations)."""
+        total = sum(progress.duration_s or 0 for progress in self.stage_progress.all())
+        return total or None
+
+    @staticmethod
+    def _clock(seconds):
+        if seconds is None:
+            return "—"
+        minutes, rest = divmod(int(seconds), 60)
+        if minutes >= 60:
+            hours, minutes = divmod(minutes, 60)
+            return f"{hours}:{minutes:02d}:{rest:02d}"
+        return f"{minutes}:{rest:02d}"
+
+    @property
+    def form_duration_display(self):
+        return self._clock(self.form_duration_s)
+
+    @property
+    def assessment_duration_display(self):
+        return self._clock(self.assessment_duration_s)
+
+    @property
+    def total_duration_display(self):
+        return self._clock(self.total_duration_s)
 
 
 class RoleChoice(models.Model):
@@ -97,6 +135,10 @@ class StageProgress(models.Model):
         constraints = [models.UniqueConstraint(fields=["candidate", "stage"], name="talent_unique_candidate_stage")]
         verbose_name = "پیشرفت مرحله"
         verbose_name_plural = "پیشرفت مراحل"
+
+    @property
+    def duration_display(self):
+        return Candidate._clock(self.duration_s)
 
 
 class Result(models.Model):

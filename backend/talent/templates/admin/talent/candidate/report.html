@@ -69,6 +69,63 @@
     {% if candidate.resume %} — <a href="{{ candidate.resume.url }}" target="_blank" rel="noopener">دانلود رزومه</a>{% else %} — رزومه بارگذاری نشده{% endif %}
   </p>
 
+  <section class="mc-section">
+    <h2>لاگ ثبت‌نام و زمان‌سنجی</h2>
+    <p class="mc-hint">
+      این بخش برای پیگیری و پشتیبانی است: چه کسی، با چه شماره‌ای و از چه نشانی IP ثبت‌نام کرده و چقدر زمان صرف تکمیل فرم و پاسخ به ارزیابی کرده است.
+    </p>
+    <div class="mc-grid">
+      <div class="mc-card">
+        <span>نام و شماره تماس</span>
+        <strong style="font-size:16px">{{ candidate.first_name }} {{ candidate.last_name }}</strong>
+        <small dir="ltr">{{ candidate.phone }}</small>
+      </div>
+      <div class="mc-card">
+        <span>نشانی IP</span>
+        <strong style="font-size:16px" dir="ltr">{{ candidate.ip_address|default:"—" }}</strong>
+        <small>شروع فرم: {{ candidate.created_at|date:"Y-m-d H:i" }}</small>
+      </div>
+      <div class="mc-card">
+        <span>زمان تکمیل فرم</span>
+        <strong>{{ candidate.form_duration_display }}</strong>
+        <small>از باز شدن فرم تا ثبت مشخصات</small>
+      </div>
+      <div class="mc-card">
+        <span>زمان پاسخ به ارزیابی</span>
+        <strong>{{ candidate.assessment_duration_display }}</strong>
+        <small>مجموع زمان مراحل</small>
+      </div>
+      <div class="mc-card">
+        <span>زمان کل</span>
+        <strong>{{ candidate.total_duration_display }}</strong>
+        <small>فرم + ارزیابی</small>
+      </div>
+    </div>
+    {% if stage_progress %}
+      <div class="mc-panel" style="margin-top:14px">
+        <h3>زمان هر مرحله</h3>
+        <table style="width:100%;border-collapse:collapse;font-size:13px">
+          <thead>
+            <tr style="text-align:right;opacity:.7">
+              <th style="padding:6px 4px">مرحله</th>
+              <th style="padding:6px 4px">زمان</th>
+              <th style="padding:6px 4px">وضعیت</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for progress in stage_progress %}
+              <tr style="border-top:1px solid rgba(148,163,184,.25)">
+                <td style="padding:6px 4px">مرحلهٔ {{ progress.stage }}</td>
+                <td style="padding:6px 4px">{{ progress.duration_display }}</td>
+                <td style="padding:6px 4px">{% if progress.completed_at %}تکمیل‌شده{% else %}ناتمام{% endif %}</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </div>
+    {% endif %}
+  </section>
+
   {% if report %}
   <div class="mc-grid">
     <div class="mc-card {% if report.scores.acceptable %}good{% elif report.scores.risk_level == 'medium' %}warn{% else %}bad{% endif %}">
