@@ -19,6 +19,7 @@ import { AnimatedHeroVisual } from '../components/AnimatedHeroVisual';
 import { SectionHeading } from '../components/SectionHeading';
 import { ApproachSection } from '../components/ApproachSection';
 import { ContactSection } from '../components/ContactSection';
+import { Seo, organizationJsonLd, websiteJsonLd } from '../components/Seo';
 
 export const HomePage: React.FC = () => {
   const { t } = useTranslation();
@@ -35,6 +36,16 @@ export const HomePage: React.FC = () => {
 
   return (
     <div className="space-y-24 md:space-y-32 pb-24">
+      <Seo
+        title={isFa ? 'تکاپوگران سپهر مانا (NextMinds) | توسعه نرم‌افزار سازمانی و مهندسی داده' : 'NextMinds | Enterprise Software & Data Engineering'}
+        description={
+          isFa
+            ? 'NextMinds (تکاپوگران سپهر مانا) در توسعه نرم‌افزار سازمانی، مهندسی داده، داشبورد Power BI و یکپارچه‌سازی سامانه‌ها کمک می‌کند.'
+            : 'NextMinds builds enterprise software, data platforms, Power BI dashboards and system integrations.'
+        }
+        path=""
+        jsonLd={[organizationJsonLd(), websiteJsonLd()]}
+      />
       
       {/* ========================================================
           HERO SECTION: Cosmic Neural 2-Column Responsive Layout
@@ -173,6 +184,10 @@ export const HomePage: React.FC = () => {
               <span className="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-purple-950/60 text-slate-700 dark:text-purple-200 border border-slate-200 dark:border-purple-500/20 font-mono">Microservices</span>
               <span className="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-purple-950/60 text-slate-700 dark:text-purple-200 border border-slate-200 dark:border-purple-500/20 font-mono">PostgreSQL</span>
             </div>
+            <Link to={`/${lang}/services/custom-enterprise-software`} className="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-purple-700 dark:text-violet-300 hover:underline">
+              {isFa ? 'جزئیات توسعه نرم‌افزار سفارشی' : 'Custom software details'}
+              <ArrowUpRight className="w-3.5 h-3.5 rtl:rotate-270" />
+            </Link>
           </div>
 
           {/* Service 2: BI & Data Analytics */}
@@ -201,6 +216,10 @@ export const HomePage: React.FC = () => {
               <span className="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-purple-950/60 text-slate-700 dark:text-purple-200 border border-slate-200 dark:border-purple-500/20 font-mono">DAX Modeling</span>
               <span className="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-purple-950/60 text-slate-700 dark:text-purple-200 border border-slate-200 dark:border-purple-500/20 font-mono">Data Warehousing</span>
             </div>
+            <Link to={`/${lang}/services/power-bi-dashboards`} className="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-amber-700 dark:text-amber-300 hover:underline">
+              {isFa ? 'جزئیات طراحی داشبورد Power BI' : 'Power BI dashboard details'}
+              <ArrowUpRight className="w-3.5 h-3.5 rtl:rotate-270" />
+            </Link>
           </div>
 
           {/* Service 3: Integration & Workflow */}
@@ -227,6 +246,10 @@ export const HomePage: React.FC = () => {
               <span className="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-purple-950/60 text-slate-700 dark:text-purple-200 border border-slate-200 dark:border-purple-500/20 font-mono">REST & GraphQL</span>
               <span className="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-purple-950/60 text-slate-700 dark:text-purple-200 border border-slate-200 dark:border-purple-500/20 font-mono">Kafka / Event-Bus</span>
             </div>
+            <Link to={`/${lang}/services/etl-system-integration`} className="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-sky-700 dark:text-cyan-300 hover:underline">
+              {isFa ? 'جزئیات یکپارچه‌سازی سامانه‌ها و ETL' : 'System integration & ETL details'}
+              <ArrowUpRight className="w-3.5 h-3.5 rtl:rotate-270" />
+            </Link>
           </div>
 
           {/* Service 4: Research & Innovation */}
@@ -253,6 +276,10 @@ export const HomePage: React.FC = () => {
               <span className="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-purple-950/60 text-slate-700 dark:text-purple-200 border border-slate-200 dark:border-purple-500/20 font-mono">Product Discovery</span>
               <span className="px-3 py-1 rounded-lg text-xs font-medium bg-slate-100 dark:bg-purple-950/60 text-slate-700 dark:text-purple-200 border border-slate-200 dark:border-purple-500/20 font-mono">Mentorship</span>
             </div>
+            <Link to={`/${lang}/hackathon`} className="mt-5 inline-flex items-center gap-1.5 text-xs font-bold text-emerald-700 dark:text-emerald-300 hover:underline">
+              {isFa ? 'رویدادها و هکاتون‌ها' : 'Events & hackathons'}
+              <ArrowUpRight className="w-3.5 h-3.5 rtl:rotate-270" />
+            </Link>
           </div>
 
         </div>

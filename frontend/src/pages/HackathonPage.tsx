@@ -1,3 +1,4 @@
+import { Seo } from '../components/Seo';
 import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { Rocket, ArrowLeft, ArrowRight, Terminal, Award, Users } from 'lucide-react';
@@ -8,6 +9,7 @@ export const HackathonPage: React.FC = () => {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12 text-start">
+      <Seo title={isFa ? 'رویدادها و هکاتون‌های فناورانه | NextMinds' : 'Technology Events & Hackathons | NextMinds'} description={isFa ? 'طراحی و برگزاری رویدادهای نوآوری و هکاتون توسط NextMinds برای تیم‌های فناورانه و سازمان‌ها.' : 'NextMinds designs and runs innovation events and hackathons for technology teams and organizations.'} path="/hackathon" />
       <div className="space-y-4">
         <Link
           to={`/${lang}`}

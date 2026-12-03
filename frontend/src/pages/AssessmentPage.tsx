@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from "react-router-dom";
 import { ArrowLeft, ArrowRight, CheckCircle2, Sparkles } from "lucide-react";
 import { talentApi, type PublicItem } from "../api/talent";
 import { MindCompassMark } from "../components/MindCompassMark";
+import { Seo } from "../components/Seo";
 
 type SavedAnswers = Record<string, unknown>;
 type Config = Awaited<ReturnType<typeof talentApi.config>>;
@@ -334,6 +335,12 @@ export function AssessmentPage() {
 
   return (
     <main className="mx-auto max-w-3xl px-4 py-12 text-slate-900 dark:text-white">
+      <Seo
+        title={en ? "MindCompass Assessment" : "ارزیابی MindCompass"}
+        description={en ? "Private assessment flow." : "فرایند خصوصی ارزیابی."}
+        path="/join/assessment"
+        noindex
+      />
       <section className="glass-panel rounded-3xl p-6 sm:p-10" ref={topRef}>
         <div className="flex flex-wrap items-center justify-between gap-3">
           <MindCompassMark size={40} withText subtitle={en ? "Talent assessment" : "ارزیابی استعداد"} />

@@ -3,6 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import { surveysApi } from '../api';
 import type { Survey } from '../api/types';
 import { ArrowRight, ArrowLeft, Send, CheckCircle2, ClipboardCheck } from 'lucide-react';
+import { Seo } from '../components/Seo';
 
 export const SurveyDetailPage: React.FC = () => {
   const { lang = 'fa', slug = '' } = useParams();
@@ -62,6 +63,12 @@ export const SurveyDetailPage: React.FC = () => {
 
   return (
     <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-10 text-start">
+      <Seo
+        title={`${isFa ? survey.title_fa : survey.title_en} | NextMinds`}
+        description={(isFa ? survey.description_fa : survey.description_en).slice(0, 300)}
+        path={`/surveys/${survey.slug}`}
+        type="article"
+      />
       <Link
         to={`/${lang}/surveys`}
         className="inline-flex items-center gap-1.5 text-xs text-sky-600 dark:text-sky-400 hover:underline font-body transition-colors"

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /nextminds-admin/
+Disallow: /fa/join/assessment
+Disallow: /en/join/assessment
+
+Sitemap: https://nextminds.ir/sitemap.xml

@@ -4,6 +4,7 @@ import { useTranslation } from "react-i18next";
 import { FileText, Trash2 } from "lucide-react";
 import { talentApi, type CandidateApplication, type TalentConfig } from "../api/talent";
 import { MindCompassMark } from "../components/MindCompassMark";
+import { Seo } from "../components/Seo";
 
 const blank: CandidateApplication = {
   first_name: "",
@@ -191,6 +192,15 @@ export function JoinPage() {
 
   return (
     <main className="mx-auto max-w-3xl px-4 py-14 text-slate-900 dark:text-white">
+      <Seo
+        title={en ? "Join NextMinds | MindCompass Assessment" : "همکاری با NextMinds | ارزیابی MindCompass"}
+        description={
+          en
+            ? "Apply to join NextMinds and complete the MindCompass talent and interest assessment."
+            : "برای همکاری با NextMinds، مشخصات خود را ثبت کنید و ارزیابی استعداد و علاقه‌مندی MindCompass را تکمیل کنید."
+        }
+        path="/join"
+      />
       <section className="glass-panel rounded-3xl p-6 sm:p-10">
         <div className="flex flex-wrap items-center justify-between gap-4">
           <MindCompassMark size={56} withText subtitle={en ? "Mind compass" : "قطب‌نمای ذهن"} />

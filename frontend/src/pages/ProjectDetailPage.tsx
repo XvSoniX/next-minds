@@ -3,6 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import { projectsApi } from '../api';
 import type { Project } from '../api/types';
 import { ArrowRight, ArrowLeft, ExternalLink, Tag, Server } from 'lucide-react';
+import { Seo } from '../components/Seo';
 
 export const ProjectDetailPage: React.FC = () => {
   const { lang = 'fa', slug = '' } = useParams();
@@ -41,6 +42,12 @@ export const ProjectDetailPage: React.FC = () => {
 
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-10 text-start">
+      <Seo
+        title={`${isFa ? project.title_fa : project.title_en} | NextMinds`}
+        description={(isFa ? project.description_fa : project.description_en).slice(0, 300)}
+        path={`/projects/${project.slug}`}
+        type="article"
+      />
       <Link
         to={`/${lang}/projects`}
         className="inline-flex items-center gap-1.5 text-xs text-sky-600 dark:text-sky-400 hover:underline font-body transition-colors"

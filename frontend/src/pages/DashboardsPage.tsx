@@ -1,3 +1,4 @@
+import { Seo } from '../components/Seo';
 import React, { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import {
@@ -48,6 +49,7 @@ export const DashboardsPage: React.FC = () => {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12 text-start">
+      <Seo title={isFa ? 'داشبوردهای مدیریتی و هوش تجاری | NextMinds' : 'Management & BI Dashboards | NextMinds'} description={isFa ? 'مجموعه داشبوردهای نمونه NextMinds برای مدیریت عملکرد، فروش، مالی و عملیات با تمرکز بر تصمیم‌گیری.' : 'Sample NextMinds dashboards for performance, sales, finance and operations.'} path="/dashboards" />
       {/* Top Header */}
       <div className="space-y-4">
         <Link

@@ -3,6 +3,7 @@ import { useParams, Link } from 'react-router-dom';
 import { Send, ArrowLeft, ArrowRight, CheckCircle2, MessageSquare, ShieldCheck } from 'lucide-react';
 import { contactApi } from '../api';
 import { MindCompassMark } from '../components/MindCompassMark';
+import { Seo } from '../components/Seo';
 
 export const CollaborationPage: React.FC = () => {
   const { lang = 'fa' } = useParams();
@@ -33,6 +34,15 @@ export const CollaborationPage: React.FC = () => {
 
   return (
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-10 text-start">
+      <Seo
+        title={isFa ? 'شروع همکاری و درخواست مشاوره | NextMinds' : 'Start a Project & Request Consultation | NextMinds'}
+        description={
+          isFa
+            ? 'برای پروژه نرم‌افزاری، یکپارچه‌سازی سامانه‌ها، داشبورد Power BI یا اتوماسیون فرایند، درخواست مشاوره خود را ثبت کنید.'
+            : 'Request a consultation for enterprise software, system integration, Power BI dashboards or process automation.'
+        }
+        path="/collaboration"
+      />
       <div className="space-y-4">
         <Link
           to={`/${lang}`}

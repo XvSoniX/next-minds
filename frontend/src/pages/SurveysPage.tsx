@@ -1,3 +1,4 @@
+import { Seo } from '../components/Seo';
 import React, { useState, useEffect } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { surveysApi } from '../api';
@@ -20,6 +21,7 @@ export const SurveysPage: React.FC = () => {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12 text-start">
+      <Seo title={isFa ? 'پرسشنامه‌ها و نظرسنجی سازمانی | NextMinds' : 'Surveys & Organizational Research | NextMinds'} description={isFa ? 'پرسشنامه‌ها و ابزارهای نظرسنجی NextMinds برای سنجش تجربه کارکنان، رضایت مشتری و پژوهش سازمانی.' : 'NextMinds survey tools for employee experience, customer satisfaction and organizational research.'} path="/surveys" />
       <div className="space-y-4">
         <Link
           to={`/${lang}`}

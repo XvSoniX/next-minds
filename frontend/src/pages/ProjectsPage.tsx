@@ -9,6 +9,7 @@ import {
   ArrowRight,
   ArrowLeft
 } from 'lucide-react';
+import { Seo } from '../components/Seo';
 
 export const ProjectsPage: React.FC = () => {
   const { lang = 'fa' } = useParams();
@@ -46,6 +47,15 @@ export const ProjectsPage: React.FC = () => {
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-12">
+      <Seo
+        title={isFa ? 'پروژه‌ها و نمونه‌کارها | NextMinds' : 'Projects & Case Studies | NextMinds'}
+        description={
+          isFa
+            ? 'نمونه پروژه‌های NextMinds در توسعه سامانه‌های سازمانی، داشبوردهای هوش تجاری، یکپارچه‌سازی داده و رویدادهای فناورانه.'
+            : 'Selected NextMinds projects in enterprise systems, BI dashboards, data integration and technology events.'
+        }
+        path="/projects"
+      />
       {/* Top Header */}
       <div className="space-y-4 text-start">
         <Link

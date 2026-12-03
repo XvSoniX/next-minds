@@ -6,6 +6,8 @@ import { HackathonPage } from './pages/HackathonPage';
 import { CollaborationPage } from './pages/CollaborationPage';
 import { ProjectsPage } from './pages/ProjectsPage';
 import { ProjectDetailPage } from './pages/ProjectDetailPage';
+import { ServicesPage } from './pages/ServicesPage';
+import { ServiceDetailPage } from './pages/ServiceDetailPage';
 import { SurveysPage } from './pages/SurveysPage';
 import { SurveyDetailPage } from './pages/SurveyDetailPage';
 import { JoinPage } from './pages/JoinPage';
@@ -22,6 +24,8 @@ export function App() {
           <Route path="dashboards" element={<DashboardsPage />} />
           <Route path="projects" element={<ProjectsPage />} />
           <Route path="projects/:slug" element={<ProjectDetailPage />} />
+          <Route path="services" element={<ServicesPage />} />
+          <Route path="services/:slug" element={<ServiceDetailPage />} />
           <Route path="surveys" element={<SurveysPage />} />
           <Route path="surveys/:slug" element={<SurveyDetailPage />} />
           <Route path="hackathon" element={<HackathonPage />} />

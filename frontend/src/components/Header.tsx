@@ -12,7 +12,7 @@ export const Header: React.FC = () => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   const navLinks = [
-    { key: 'services', label: t('nav.services'), href: `/${lang}#services` },
+    { key: 'services', label: t('nav.services'), href: `/${lang}/services` },
     { key: 'projects', label: t('nav.projects'), href: `/${lang}/projects` },
     { key: 'dashboards', label: t('nav.dashboards'), href: `/${lang}/dashboards` },
     { key: 'surveys', label: t('nav.surveys'), href: `/${lang}/surveys` },
