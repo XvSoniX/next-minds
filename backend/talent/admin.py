@@ -7,7 +7,29 @@ from django.template.response import TemplateResponse
 from django.urls import path, reverse
 from django.utils.html import format_html
 
-from .models import Answer, Candidate, InterviewResult, Result, RoleChoice, StageProgress
+from .models import Answer, Candidate, InterviewResult, Result, RoleChoice, SpecialReports, StageProgress
+
+
+def special_reports_response(admin_site, request, model):
+    candidates = list(export_queryset())
+    selected = request.GET.get("candidate")
+    dossier = None
+    if selected:
+        candidate = next((row for row in candidates if str(row.id) == selected), None)
+        if candidate:
+            dossier = candidate_dossier(candidate)
+    return TemplateResponse(
+        request,
+        "admin/talent/special_reports.html",
+        {
+            **admin_site.each_context(request),
+            "opts": model._meta,
+            "title": "گزارشات ویژه MindCompass",
+            "cohort": cohort_analytics(candidates),
+            "dossier": dossier,
+            "candidates": candidates,
+        },
+    )
 from .exports import candidate_dossier, cohort_analytics, export_payload, export_queryset
 from .ranking import update_interview_ranks
 
@@ -175,25 +197,7 @@ class CandidateAdmin(admin.ModelAdmin):
         return self._json_download(export_payload(export_queryset()), "mindcompass-all.json")
 
     def special_reports_view(self, request):
-        candidates = list(export_queryset())
-        selected = request.GET.get("candidate")
-        dossier = None
-        if selected:
-            candidate = next((c for c in candidates if str(c.id) == selected), None)
-            if candidate:
-                dossier = candidate_dossier(candidate)
-        return TemplateResponse(
-            request,
-            "admin/talent/special_reports.html",
-            {
-                **self.admin_site.each_context(request),
-                "opts": self.model._meta,
-                "title": "گزارشات ویژه MindCompass",
-                "cohort": cohort_analytics(candidates),
-                "dossier": dossier,
-                "candidates": candidates,
-            },
-        )
+        return special_reports_response(self.admin_site, request, self.model)
 
     def report_view(self, request, candidate_id):
         candidate = get_object_or_404(Candidate.objects.select_related("result", "interview_result").prefetch_related("role_choices"), pk=candidate_id)
@@ -266,3 +270,20 @@ class InterviewResultAdmin(admin.ModelAdmin):
 
 admin.site.register(Answer)
 admin.site.register(StageProgress)
+
+
+@admin.register(SpecialReports)
+class SpecialReportsAdmin(admin.ModelAdmin):
+    """Renders the MindCompass special reports dashboard as an app section."""
+
+    def has_add_permission(self, request):
+        return False
+
+    def has_change_permission(self, request, obj=None):
+        return False
+
+    def has_delete_permission(self, request, obj=None):
+        return False
+
+    def changelist_view(self, request, extra_context=None):
+        return special_reports_response(self.admin_site, request, self.model)

@@ -182,3 +182,14 @@ class InterviewResult(models.Model):
     class Meta:
         verbose_name = "نتیجه مصاحبه"
         verbose_name_plural = "نتایج مصاحبه"
+
+
+class SpecialReports(Candidate):
+    """Proxy model that gives the MindCompass special reports page its own
+    entry in the admin application list."""
+
+    class Meta:
+        proxy = True
+        verbose_name = "گزارشات ویژه MindCompass"
+        verbose_name_plural = "گزارشات ویژه MindCompass"
+        default_permissions = ()
