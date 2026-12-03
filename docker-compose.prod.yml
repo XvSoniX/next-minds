@@ -29,6 +29,8 @@ services:
     environment:
       - DANAMANA_SERVER_NAME=${DANAMANA_SERVER_NAME:-danamana.nextminds.ir}
       - DANAMANA_UPSTREAM=${DANAMANA_UPSTREAM:-http://host.docker.internal:8317}
+      - DANAMANA_SSL_CERTIFICATE=${DANAMANA_SSL_CERTIFICATE:-/etc/letsencrypt/live/nextminds.ir/fullchain.pem}
+      - DANAMANA_SSL_CERTIFICATE_KEY=${DANAMANA_SSL_CERTIFICATE_KEY:-/etc/letsencrypt/live/nextminds.ir/privkey.pem}
     extra_hosts:
       - "host.docker.internal:host-gateway"
     ports:
@@ -40,7 +42,7 @@ services:
       - frontend_dist:/usr/share/nginx/html:ro
       - backend_static:/app/staticfiles:ro
       - backend_media:/app/media:ro
-      - ./certbot/conf:/etc/letsencrypt:ro
+      - /etc/letsencrypt:/etc/letsencrypt:ro
       - ./certbot/www:/var/www/certbot:ro
     depends_on:
       - backend
