@@ -24,11 +24,19 @@ services:
   nginx:
     image: nginx:alpine
     restart: always
+    env_file:
+      - .env.prod
+    environment:
+      - DANAMANA_SERVER_NAME=${DANAMANA_SERVER_NAME:-danamana.nextminds.ir}
+      - DANAMANA_UPSTREAM=${DANAMANA_UPSTREAM:-http://host.docker.internal:8317}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
     ports:
       - "80:80"
       - "443:443"
     volumes:
       - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./nginx/danamana.conf.template:/etc/nginx/templates/danamana.conf.template:ro
       - frontend_dist:/usr/share/nginx/html:ro
       - backend_static:/app/staticfiles:ro
       - backend_media:/app/media:ro
