@@ -4,6 +4,7 @@ import { projectsApi } from '../api';
 import type { Project } from '../api/types';
 import { ArrowRight, ArrowLeft, ExternalLink, Tag, Server } from 'lucide-react';
 import { Seo } from '../components/Seo';
+import { EndpointLink } from '../components/EndpointLink';
 
 export const ProjectDetailPage: React.FC = () => {
   const { lang = 'fa', slug = '' } = useParams();
@@ -114,13 +115,13 @@ export const ProjectDetailPage: React.FC = () => {
             </div>
           </div>
 
-          <Link
+          <EndpointLink
             to={destination}
             className="inline-flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl text-xs font-semibold text-white bg-sky-600 hover:bg-sky-500 shadow-md shadow-sky-600/20 font-brand transition-all shrink-0"
           >
             <span>{isFa ? 'ورود به محیط سامانه' : 'Launch Endpoint'}</span>
             <ExternalLink className="w-3.5 h-3.5" />
-          </Link>
+          </EndpointLink>
         </div>
       </div>
     </div>

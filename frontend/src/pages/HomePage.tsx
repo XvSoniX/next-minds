@@ -18,6 +18,7 @@ import type { Project } from '../api/types';
 import { AnimatedHeroVisual } from '../components/AnimatedHeroVisual';
 import { SectionHeading } from '../components/SectionHeading';
 import { ApproachSection } from '../components/ApproachSection';
+import { EndpointLink } from '../components/EndpointLink';
 import { ContactSection } from '../components/ContactSection';
 import { Seo, organizationJsonLd, websiteJsonLd } from '../components/Seo';
 
@@ -352,13 +353,13 @@ export const HomePage: React.FC = () => {
                     </p>
                   </div>
 
-                  <Link
+                  <EndpointLink
                     to={proj.endpoint_url || `/${lang}/dashboards`}
                     className="inline-flex items-center justify-between text-xs font-semibold text-sky-600 dark:text-cyan-400 hover:text-sky-700 dark:hover:text-cyan-300 pt-3 border-t border-slate-200 dark:border-purple-500/20 font-brand"
                   >
                     <span>{isFa ? 'مشاهده جزئیات سامانه' : 'Launch System'}</span>
                     <ExternalLink className="w-3.5 h-3.5" />
-                  </Link>
+                  </EndpointLink>
                 </div>
               </div>
             ))}
