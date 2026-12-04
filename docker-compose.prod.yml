@@ -31,6 +31,12 @@ services:
       - DANAMANA_UPSTREAM=${DANAMANA_UPSTREAM:-http://host.docker.internal:8317}
       - DANAMANA_SSL_CERTIFICATE=${DANAMANA_SSL_CERTIFICATE:-/etc/letsencrypt/live/nextminds.ir/fullchain.pem}
       - DANAMANA_SSL_CERTIFICATE_KEY=${DANAMANA_SSL_CERTIFICATE_KEY:-/etc/letsencrypt/live/nextminds.ir/privkey.pem}
+      - ATLAS_SERVER_NAME=${ATLAS_SERVER_NAME:-atlas.nextminds.ir}
+      - ATLAS_MONOLITH_UPSTREAM=${ATLAS_MONOLITH_UPSTREAM:-http://host.docker.internal:8410}
+      - ATLAS_ASSESSMENT_UPSTREAM=${ATLAS_ASSESSMENT_UPSTREAM:-http://host.docker.internal:8411}
+      - ATLAS_FRONTEND_UPSTREAM=${ATLAS_FRONTEND_UPSTREAM:-http://host.docker.internal:8412}
+      - ATLAS_SSL_CERTIFICATE=${ATLAS_SSL_CERTIFICATE:-/etc/letsencrypt/live/nextminds.ir/fullchain.pem}
+      - ATLAS_SSL_CERTIFICATE_KEY=${ATLAS_SSL_CERTIFICATE_KEY:-/etc/letsencrypt/live/nextminds.ir/privkey.pem}
     extra_hosts:
       - "host.docker.internal:host-gateway"
     ports:
@@ -39,6 +45,7 @@ services:
     volumes:
       - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
       - ./nginx/danamana.conf.template:/etc/nginx/templates/danamana.conf.template:ro
+      - ./nginx/atlas.conf.template:/etc/nginx/templates/atlas.conf.template:ro
       - frontend_dist:/usr/share/nginx/html:ro
       - backend_static:/app/staticfiles:ro
       - backend_media:/app/media:ro

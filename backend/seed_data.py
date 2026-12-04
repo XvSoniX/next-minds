@@ -69,6 +69,18 @@ team_data = [
         'slug': 'hamid-fadaei',
         'order': 3,
     },
+    {
+        'title_fa': 'اطلس‌مایند (سامانه ارزیابی و مشاوره هوشمند)',
+        'title_en': 'Atlas Mind (Assessment & Consulting Platform)',
+        'description_fa': 'پلتفرم یکپارچه ارزیابی سازمانی، آزمون‌ها، شبیه‌سازی و خدمات مشاوره تخصصی.',
+        'description_en': 'Integrated enterprise assessment, evaluation, simulation, and consulting platform.',
+        'slug': 'atlas-mind',
+        'project_type': ProjectType.WEB_APP,
+        'endpoint_url': 'https://atlas.nextminds.ir',
+        'tags': 'AtlasMind,Assessment,Consulting,Enterprise',
+        'is_featured': True,
+        'order': 4,
+    },
 ]
 
 if TeamMember.objects.count() == 0:
@@ -115,6 +127,18 @@ projects_data = [
         'tags': 'Monitoring,Automation,Internal',
         'is_featured': True,
         'order': 3,
+    },
+    {
+        'title_fa': 'اطلس‌مایند (سامانه ارزیابی و مشاوره هوشمند)',
+        'title_en': 'Atlas Mind (Assessment & Consulting Platform)',
+        'description_fa': 'پلتفرم یکپارچه ارزیابی سازمانی، آزمون‌ها، شبیه‌سازی و خدمات مشاوره تخصصی.',
+        'description_en': 'Integrated enterprise assessment, evaluation, simulation, and consulting platform.',
+        'slug': 'atlas-mind',
+        'project_type': ProjectType.WEB_APP,
+        'endpoint_url': 'https://atlas.nextminds.ir',
+        'tags': 'AtlasMind,Assessment,Consulting,Enterprise',
+        'is_featured': True,
+        'order': 4,
     },
 ]
 

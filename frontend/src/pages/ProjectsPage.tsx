@@ -10,6 +10,7 @@ import {
   ArrowLeft
 } from 'lucide-react';
 import { Seo } from '../components/Seo';
+import { EndpointLink } from '../components/EndpointLink';
 
 export const ProjectsPage: React.FC = () => {
   const { lang = 'fa' } = useParams();
@@ -166,13 +167,13 @@ export const ProjectsPage: React.FC = () => {
               </div>
 
               <div className="p-6 pt-0">
-                <Link
+                <EndpointLink
                   to={proj.endpoint_url || `/${lang}/projects/${proj.slug}`}
                   className="inline-flex items-center justify-between w-full text-xs font-semibold text-sky-600 dark:text-sky-400 hover:text-sky-500 pt-3 border-t border-slate-100 dark:border-white/10 font-brand"
                 >
                   <span>{isFa ? 'ورود به صفحه سامانه' : 'Launch System Endpoint'}</span>
                   <ExternalLink className="w-3.5 h-3.5" />
-                </Link>
+                </EndpointLink>
               </div>
             </div>
           ))}
